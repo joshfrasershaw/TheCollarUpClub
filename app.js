@@ -184,7 +184,9 @@ var ATU = [
 {k:"matches",n:"MATCHES",t:"Matches",d:"Munich’s aftermath, the Treble final, Moscow, and this season’s 4–0s.",match:["Matchday"]},
 {k:"culture",n:"CULTURE",t:"Culture",d:"Songs, scarves, the Stretford End and what the table means.",match:["Club","Analysis"]},
 {k:"tactics",n:"TACTICS",t:"Tactics",d:"How United play — and how the late goals were trained.",match:["Analysis","Ferguson"]},
-{k:"record",n:"RECORD BOOK",t:"Record Book",d:"Honours, appearances and goalscorers — in the tables above.",match:["Academy","History"]}
+{k:"record",n:"RECORD BOOK",t:"Record Book",d:"Honours, appearances and goalscorers — in the tables above.",match:["Academy","History"]},
+{k:"academy",n:"ACADEMY",t:"Academy",d:"Who comes through, and what the Class of ’92 still means.",match:["Academy"]},
+{k:"ownership",n:"OWNERSHIP",t:"Ownership",d:"Who owns United now, and what that does to the club.",match:["Club"]}
 ];
 
 /* ---------- rendering ---------- */
