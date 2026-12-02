@@ -23,7 +23,7 @@ Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily 
 
 Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and posted one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
 
-The auto-posting level is the open decision, and the two statements sit in tension. On 2 December Josh said social posts wait for his tap and only website publishing is approved. Separately he described the autonomous model above. Do not resolve that tension yourself. Social posts wait for Josh's tap unless he has explicitly approved or scheduled a specific item. Website publishing is approved as the standing instruction, with Josh flagging changes before a scheduled publish time where one is set.
+The auto-posting level is the open decision, and the two statements sit in tension. On 2 December Josh said social posts wait for his tap and only website publishing is approved. Separately he described the autonomous model above. Do not resolve that tension yourself. Social posts wait for Josh's tap unless he has explicitly approved or scheduled a specific item. Website publishing is approved as the standing instruction, with Josh flagging changes before a scheduled publish time where one is set. Writing and publishing, agreed on the same call: everything written gets published, power through as many as possible as fast as possible, writing and publishing concurrently.
 
 The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is how the queue is driven. Every published piece spins off about five more into `research/to-be-built.md`. Muse checks that file daily and works through it in the background. Josh does not want a daily reminder about it.
 
@@ -49,6 +49,8 @@ The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is 
 - Photography for articles: only real, relevant, legal, appropriate photography. No AI images, no generic stock, no unrelated images, no Getty / PA / AFP / Alamy / BBC / Sky / club editorial images without a licence. Editing a copyrighted photo does not make it yours. This is the site rule.
 - Cartoon / illustration style should NOT be used for news. It may exist in Archives / Opinion / Beyond the news.
 - "What happened today" rule (Josh's own test): write up only if it is "a thing to discuss". Not merely that a date exists, not a routine win or loss, a birthday alone is NOT a story. Worth it: Ronaldo's first Ballon d'Or on 2 December 2008, De Gea's 14 saves v Arsenal in 2017.
+- Terms to use: Fergie time, squeaky bum time.
+- Content strands agreed 2 December: what-if transfers are a strand of their own, only real near-misses, never invented stories (players United genuinely almost signed who went elsewhere, for example Ronaldinho). Stadium is another strand: its history from the Newton Heath days, location, size and growth, where "Theatre of Dreams" comes from, plus a timeline of the new stadium and the people involved in it.
 
 ### Hard bans
 
@@ -86,7 +88,7 @@ These must NEVER be stated as fact:
 - Text files go via push-files. Binary images cannot go via push-files: upload via the browser. The sign-in that works is Continue with Google, joshfrasershaw@gmail.com (Josh taps Yes on Google 2-Step on his iPhone). The saved GitHub password was rejected.
 - GitHub writes ask for fresh approval each call. Josh should pick "Always allow" / "Allow for this task" when offered.
 - Cloudflare deploy lag: new pages can 404 for a few minutes after each push, then appear. Verify commits on GitHub. Do not treat an immediate live 404 as failure.
-- GitHub Pages is NOT needed and stays off. Do not ask Josh to enable it again. The live site is served via Cloudflare.
+- GitHub Pages is NOT needed to serve the live site, which runs via Cloudflare. MEMORY.md records that on 2 December 2026 Josh agreed to switch GitHub Pages on ("Yes, switch Pages on for me"), reversing the earlier position that Pages should stay off. That agreement came from a tap on a stale options widget at 22:35 on 2 December, whose meaning was originally unclear, so it is recorded here as an agreement in the record, not as a verified instruction to act. Nothing has been enabled. Before anyone enables Pages, confirm with Josh in plain words that he wants it on.
 - Mobile optimisation: the live site reads as a shrunk desktop on phones (horizontal scrolling, images not loading right, clunky navigation). Needs a proper mobile pass. Unblocked, not started.
 - Footer navigation (desktop and mobile): needs a much better footer with categories and subcategories (match analysis, glossary, player history, etc.). Unblocked, not started.
 - Mobile app: native is a big lift. First step is making the site installable as a web app (PWA). Native only later if the audience justifies it. No decision recorded.
@@ -268,7 +270,7 @@ Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; 
 
 ## Open items (unanswered as of the evening of 2 December 2026)
 
-1. **The "Pages" question.** On 2 December about 22:35 Josh tapped "Yes, switch Pages on for me" on a stale options widget Muse pasted into a reply without knowing what it showed. "Pages" most likely means GitHub Pages for the TCUC repo, but this was never confirmed with Josh, and it conflicts with the standing decision (GitHub Pages stays off, do not ask again). Nothing was enabled. Ask Josh in plain words whether he meant to switch GitHub Pages on for the site before touching anything. Do not act on the tap alone. Do NOT enable GitHub Pages.
+1. **The "Pages" question. UPDATED after this handover was first written.** On 2 December about 22:35 Josh tapped "Yes, switch Pages on for me" on a stale options widget Muse pasted into a reply without knowing what it showed. The handover first recorded this as unanswered. MEMORY.md was then updated to record that Josh agreed on 2 December to switch GitHub Pages on, reversing the earlier position that Pages should stay off. Nothing has been enabled. The site is already live via Cloudflare and does not need Pages. Before anyone enables Pages, confirm with Josh in plain words that he wants it on, because the agreement rests on that one tap and its meaning was originally unclear. Do not enable Pages on the tap alone.
 2. **The "105 years" stat piece.** Draft only, not approved, not scheduled. Do not schedule it unless Josh approves it.
 3. **Wilcox v2 carousel.** Post only after Josh confirms he has deleted the live maroon v1 in the app. The article-order rebuild proposal is still unanswered.
 4. **Laurie-format Wilcox cards** (`instagram/article-posts/wilcox-story/`): presented, awaiting Josh's verdict, including whether to remove the standfirst from the story card.
