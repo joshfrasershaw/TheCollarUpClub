@@ -181,3 +181,31 @@ footer a{color:var(--ink)}
   body{font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Full-bleed photographic hero; retain the immediate honours strip. */
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero-inner{display:block;position:static;padding-top:40px;padding-bottom:20px}
+.hero-inner>div:first-child{position:relative;z-index:2;max-width:610px}
+.hero-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-photo img{width:100%;height:100%;max-height:none;border:0;object-fit:cover;object-position:center 57%}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#42060ef7 0%,#5e0b15ee 27%,#5e0b1599 56%,#42060e33 100%),linear-gradient(0deg,#42060ef5 0%,transparent 40%)}
+.hero-credit{position:absolute;z-index:1;bottom:8px;right:16px;margin:0;background:#42060ebf;padding:3px 7px}
+.hero-stats{position:relative;margin-top:6px;padding-bottom:12px}
+.collar-mark img{width:76px;height:76px;object-fit:contain;border-radius:50%;flex:none}
+.latest-leads{display:grid;gap:26px;align-content:start;min-width:0}
+.latest-leads .lead-card+ .lead-card{border-top:1px solid var(--line);padding-top:22px}
+.latest-leads .lead-card img{aspect-ratio:16/9}
+.latest-grid{align-items:start}
+.timeline-band{padding:34px 0 38px;margin-top:38px}
+.timeline-band .sec-sub{margin-bottom:16px}
+.tl-filters{margin-bottom:12px}
+.timeline-controls{display:flex;align-items:center;justify-content:flex-end;gap:10px;color:var(--gold-soft);font:12px var(--sans);margin-bottom:8px}
+.timeline-controls button{background:transparent;color:var(--gold-soft);border:1px solid var(--gold);min-width:44px;min-height:44px;font-size:20px}
+.tl{display:flex;flex-direction:row;align-items:stretch;gap:0;overflow-x:auto;border-left:0;padding:0 0 14px;margin:0;scroll-snap-type:x proximity;scrollbar-color:var(--gold) var(--green-deep)}
+.tl-item{flex:0 0 260px;scroll-snap-align:start;padding:24px 18px 10px 0;border-bottom:0;border-top:2px solid var(--gold);margin-top:8px}
+.tl-item:before{left:0;top:-8px;width:14px;height:14px}
+.tl-item h3{font-size:21px}.tl-item p{font-size:16px;line-height:1.4}
+.tl-note{margin-top:12px}
+.atu+.newsletter,.newsletter{margin-top:0}
+@media(max-width:900px){.hero-inner>div:first-child{max-width:540px}.hero-photo:after{background:linear-gradient(90deg,#42060ef5,#5e0b1588),linear-gradient(0deg,#42060ef5,transparent 65%)}.latest-leads{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.latest-leads .lead-card+ .lead-card{border:0;padding-top:0}.latest-leads .lead-card h3{font-size:25px}}
+@media(max-width:560px){.hero-inner{padding:30px 0 14px}.hero-inner>div:first-child{max-width:none}.hero-credit{font-size:9px;bottom:4px}.hero-stats{padding-bottom:18px}.collar-mark img{width:62px;height:62px}.latest-leads{grid-template-columns:1fr}.latest-leads .lead-card+ .lead-card{border-top:1px solid var(--line);padding-top:18px}.tl-item{flex-basis:235px}.timeline-controls span{font-size:11px}}

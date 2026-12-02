@@ -41,8 +41,8 @@
         <h1>Manchester United:<br>history, identity,<br>football culture.</h1>
         <p class="intro">We’re United fans with questions. Independent journalism on the football, the people and the stories that make United, United — from Newton Heath in 1878 to the present day.</p>
         <a class="btn gold" href="#latest">Read the latest →</a>
-        <div class="collar-mark" aria-hidden="true">
-          <svg width="86" height="62" viewBox="0 0 120 86" fill="none"><path d="M14 78 L22 26 L44 14 L60 24 L76 14 L98 26 L106 78 L78 78 L78 44 L60 56 L42 44 L42 78 Z" fill="#7A1220" stroke="#FBF6E9" stroke-width="3"/><path d="M44 14 L60 34 L76 14 L68 10 L60 20 L52 10 Z" fill="#FBF6E9"/><circle cx="60" cy="40" r="2.6" fill="#FBF6E9"/><circle cx="60" cy="48" r="2.6" fill="#FBF6E9"/></svg>
+        <div class="collar-mark">
+          <img src="assets/club-logo.webp" alt="The Collar Up Club circular logo" width="86" height="86">
           <p>The collar is up for a reason. Eric Cantona wore it that way — and so do we, in print.</p>
         </div>
       </div>
@@ -78,7 +78,7 @@
       <button data-cat="Opinion" aria-pressed="false">Opinion</button>
     </div>
     <div class="latest-grid">
-      <article class="lead-card" id="latest-lead"></article>
+      <div class="latest-leads" id="latest-lead"></div>
       <div class="latest-list" id="latest-list"></div>
     </div>
   </section>
@@ -96,7 +96,7 @@
         <button data-era="ferguson" aria-pressed="false">Ferguson</button>
         <button data-era="after" aria-pressed="false">After Ferguson</button>
       </div>
-      <div class="tl" id="tl"></div>
+      <div class="timeline-controls"><button type="button" id="tl-prev" aria-label="Scroll timeline left">←</button><span>Explore the timeline horizontally</span><button type="button" id="tl-next" aria-label="Scroll timeline right">→</button></div><div class="tl" id="tl" tabindex="0" aria-label="Historical timeline"></div>
       <p class="tl-note">Dates, scores and honours cross-checked against the club’s season records and the sources listed in each story. Where sources disagree — and a few famous numbers do — the story says so rather than smoothing it over.</p>
     </div>
   </section>

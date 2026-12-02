@@ -145,8 +145,8 @@ function cardHTML(a){
 }
 function renderLatest(cat){
   var list = ARTICLES.filter(function(a){return a.section==="Latest" && (cat==="all"||a.cat===cat);});
-  var lead = list[0], rest = list.slice(1);
-  byId("latest-lead").innerHTML = lead ? '<img src="'+lead.img+'" alt="'+esc(lead.alt||"")+'"><p class="meta" style="margin-top:14px">'+lead.cat+' · '+lead.date+' · '+lead.read+'</p><h3><a href="#article-'+lead.id+'" data-article="'+lead.id+'">'+lead.title+'</a></h3><p class="dek">'+lead.dek+'</p><a class="readmore" href="#article-'+lead.id+'" data-article="'+lead.id+'">Read the story →</a>' : '<p>No stories in this section yet.</p>';
+  var leads = list.slice(0,2), rest = list.slice(2);
+  byId("latest-lead").innerHTML = leads.length ? leads.map(function(lead){return '<article class="lead-card">'+ '<img src="'+lead.img+'" alt="'+esc(lead.alt||"")+'"><p class="meta" style="margin-top:14px">'+lead.cat+' · '+lead.date+' · '+lead.read+'</p><h3><a href="#article-'+lead.id+'" data-article="'+lead.id+'">'+lead.title+'</a></h3><p class="dek">'+lead.dek+'</p><a class="readmore" href="#article-'+lead.id+'" data-article="'+lead.id+'">Read the story →</a></article>';}).join("") : '<p>No stories in this section yet.</p>';
   byId("latest-list").innerHTML = rest.map(function(a){
     return '<a class="latest-item" href="#article-'+a.id+'" data-article="'+a.id+'"><img src="'+a.img+'" alt="'+esc(a.alt||"")+'" loading="lazy"><span><span class="meta">'+a.cat+' · '+a.date+'</span><h3>'+a.title+'</h3><p>'+a.dek+'</p></span></a>';
   }).join("");
@@ -158,6 +158,7 @@ function renderFeatures(){
   byId("feature-grid").innerHTML = rest.map(function(a){return '<article class="card">'+cardHTML(a)+'</article>';}).join("");
 }
 function renderTimeline(era){
+  byId("tl").scrollLeft=0;
   byId("tl").innerHTML = TIMELINE.filter(function(t){return era==="all"||t.era===era;}).map(function(t){
     return '<div class="tl-item"><span class="tl-year">'+t.y+'</span><h3>'+t.t+'</h3><p>'+t.d+'</p></div>';
   }).join("");
@@ -242,3 +243,6 @@ byId("search").addEventListener("input", function(){
 });
 renderLatest("all"); renderFeatures(); renderTimeline("all"); renderATU();
 if(location.hash.indexOf("#article-")===0){ openArticle(location.hash.replace("#article-","")); }
+
+byId("tl-prev").addEventListener("click",function(){byId("tl").scrollBy({left:-Math.max(260,byId("tl").clientWidth*.8),behavior:"auto"});});
+byId("tl-next").addEventListener("click",function(){byId("tl").scrollBy({left:Math.max(260,byId("tl").clientWidth*.8),behavior:"auto"});});
