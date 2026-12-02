@@ -1,8 +1,193 @@
 <!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The Collar Up Club — an independent Manchester United journal exploring football, history and culture."><title>The Collar Up Club | Independent Manchester United journal</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"><link rel="icon" href="assets/collar.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body>
-<a class="skip" href="#main">Skip to content</a><header class="mast wrap"><a class="brand" href="#home">The Collar Up Club</a><span class="tagline">An independent Manchester United journal</span><div class="actions"><button id="search-toggle" aria-label="Search articles" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button><a class="button" href="#newsletter">Subscribe</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button></div></header>
-<nav id="nav" class="wrap" aria-label="Primary navigation"><a href="#home">Home</a><a href="#latest">Latest</a><a href="#features">Features</a><a href="#archive">United Archive</a><a href="#matchday">Matchday</a><a href="#culture">Culture</a><a href="#opinion">Opinion</a><a href="#about">About</a></nav>
-<div id="search-panel" class="wrap" hidden><label for="search">Search the journal</label><input id="search" type="search" placeholder="Players, history, tactics…"><div id="results" aria-live="polite"></div></div>
-<main id="main"><div id="home-view"><section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><p class="eyebrow">THE COLLAR UP CLUB <span>────</span></p><h1>Manchester United:<br>history, identity,<br>football culture.</h1><p class="intro">We're United fans with questions. Independent journalism on the football, the people and the stories that make United, United.</p><a href="#latest" class="button hero-button">Read the latest →</a></div><div class="hero-art"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Old_Trafford_outside_20060726_1.jpg" alt="Old Trafford stadium exterior, 2006" fetchpriority="high"></div><div class="hero-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Old_Trafford_outside_20060726_1.jpg">André Zahn</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a> · Display cropped</div></div></section>
-<div class="wrap"><section class="section news-section"><div><div class="section-head"><h2>Latest Articles &amp; Analysis</h2><span></span><a href="#latest">More latest articles →</a></div><div id="latest-cards" class="latest-cards"></div></div></section></div><div class="archive-stripe"><div class="wrap"><section class="archive-band"><div class="archive-intro"><p class="archive-kicker">1878 — PRESENT</p><h2>The United Archive.</h2><p>What made United, United? Explore the people, moments and traditions that shaped the club.</p><a class="archive-cta" href="#archive">Explore the archive →</a></div><div id="archive-links" class="archive-links"></div></section></div></div><div class="wrap"><section class="section"><div class="section-head"><h2>Features &amp; Long Reads</h2><span></span><a href="#features">More featured stories →</a></div><div id="featured" class="featured"></div></section></div><div class="newsletter-stripe"><div class="wrap"><aside id="newsletter" class="newsletter"><h2>A letter from the club.</h2><p>Our latest writing, questions and discoveries, straight to your inbox.</p><form name="newsletter" method="POST" data-netlify="true" id="newsletter-form"><input type="hidden" name="form-name" value="newsletter"><label class="sr" for="email">Email address</label><input id="email" name="email" type="email" placeholder="Enter your email address" required><button class="button gold" type="submit">Subscribe →</button></form><p id="form-status" role="status"></p><ul><li>New features and long reads</li><li>Thoughtful analysis and opinion</li><li>Curated archive highlights</li></ul></aside></div></div><div class="wrap"></div></div><section id="page-view" class="wrap" hidden></section></main>
-<footer><div class="wrap footer-inner"><a class="brand" href="#home">The Collar Up Club</a><p>An independent Manchester United journal.</p><div><a href="#about">About &amp; editorial policy</a> · <a href="#privacy">Privacy</a> · <a href="#photo-credits">Photography credits</a></div><small>Independent and unofficial. Not affiliated with Manchester United Football Club.</small></div></footer></body></html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The Collar Up Club — an independent Manchester United journal. Latest news, analysis, features and a full timeline from Newton Heath in 1878 to today.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/collar.svg" type="image/svg+xml">
+<title>The Collar Up Club | Independent Manchester United Journal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast wrap">
+  <div class="mast-top">
+    <div><a class="brand" href="#home" data-home>The Collar Up Club</a><span class="tagline">An independent Manchester United journal</span></div>
+    <div class="mast-actions">
+      <button class="icon-btn" id="search-toggle" aria-label="Search articles" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
+      <a class="btn" href="#newsletter">Subscribe</a>
+    </div>
+  </div>
+  <nav class="primary" aria-label="Primary navigation">
+    <a href="#home" data-home>Home</a><a href="#latest">Latest</a><a href="#timeline">Timeline of United</a><a href="#features">Features</a><a href="#all-things-united">All Things United</a><a href="#about">About</a>
+  </nav>
+  <div id="search-panel" hidden>
+    <label for="search">Search the journal</label>
+    <input id="search" type="search" placeholder="Cantona, Munich, Pochettino, Class of ’92…" autocomplete="off">
+    <div id="results" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="main">
+<div id="home-view">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">The Collar Up Club</p>
+        <h1>Manchester United:<br>history, identity,<br>football culture.</h1>
+        <p class="intro">We’re United fans with questions. Independent journalism on the football, the people and the stories that make United, United — from Newton Heath in 1878 to the present day.</p>
+        <a class="btn gold" href="#latest">Read the latest →</a>
+        <div class="collar-mark" aria-hidden="true">
+          <svg width="86" height="62" viewBox="0 0 120 86" fill="none"><path d="M14 78 L22 26 L44 14 L60 24 L76 14 L98 26 L106 78 L78 78 L78 44 L60 56 L42 44 L42 78 Z" fill="#7A1220" stroke="#FBF6E9" stroke-width="3"/><path d="M44 14 L60 34 L76 14 L68 10 L60 20 L52 10 Z" fill="#FBF6E9"/><circle cx="60" cy="40" r="2.6" fill="#FBF6E9"/><circle cx="60" cy="48" r="2.6" fill="#FBF6E9"/></svg>
+          <p>The collar is up for a reason. Eric Cantona wore it that way — and so do we, in print.</p>
+        </div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img src="assets/reference-photo-323191.jpg" alt="Old Trafford stadium exterior" fetchpriority="high">
+        <figcaption class="hero-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Old_Trafford_outside_20060726_1.jpg">André Zahn</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a> · Display cropped</figcaption>
+      </figure>
+    </div>
+    <div class="wrap"><div class="hero-stats">
+      <div><b>1878</b><span>Founded as Newton Heath LYR</span></div>
+      <div><b>20</b><span>League titles — joint record</span></div>
+      <div><b>3</b><span>European Cups · 1968, 1999, 2008</span></div>
+      <div><b>68</b><span>Major trophies in total</span></div>
+    </div></div>
+  </section>
+  <div class="snapshot"><div class="wrap">
+    <b>United right now</b>
+    <span>19th in the Premier League after 12 games — 8 points (W1 D5 L6)</span>
+    <span>Head coach: Mauricio Pochettino, appointed 13 Nov 2026</span>
+    <span>Last result: United 0–4 Brentford, 28 Nov 2026</span>
+    <span style="opacity:.75">Position as researched 1 Dec 2026; season in progress</span>
+  </div></div>
+
+  <!-- LATEST -->
+  <section class="block wrap" id="latest">
+    <div class="sec-head"><h2>Latest</h2><span class="rule"></span><a href="#latest" data-filter-link="all">All latest →</a></div>
+    <p class="sec-sub">News, matchday reports and analysis, broken down properly — what happened, what it means, and what we make of it. Everything below is as researched on 1 December 2026, with the 2026–27 season reported to 28 November.</p>
+    <div class="tabs" role="group" aria-label="Filter latest articles">
+      <button data-cat="all" aria-pressed="true">All</button>
+      <button data-cat="News" aria-pressed="false">News</button>
+      <button data-cat="Matchday" aria-pressed="false">Matchday</button>
+      <button data-cat="Analysis" aria-pressed="false">Analysis</button>
+      <button data-cat="Opinion" aria-pressed="false">Opinion</button>
+    </div>
+    <div class="latest-grid">
+      <article class="lead-card" id="latest-lead"></article>
+      <div class="latest-list" id="latest-list"></div>
+    </div>
+  </section>
+
+  <!-- TIMELINE — Newton Heath green -->
+  <section class="timeline-band" id="timeline">
+    <div class="wrap">
+      <div class="sec-head"><h2>Timeline of United</h2><span class="rule"></span></div>
+      <p class="sec-sub">Green and gold is where this club starts — the colours of Newton Heath LYR, the railway works team of 1878. So the timeline wears them: green for Newton Heath, gold for the thread that runs from North Road to today.</p>
+      <div class="tl-filters" role="group" aria-label="Filter timeline by era">
+        <button data-era="all" aria-pressed="true">All eras</button>
+        <button data-era="newton" aria-pressed="false">Newton Heath &amp; early years</button>
+        <button data-era="busby" aria-pressed="false">Busby</button>
+        <button data-era="between" aria-pressed="false">Between the greats</button>
+        <button data-era="ferguson" aria-pressed="false">Ferguson</button>
+        <button data-era="after" aria-pressed="false">After Ferguson</button>
+      </div>
+      <div class="tl" id="tl"></div>
+      <p class="tl-note">Dates, scores and honours cross-checked against the club’s season records and the sources listed in each story. Where sources disagree — and a few famous numbers do — the story says so rather than smoothing it over.</p>
+    </div>
+  </section>
+
+  <!-- FEATURES — prominent -->
+  <section class="block wrap" id="features">
+    <div class="sec-head"><h2>Features &amp; Long Reads</h2><span class="rule"></span></div>
+    <p class="sec-sub">The journal’s heart. These are the stories we would still be telling if the league table did not exist — Munich, Cantona, the Class of ’92, Fergie Time, the ground, and who gets to own all of it.</p>
+    <div id="features-lead"></div>
+    <div class="feature-grid" id="feature-grid"></div>
+  </section>
+
+  <!-- ALL THINGS UNITED — green archive banner -->
+  <section class="atu" id="all-things-united">
+    <div class="wrap">
+      <p class="eyebrow">The Archive</p>
+      <h2>All Things United</h2>
+      <p class="sec-sub">A permanent home for the people, periods and stories that define Manchester United. Pick a shelf — every entry opens the stories filed under it.</p>
+      <div class="atu-grid" id="atu-grid"></div>
+      <div class="honours" aria-label="Honours summary">
+        <div><b>20</b><span>League titles</span></div>
+        <div><b>13</b><span>FA Cups</span></div>
+        <div><b>6</b><span>League Cups</span></div>
+        <div><b>3</b><span>European Cups</span></div>
+        <div><b>21</b><span>Charity / Community Shields*</span></div>
+        <div><b>1</b><span>Cup Winners’ Cup</span></div>
+        <div><b>1</b><span>Europa League</span></div>
+        <div><b>1</b><span>UEFA Super Cup</span></div>
+        <div><b>1</b><span>Intercontinental Cup</span></div>
+        <div><b>1</b><span>Club World Cup</span></div>
+      </div>
+      <p style="font-size:14px;color:#CFC79F;margin-top:12px">*21 Shields including 4 shared — a record. The 68-trophy total follows the club seasons list; some comparisons count 69 for Liverpool by including the one-off 1986 Football League Super Cup. We state our counting basis rather than hiding it.</p>
+      <div class="records">
+        <div>
+          <h3>Record appearances</h3>
+          <table><thead><tr><th>Player</th><th class="num">Apps</th><th class="num">Goals</th></tr></thead><tbody>
+            <tr><td>Ryan Giggs (1991–2014)</td><td class="num">963</td><td class="num">168</td></tr>
+            <tr><td>Bobby Charlton (1956–73)</td><td class="num">758</td><td class="num">249</td></tr>
+            <tr><td>Paul Scholes (1994–2013)</td><td class="num">718</td><td class="num">155</td></tr>
+            <tr><td>Bill Foulkes (1952–70)</td><td class="num">688</td><td class="num">9</td></tr>
+            <tr><td>Gary Neville (1992–2011)</td><td class="num">602</td><td class="num">7</td></tr>
+            <tr><td>Wayne Rooney (2004–17)</td><td class="num">559</td><td class="num">253</td></tr>
+          </tbody></table>
+        </div>
+        <div>
+          <h3>Record goalscorers</h3>
+          <table><thead><tr><th>Player</th><th class="num">Goals</th><th class="num">Apps</th></tr></thead><tbody>
+            <tr><td>Wayne Rooney</td><td class="num">253</td><td class="num">559</td></tr>
+            <tr><td>Bobby Charlton</td><td class="num">249</td><td class="num">758</td></tr>
+            <tr><td>Denis Law</td><td class="num">237</td><td class="num">404</td></tr>
+            <tr><td>Jack Rowley</td><td class="num">211</td><td class="num">424</td></tr>
+            <tr><td>Dennis Viollet</td><td class="num">179</td><td class="num">293</td></tr>
+            <tr><td>George Best</td><td class="num">179</td><td class="num">470</td></tr>
+          </tbody></table>
+          <p style="font-size:14px;color:#CFC79F">Law’s 237 and Rowley’s 211 are the standard published figures; our research notes flag them for a final check against the club records list before print publication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="wrap">
+      <div>
+        <h2>A letter from the club.</h2>
+        <p>Our latest writing, questions and discoveries, straight to your inbox. No transfer gossip repeated without checking, no shouting — the journal, by letter.</p>
+        <ul><li>New features and long reads</li><li>Thoughtful analysis and opinion</li><li>Curated archive highlights</li></ul>
+      </div>
+      <div>
+        <p style="margin-top:0">Subscribing opens your email app with a ready-made message — nothing is stored by this page.</p>
+        <a class="mail-btn" href="mailto:hello@thecollarupclub.com?subject=Subscribe%20to%20The%20Collar%20Up%20Club&amp;body=Please%20add%20me%20to%20The%20Collar%20Up%20Club%20newsletter.">Subscribe by email →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap" id="about" style="padding-bottom:56px">
+    <div class="sec-head"><h2>About the journal</h2><span class="rule"></span></div>
+    <p class="sec-sub" style="max-width:52em">The Collar Up Club is an independent Manchester United journal: history, tactical analysis of previous games, transfer stories checked properly, and what makes United special — Munich and the Busby Babes, the Class of ’92, Ferguson, the Treble, Fergie time and squeaky bum time. Curious and journal-like, not shouty news. Independent and unofficial — not affiliated with Manchester United Football Club. Facts on this page were researched on 1 December 2026 from the sources credited in each story; the 2026–27 season was in progress and is reported only to 28 November 2026.</p>
+  </section>
+</div>
+
+<section id="article-view" class="wrap hidden" aria-live="polite"></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="f-top">
+    <div><a class="brand" href="#home" data-home style="font-size:26px">The Collar Up Club</a><br>An independent Manchester United journal.</div>
+    <div><a href="#latest">Latest</a> · <a href="#timeline">Timeline</a> · <a href="#features">Features</a> · <a href="#all-things-united">All Things United</a></div>
+  </div>
+  <p>Independent and unofficial. Not affiliated with Manchester United Football Club. Photo credits: Old Trafford exterior — André Zahn, CC BY-SA 2.0 DE via Wikimedia Commons; Munich clock — Sky Sports; Cantona collar — SoccerBible; Sir Alex Ferguson — Sky Sports; Old Trafford aerial — The Anfield Wrap; United celebration — talkSPORT; green-and-gold supporters — TNT Sports.</p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
