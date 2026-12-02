@@ -233,3 +233,9 @@ footer a{color:var(--ink)}
 .prevnext a{text-decoration:none;color:var(--ink)}
 .prevnext a:hover{color:var(--maroon-bright);text-decoration:underline}
 .prevnext span{color:var(--ink2)}
+
+.tabs a{background:transparent;border:1.5px solid var(--ink);color:var(--ink);padding:9px 16px;font-weight:700;font-size:14px;text-decoration:none}
+.tabs a[aria-current="page"]{background:var(--maroon);border-color:var(--maroon);color:#FFF7E6}
+.latest-more a{background:transparent;border:1.5px solid var(--ink);color:var(--ink);padding:10px 18px;font-weight:700;font-size:14px;text-decoration:none;display:inline-block}
+.latest-more a:hover{background:var(--maroon);border-color:var(--maroon);color:#FFF7E6}
+.atu-tile{text-decoration:none}

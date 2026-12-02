@@ -15,14 +15,14 @@
 <body>
 <header class="mast wrap">
   <div class="mast-top">
-    <div><a class="brand" href="#home" data-home>The Collar Up Club</a><span class="tagline">An independent Manchester United journal</span></div>
+    <div><a class="brand" href="index.html">The Collar Up Club</a><span class="tagline">An independent Manchester United journal</span></div>
     <div class="mast-actions">
       <button class="icon-btn" id="search-toggle" aria-label="Search articles" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
       <a class="btn" href="#newsletter">Subscribe</a>
     </div>
   </div>
   <nav class="primary" aria-label="Primary navigation">
-    <a href="#home" data-home>Home</a><a href="#latest">Latest</a><a href="#timeline">Timeline of United</a><a href="#features">Features</a><a href="#all-things-united">All Things United</a><a href="#about">About</a>
+    <a href="index.html">Home</a><a href="#latest">Latest</a><a href="#timeline">Timeline of United</a><a href="#features">Features</a><a href="#all-things-united">All Things United</a><a href="#about">About</a>
   </nav>
   <div id="search-panel" hidden>
     <label for="search">Search the journal</label>
@@ -69,20 +69,20 @@
 
   <!-- LATEST -->
   <section class="block wrap" id="latest">
-    <div class="sec-head"><h2>Latest</h2><span class="rule"></span><a href="#latest" data-filter-link="all">All latest →</a></div>
+    <div class="sec-head"><h2>Latest</h2><span class="rule"></span><a href="latest.html">All latest →</a></div>
     <p class="sec-sub">News, matchday reports and analysis, broken down properly — what happened, what it means, and what we make of it. The latest six stories are below. Older stories are still on the site, in the archive, in search, and under All Things United.</p>
-    <div class="tabs" role="group" aria-label="Filter latest articles">
-      <button data-cat="all" aria-pressed="true">All</button>
-      <button data-cat="News" aria-pressed="false">News</button>
-      <button data-cat="Matchday" aria-pressed="false">Matchday</button>
-      <button data-cat="Analysis" aria-pressed="false">Analysis</button>
-      <button data-cat="Opinion" aria-pressed="false">Opinion</button>
+    <div class="tabs" role="group" aria-label="Latest articles by category">
+      <a href="latest.html" aria-current="page">All</a>
+      <a href="latest/news.html">News</a>
+      <a href="latest/matchday.html">Matchday</a>
+      <a href="latest/analysis.html">Analysis</a>
+      <a href="latest/opinion.html">Opinion</a>
     </div>
     <div class="latest-grid">
       <div class="latest-leads" id="latest-lead"></div>
       <div class="latest-list" id="latest-list"></div>
     </div>
-    <div class="latest-more"><button id="latest-toggle" type="button" hidden>Show all latest stories</button></div>
+    <div class="latest-more"><a href="latest.html">Show all latest stories →</a></div>
   </section>
 
   <!-- EXPLORE — beyond the news -->
@@ -91,12 +91,12 @@
     <p class="sec-sub">The news is only a thin slice of this journal. United are also a history, a way of playing, a culture, an academy and a record book. Flick through them here.</p>
     <div class="explore-controls"><button type="button" id="ex-prev" aria-label="Scroll explore left">←</button><span>Flick through the journal</span><button type="button" id="ex-next" aria-label="Scroll explore right">→</button></div>
     <div class="explore-track" id="explore-track" tabindex="0" aria-label="Beyond the news carousel">
-      <a class="explore-card" href="#all-things-united" data-shelf="eras"><img src="assets/explore-history-resilience.png" alt="White flowers rest on a supporter’s scarf beneath a memorial clock." loading="lazy"><span class="meta">The journal</span><h3>History &amp; resilience</h3><p>Munich, the Busby Babes, and how the club rebuilt.</p></a>
-      <a class="explore-card" href="#all-things-united" data-shelf="tactics"><img src="assets/explore-tactics-analysis.png" alt="Two attacking runs marked on a tactics board beside a stopwatch." loading="lazy"><span class="meta">The journal</span><h3>Tactics &amp; analysis</h3><p>How United play, how late goals were trained, and why this season fell apart.</p></a>
-      <a class="explore-card" href="#all-things-united" data-shelf="culture"><img src="assets/explore-culture.png" alt="A number seven with his collar raised faces a terrace of scarf-holding supporters." loading="lazy"><span class="meta">The journal</span><h3>Culture</h3><p>Cantona, the collar, the songs and the Stretford End.</p></a>
-      <a class="explore-card" href="#all-things-united" data-shelf="academy"><img src="assets/explore-academy.png" alt="A young player carries his boots through the tunnel towards the first-team pitch." loading="lazy"><span class="meta">The journal</span><h3>Academy</h3><p>Who comes through, and what the Class of ’92 still means.</p></a>
-      <a class="explore-card" href="#all-things-united" data-shelf="record"><img src="assets/explore-records-data.png" alt="A trophy stands on an open record book beside a fountain pen and tally marks." loading="lazy"><span class="meta">The journal</span><h3>Records &amp; data</h3><p>Honours, appearances, goalscorers — the numbers, stated properly.</p></a>
-      <a class="explore-card" href="#all-things-united" data-shelf="ownership"><img src="assets/explore-ownership-identity.jpg" alt="Supporters raise green-and-gold scarves beneath a stadium boardroom window." loading="lazy"><span class="meta">The journal</span><h3>Ownership &amp; identity</h3><p>Who owns United now, and what that does to the club.</p></a>
+      <a class="explore-card" href="shelves/eras.html"><img src="assets/explore-history-resilience.png" alt="White flowers rest on a supporter’s scarf beneath a memorial clock." loading="lazy"><span class="meta">The journal</span><h3>History &amp; resilience</h3><p>Munich, the Busby Babes, and how the club rebuilt.</p></a>
+      <a class="explore-card" href="shelves/tactics.html"><img src="assets/explore-tactics-analysis.png" alt="Two attacking runs marked on a tactics board beside a stopwatch." loading="lazy"><span class="meta">The journal</span><h3>Tactics &amp; analysis</h3><p>How United play, how late goals were trained, and why this season fell apart.</p></a>
+      <a class="explore-card" href="shelves/culture.html"><img src="assets/explore-culture.png" alt="A number seven with his collar raised faces a terrace of scarf-holding supporters." loading="lazy"><span class="meta">The journal</span><h3>Culture</h3><p>Cantona, the collar, the songs and the Stretford End.</p></a>
+      <a class="explore-card" href="shelves/academy.html"><img src="assets/explore-academy.png" alt="A young player carries his boots through the tunnel towards the first-team pitch." loading="lazy"><span class="meta">The journal</span><h3>Academy</h3><p>Who comes through, and what the Class of ’92 still means.</p></a>
+      <a class="explore-card" href="shelves/record.html"><img src="assets/explore-records-data.png" alt="A trophy stands on an open record book beside a fountain pen and tally marks." loading="lazy"><span class="meta">The journal</span><h3>Records &amp; data</h3><p>Honours, appearances, goalscorers — the numbers, stated properly.</p></a>
+      <a class="explore-card" href="shelves/ownership.html"><img src="assets/explore-ownership-identity.jpg" alt="Supporters raise green-and-gold scarves beneath a stadium boardroom window." loading="lazy"><span class="meta">The journal</span><h3>Ownership &amp; identity</h3><p>Who owns United now, and what that does to the club.</p></a>
     </div>
   </section>
 
@@ -195,12 +195,11 @@
   </section>
 </div>
 
-<section id="article-view" class="wrap hidden" aria-live="polite"></section>
 </main>
 
 <footer><div class="wrap">
   <div class="f-top">
-    <div><a class="brand" href="#home" data-home style="font-size:26px">The Collar Up Club</a><br>An independent Manchester United journal.</div>
+    <div><a class="brand" href="index.html" style="font-size:26px">The Collar Up Club</a><br>An independent Manchester United journal.</div>
     <div><a href="#latest">Latest</a> · <a href="#timeline">Timeline</a> · <a href="#features">Features</a> · <a href="#all-things-united">All Things United</a></div>
   </div>
   <p>Independent and unofficial. Not affiliated with Manchester United Football Club. Photo credits: Old Trafford exterior — André Zahn, CC BY-SA 2.0 DE via Wikimedia Commons; Munich clock — Sky Sports; Cantona collar — SoccerBible; Sir Alex Ferguson — Sky Sports; Old Trafford aerial — The Anfield Wrap; United celebration — talkSPORT; green-and-gold supporters — TNT Sports.</p>

@@ -449,15 +449,6 @@ function renderLatest(cat){
   byId("latest-list").innerHTML = rest.map(function(a){
     return '<a class="latest-item latest-item-text" href="articles/'+a.id+'.html"><span><span class="meta">'+a.cat+' · '+a.date+'</span><h3>'+a.title+'</h3><p>'+a.dek+'</p></span></a>';
   }).join("");
-  var toggle = byId("latest-toggle");
-  if(toggle){
-    if(list.length > 6){
-      toggle.hidden = false;
-      toggle.textContent = latestExpanded ? "Show fewer latest stories ↑" : "Show all " + list.length + " latest stories ↓";
-    } else {
-      toggle.hidden = true;
-    }
-  }
 }
 function renderFeatures(){
   var feats = ARTICLES.filter(function(a){return a.section==="Features";});
@@ -473,38 +464,9 @@ function renderTimeline(era){
 }
 function renderATU(){
   byId("atu-grid").innerHTML = ATU.map(function(s){
-    return '<button class="atu-tile" data-shelf="'+s.k+'"><span class="n">'+s.n+'</span><b>'+s.t+'</b><span>'+s.d+'</span></button>';
+    return '<a class="atu-tile" href="shelves/'+s.k+'.html"><span class="n">'+s.n+'</span><b>'+s.t+'</b><span>'+s.d+'</span></a>';
   }).join("");
 }
-function closeView(){
-  byId("article-view").classList.add("hidden");
-  byId("home-view").classList.remove("hidden");
-  window.scrollTo(0,0);
-}
-/* events */
-document.addEventListener("click", function(e){
-  var home = e.target.closest("[data-home]");
-  if(home){ e.preventDefault(); closeView(); window.scrollTo(0,0); return; }
-  var shelf = e.target.closest("[data-shelf]");
-  if(shelf){
-    var s = ATU.filter(function(x){return x.k===shelf.getAttribute("data-shelf");})[0];
-    var matches = ARTICLES.filter(function(a){return s.match.indexOf(a.cat)>-1;});
-    byId("article-view").innerHTML = '<button class="back" id="back-btn">← Back to the journal</button><p class="meta">All Things United · '+s.n+'</p><h1>'+s.t+'</h1><p class="standfirst">'+s.d+'</p><div class="feature-grid" style="margin-top:24px">'+
-      (matches.length ? matches.map(function(a){return '<article class="card">'+cardHTML(a)+'</article>';}).join("") : '<p>No stories filed here yet.</p>')+'</div>';
-    byId("home-view").classList.add("hidden");
-    byId("article-view").classList.remove("hidden");
-    window.scrollTo(0,0);
-    byId("back-btn").addEventListener("click", closeView);
-  }
-});
-document.querySelectorAll(".tabs button").forEach(function(b){
-  b.addEventListener("click", function(){
-    document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true");
-    latestExpanded = false;
-    renderLatest(b.getAttribute("data-cat"));
-  });
-});
 document.querySelectorAll(".tl-filters button").forEach(function(b){
   b.addEventListener("click", function(){
     document.querySelectorAll(".tl-filters button").forEach(function(x){x.setAttribute("aria-pressed","false");});
@@ -524,7 +486,6 @@ byId("search").addEventListener("input", function(){
   var hits = ARTICLES.filter(function(a){ return (a.title+" "+a.dek+" "+a.cat+" "+a.body.replace(/<[^>]+>/g," ")).toLowerCase().indexOf(q) > -1; });
   byId("results").innerHTML = hits.length ? hits.map(function(a){return '<a href="articles/'+a.id+'.html">'+a.title+' <span style="color:var(--ink2);font-family:var(--sans);font-size:12px;text-transform:uppercase;letter-spacing:.07em">'+a.section+' · '+a.cat+'</span></a>';}).join("") : '<p>No matches — try a name, a year, or a trophy.</p>';
 });
-byId("latest-toggle").addEventListener("click", function(){ latestExpanded = !latestExpanded; renderLatest(latestCat); });
 renderLatest("all"); renderFeatures(); renderTimeline("all"); renderATU();
 
 byId("tl-prev").addEventListener("click",function(){byId("tl").scrollBy({left:-Math.max(260,byId("tl").clientWidth*.8),behavior:"auto"});});
