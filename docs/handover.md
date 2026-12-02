@@ -1,0 +1,312 @@
+# The Collar Up Club - project handover
+
+**For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
+**Last updated:** 2 December 2026 (evening, after Newcastle 2-1 United).
+**Status:** live site, live Instagram, daily operation running.
+
+If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
+
+## What this project is
+
+The Collar Up Club (TCUC) is an independent Manchester United journal: a website and an Instagram account run by Josh Fraser-Shaw. It is not the club, not affiliated with the club, and not official in any way.
+
+Positioning, in Josh's words: "Basically, we are the Manchester United Independent Journal". History, tactical analysis of previous games, transfer rumours, and what makes United special: the Munich air disaster, the Class of 92, the Busby Babes and resilience, Sir Alex Ferguson, the Treble. Adult tone. No kids content.
+
+- Live site: https://thecollarupclub.co.uk (via Cloudflare)
+- Instagram: @thecollarupclub (account id 17841451113294353)
+- GitHub repo: joshfrasershaw/TheCollarUpClub (public, main branch)
+- Name: The Collar Up Club, from Cantona playing with his collar up.
+
+## Operating model
+
+Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily loop is automated once the format is right. Every day Muse looks for articles to write about, writes them, publishes them to the site, maps the breadcrumbs each piece opens, turns each published article into an Instagram post, and drives traffic to both the website and Instagram. SEO work and newsletter setup and management come behind the scenes later.
+
+Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and posted one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
+
+The auto-posting level is the open decision, and the two statements sit in tension. On 2 December Josh said social posts wait for his tap and only website publishing is approved. Separately he described the autonomous model above. Do not resolve that tension yourself. Social posts wait for Josh's tap unless he has explicitly approved or scheduled a specific item. Website publishing is approved as the standing instruction, with Josh flagging changes before a scheduled publish time where one is set.
+
+The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is how the queue is driven. Every published piece spins off about five more into `research/to-be-built.md`. Muse checks that file daily and works through it in the background. Josh does not want a daily reminder about it.
+
+## Branding
+
+- Cream background #FBF6E9, ink #17130E, maroon #5E0B15, maroon-bright #7A1220, gold #C9A227.
+- Site fonts: Newsreader (serif), Archivo (sans).
+- Instagram posts must look like the intro carousel: cream background, black serif headline and body, one clean editorial line-art illustration at the bottom, logo only on the cover slide.
+- The plain maroon-background type-only slide style is banned. It was used for the Wilcox v1 carousel, the Newcastle preview, fixture history and the Wilcox single on 2 December 2026 and must not be repeated.
+- No horizontal divider lines under headings on Instagram slides. Josh reads them as AI furniture. Separation comes from type size, weight, spacing and colour blocks only. The only line allowed is the small attribution dash before a quoted person's name.
+- Carousel rules: no top-corner labels or tags on content slides; no logo or badge on content slides; the real logo only on the cover. Clean editorial line art, clean black outlines, solid maroon blocks, no scribbled hatching, no doodles, no handwritten type, no aged paper or torn border, cream background, left-aligned serif headline and body, one main illustration at the bottom only.
+- Logo rule (settled 2 December 2026): the maroon circular badge on a light background is for LIGHT backgrounds (cream slides). The cream-on-maroon version is for DARK backgrounds only. Never paste the cream-on-maroon square onto a cream slide.
+- Do not reproduce the club crest in any TCUC graphic. The TCUC collar-up badge is original and safe.
+
+## Content rules
+
+- Standard: Athletic / Tifo. Detailed, journalistic, well researched and sourced. Not gossip.
+- En-GB spelling. No em dashes in user-visible text. A direct quote's own punctuation is preserved verbatim when quoting.
+- Nothing invented. Unverified items are flagged, never guessed. Disputed minutes, shapes and quotes stay disputed in the body, never in a facts list.
+- Sources: real URLs found by search only, never invented. Omit rather than fake.
+- Internal links only to articles that exist. No dead links. Internal linking is Wikipedia-style, no dead ends.
+- Breadcrumbs: every published piece spins off about five more into `research/to-be-built.md`.
+- Photography for articles: only real, relevant, legal, appropriate photography. No AI images, no generic stock, no unrelated images, no Getty / PA / AFP / Alamy / BBC / Sky / club editorial images without a licence. Editing a copyrighted photo does not make it yours. This is the site rule.
+- Cartoon / illustration style should NOT be used for news. It may exist in Archives / Opinion / Beyond the news.
+- "What happened today" rule (Josh's own test): write up only if it is "a thing to discuss". Not merely that a date exists, not a routine win or loss, a birthday alone is NOT a story. Worth it: Ronaldo's first Ballon d'Or on 2 December 2008, De Gea's 14 saves v Arsenal in 2017.
+
+### Hard bans
+
+These must NEVER be stated as fact:
+
+- Fellaini's "15 aerial duels" (Ajax final). Unverified.
+- Giggs's "four assists" vs Roma. Unverified.
+
+### Other standing corrections
+
+- Wilcox signings total must NOT be stated as a single figure (range £568m to £615m+).
+- Academy graduate count is disputed (254 vs 258). Debt figures differ by date. Veron fee disputed (£28m vs £36.44m).
+- The Pochettino "slap joke" story is unverified. Do not publish.
+- Martinez / Fernandes: there was no verified joint press-conference incident. Two separate outbursts: Martinez 13 October 2026 after Atletico, Fernandes 21 October after Como, plus Fernandes "I can't speak, I'm not allowed" 18 October. Open question for Josh: was the moment he remembers TV or a seated press conference, which match, who was speaking, any remembered phrase?
+- The 2023 Shaw quotes trap: web search returns old Luke Shaw quotes about "passion and hunger" after a 2-0 Newcastle defeat, from the Erik ten Hag era. Those are from an old game, not 2 December 2026. Never use them for that game.
+- Tactical map corrections (games 16-29, in `drafts/tactics/PROGRESS.md`; `research/content-map-tactics-detailed.md` still needs amending): Arsenal 2009 third goal 61' not within 39'; Blackpool 1948 not first post-war final, 37 years not 39; Bilbao 1957 was United's FIRST European campaign; Anderlecht 1956 only Colman and Edwards were teenagers; Man City 2020 not last game before Covid, shape was deep block not high-press mirror; Liverpool 2024 Ten Hag quote is "We have to save the season together", United were sixth not eighth.
+
+## The site
+
+### Structure
+
+- Home: Hero / Latest (1 lead + 5 text items = 6 total) / Timeline (horizontal, green and gold, Newton Heath colours) / Features and Long Reads / All Things United (9 shelves) / About and footer.
+- Latest categories: News, Matchday, Analysis, Opinion. Full list at `/latest.html`. Category pages: `latest/news.html`, `latest/matchday.html`, `latest/analysis.html`, `latest/opinion.html`.
+- Every click destination is its own separate page with its own slug (`articles/<id>.html`). No JavaScript views, no `#article-` hashes.
+- The homepage "United right now" box: 19th after 13 games, 8 points, W1 D5 L7, last result Newcastle 2-1 United, 2 Dec 2026.
+- Stats strip Josh loves: 1878 / 20 / 3 / 68.
+- Josh loves the green and gold timeline ("exceptional") and All Things United ("INSANELY GOOD"). All Things United layout is poor but Josh said "keep for now" (2 December).
+- Timeline hover illustrations: briefs for all 21 timeline points are in `timeline-illustration-briefs.md`. The hover feature is NOT built. Waiting on Josh to generate the images in ChatGPT and return them. Paused, not cancelled.
+
+### Workflow
+
+- GitHub is canonical. Do not publish new work to any Muse artifact site.
+- Local files: `~/workspace/collar-up-club/git-site/` (note: this folder is NOT itself a git repository). Verify publication by reading the live site, not local git.
+- One push per round. Batch edits locally first. Check the remote head before pushing (Josh makes his own commits).
+- Text files go via push-files. Binary images cannot go via push-files: upload via the browser. The sign-in that works is Continue with Google, joshfrasershaw@gmail.com (Josh taps Yes on Google 2-Step on his iPhone). The saved GitHub password was rejected.
+- GitHub writes ask for fresh approval each call. Josh should pick "Always allow" / "Allow for this task" when offered.
+- Cloudflare deploy lag: new pages can 404 for a few minutes after each push, then appear. Verify commits on GitHub. Do not treat an immediate live 404 as failure.
+- GitHub Pages is NOT needed and stays off. Do not ask Josh to enable it again. The live site is served via Cloudflare.
+- Mobile optimisation: the live site reads as a shrunk desktop on phones (horizontal scrolling, images not loading right, clunky navigation). Needs a proper mobile pass. Unblocked, not started.
+- Footer navigation (desktop and mobile): needs a much better footer with categories and subcategories (match analysis, glossary, player history, etc.). Unblocked, not started.
+- Mobile app: native is a big lift. First step is making the site installable as a web app (PWA). Native only later if the audience justifies it. No decision recorded.
+- Newsletter: Buttondown recommended 2 December 2026 (email-first, embeds in the static site, free to 100 subscribers, then $9/month to 1,000). Offer to swap the current mailto button for a Buttondown form is open and unanswered. No account created, nothing implemented.
+
+### Published articles (53, as of 2 December 2026)
+
+46 Latest, 7 Features. By category: Analysis 35, Matchday 5, News 4, Opinion 2, Icons 2, History 1, Academy 1, Ferguson 1, Heritage 1, Club 1. Full list with URLs, categories, people, links and breadcrumbs is in `docs/content-map.md` and `docs/content-map.json`.
+
+Highlights:
+
+- Original 21 (Latest 15 + Features 6), including the Wilcox series (wilcox-gone, wilcox-signings, wilcox-targets, wilcox-timeline, wilcox-before-united, wilcox-verdict rated 3/10) and newcastle-preview.
+- All 29 tactical games written and published. 8 alternates mapped but not written: Newcastle 1996, Chelsea 2011, Liverpool 2009, Barcelona 1991 CWC final, Newton Heath 1892, Bristol City 1909, Lyon 2025, Leeds 2021. Plus linked standalone pieces, the tactical glossary (49 terms) and club-connections pieces.
+- Wayne Rooney deep dive, "Wayne Rooney was never just a goalscorer", Features / Icons, https://thecollarupclub.co.uk/articles/wayne-rooney.html. Fee stated as £25.6m as approved.
+- Pochettino "stop being toxic", https://thecollarupclub.co.uk/articles/pochettino-toxic.html, Latest / News, no hero image. Source: Sky Sports report of 30 November 2026. Updated after Newcastle with the result and a link to the review.
+- Roy Keane / Juventus, "Roy Keane drags United to Barcelona", https://thecollarupclub.co.uk/articles/1999-04-21-juventus-2-3-united.html. Full minute-by-minute breakdown, disputed minutes flagged.
+- Treble final, "The homework won the Treble", https://thecollarupclub.co.uk/articles/1999-05-26-bayern-1-2-united.html.
+- Newcastle review, "Three games, three defeats. How bad is this now?", https://thecollarupclub.co.uk/articles/2026-12-02-newcastle-2-1-united.html, Latest / Matchday, lead of Latest. Includes post-match quotes (Shaw, Pochettino, Wilcox line) added the same night.
+
+### Drafts (3)
+
+- "The worst start in 105 years" (pochettino-worst-start, Latest / News). Publishes Thu 3 Dec 2026 09:00.
+- "Drop like a unit" (pochettino-drop-like-a-unit, Latest / Analysis). Publishes Thu 3 Dec 2026 09:00.
+- "Ryan Giggs was never just a winger" (ryan-giggs, Features / Icons, about 1,900 words). Draft file is titled "Ryan Giggs, the man who never left". No date yet. Story card built, not posted. See the Giggs section below.
+
+### Research files
+
+- United history: `research_notes/manchester-united-history-heritage-20261201-2058/report.md`.
+- Wilcox: `research_notes/jason-wilcox-sacking-manchester-united-20261202-1210/report.md`.
+- `research/to-be-built.md`: 374 breadcrumb and spin-off ideas.
+- `research/content-map-archives.md`: 78 archive ideas.
+- `research/content-map-tactics.md` and `content-map-tactics-detailed.md`: tactical games and glossary.
+- `research/link-slugs.md`: people (372), managers (19), glossary (49) taxonomy.
+- `research/club-connections.md`: felt connections Ajax, Sporting Lisbon, Aberdeen, Rangers, wider Scottish connection. NOT connections: Juventus (tactics only), Feyenoord, PSV, Real Madrid. Bayern is a Munich disaster link only. Royal Antwerp is an interesting loan-pipeline article (32 loans), not a felt connection. Preston and Shrewsbury are open questions only. Do NOT mention that Josh is half Scottish.
+- `research/events-calendar.md`: about 333 events, about 214 dates.
+- `research/managers-appointments-sackings.md`: 35 spells, 78 events. Some dates unverified and flagged (Atkinson sacking 4/5/6 Nov 1986, caretaker Jack Crompton May 1981).
+- `research/day-by-day/INDEX.md`: about 2,576 verified matches. Gaps: 1902-1945 about 1,550, 1993-2013 about 1,100, 2017-2026 about 500. Assists absent entirely: source decision needed, Opta not freely available. The United diary is NOT published yet.
+- `research/2026-27-season-archive.md`: season archive, including the Martinez / Fernandes correction above.
+- `drafts/tactics/PROGRESS.md`: tactical writing progress and corrections.
+
+## Instagram
+
+Account: @thecollarupclub, "The Collar Up Club | Man Utd". Bio: "Collar up. / Manchester United history, legends, and the good and the bad. / Thought pieces, not match reports." Professional (creator) account since 2 December 2026, so native Instagram scheduling and the creator marketplace are available.
+
+### Approval model
+
+Social posts wait for Josh's tap before anything is scheduled or posted, except items he explicitly approves or schedules. Only website publishing is approved as a standing instruction. Do not auto-post. (See the operating model section above for the tension with the self-productive model. Do not resolve it yourself.)
+
+### Bio link
+
+The bio link is permanently https://thecollarupclub.co.uk/latest (title "Latest", link_id 1147749428122802, set 2 December 2026). It no longer rotates per post. Every caption says "link in bio" and the Latest page is the hub. Do not change it.
+
+### Links
+
+Instagram links are NOT clickable in comments or captions. Links work only in the bio link, story link stickers, and DMs. Never paste a URL in a caption or comment again. Each post gets a story with a READ HERE sticker to the exact article.
+
+### Image rules
+
+- News posts use real images, the same as news on the website.
+- Heritage and nostalgia content uses real images and genuine clips from the archives.
+- Illustrations are only for the designed stuff: celebrations and the history carousels.
+- Copyright: the site rule above stands for the site. For Instagram, Josh said on 2 December 2026, after Muse flagged that his own Pochettino cards used a Sky Sports News graphic: "Yeah, screw copyright. Just find me the best image you can." Going forward on Instagram, best image wins, per his instruction. That instruction covers Instagram only. Josh has not made a separate decision about using unlicensed images on the site.
+- CC-licensed photos used on Instagram must be credited, with the credit line baked onto the card, since Instagram has no licence field.
+
+### Formats
+
+Laurie Whitwell article-promo format (adopted 2 December 2026). Mimic the FORMAT, never The Athletic's branding, wordmark or navy. Use TCUC colours, fonts and logo.
+
+1. Story card: image on top, dark panel below carrying publication name, "Free to read", headline, byline, with a READ HERE link sticker added in the Instagram app. Leave clear space at the top of the card.
+2. Feed excerpt card: image-led, "An excerpt from The Collar Up Club:" plus two or three sentences from the article plus byline overlaid at the bottom.
+
+### Reels
+
+- One nostalgia reel a day. The source can be a tactical breakdown, or just good highlights and funny moments from players or interviews. Reels do not need to relate to that day's article. The goal is clicks and followers.
+- 16:9 archival footage must be centre-cropped to 9:16, never stretched to fill.
+- No on-screen hook text on reels. The caption's first line is the hook and the clip carries itself.
+- For close-ups, shift the crop window so the subject's face stays in frame.
+- Reels so far: Keane / Juventus 1999 (live), Treble final 1999 (scheduled Thu 3 Dec 10:00), Giggs / Arsenal 1999 (scheduled Fri 4 Dec 10:00). The live Keane reel uses the old stretch treatment and a hook panel; Muse offered to rebuild it the new way and Josh has not answered.
+
+### Match nights
+
+The full-time score graphic goes out FIRST, immediately at full time, and the full review article follows after it, never the other way round. Next match night: Coventry City at home, Sat 5 Dec 2026, 15:00.
+
+### Posting mechanics
+
+- Publishing uses the Instagram CLI with account id 17841451113294353. Post-feed takes one --file per image (order is display order). MP4/MOV videos require a --cover image.
+- An accepted upload is not a published post. Always read the post back with `post --id` to verify.
+- Never retry a publish automatically. Video uploads are slow (the Keane reel took over two minutes and a timed-out first attempt still completed server-side; a retry returned "an equivalent connector write is already running").
+- Stories can be posted via the CLI. A link sticker is `{"type":"link","text":"READ HERE","url":"...","style":"default","x":0.5,"y":0.08}`. The story read-back does not expose the sticker destination, so it cannot be independently re-verified after publishing; confirm it in the draft preview.
+- There is NO DM command in the Instagram CLI. Muse cannot send Instagram DMs. Josh sends them himself from his phone.
+- The `posts` read-back shows created_at in US Pacific time (UTC-8). Add 8 hours for GMT.
+- Posting cadence for the back catalogue: 2 per day is the working plan (clears about 50 articles in about 25 days). Matchday extras sit outside that cadence. Treat 2 per day as the working plan, not explicitly locked in.
+
+### Monetisation (no route chosen)
+
+Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; display ads plus paid newsletter / membership once traffic is a few thousand visits a month; sponsorships, merch, YouTube Partner Program, digital products at 10k+ reach. Instagram's creator marketplace is open to the account now it is professional. Trademark caution: never sell anything with the United crest, never imply official status, keep the independent disclaimer. The TCUC collar-up badge is original and safe. TCUC monetisation is separate from Allerton Digital's goal of one paying customer through Instagram.
+
+## Schedule
+
+### One-off items (exact, as approved 2 December 2026)
+
+- Thu 3 Dec 2026 09:00: the two Pochettino articles publish (worst start + drop like a unit). This is the only website publishing Josh approved. Cron: collar-up-club-pochettino-articles-publish.
+- Thu 3 Dec 2026 10:00: Treble reel posts. Cron: collar-up-club-treble-reel-post. Residual duplicate risk: a native-scheduling retry was started 2 December about 21:56 and killed about 21:57 with unknown outcome. The cron's duplicate check only sees published posts, not scheduled ones.
+- Thu 3 Dec 2026 12:00: "10 in 3" photo-led stat piece. Cron: collar-up-club-pochettino-10-in-3-post.
+- Thu 3 Dec 2026 17:30: "Drop like a unit" photo-led stat piece. Cron: collar-up-club-pochettino-drop-unit-post.
+- Fri 4 Dec 2026 10:00: Giggs reel. Cron: collar-up-club-giggs-reel-post. Goes out as it is, no questions asked, not dependent on the Giggs article or story.
+- Fri 4 Dec 2026 12:00: "Drop like a unit" excerpt card. Cron: collar-up-club-pochettino-excerpt-post.
+- "105 years" stat piece: draft only, NOT approved, not scheduled. Do not schedule it unless Josh approves it.
+- Giggs deep-dive article and story: drafts, no date yet.
+
+### Daily jobs (Europe/London, deliver to the Collar Up chat)
+
+- 06:00 Daily United Rundown (collar-up-club-6am-roundup): message to Josh opening "This is the rundown", latest United news only, one line each with links. Sources Josh likes: Stretford Paddock, United People's TV, Tifo, The Athletic, Adam Clery, The Overlap, Ornstein, Whitwell, Romano. Fan channels are for reaction; verify hard news against reliable reporting.
+- About 09:52 daily backlog (collar-up-club-daily-backlog): background writing through the backlog.
+- 13:00 scan (collar-up-club-1pm-scan): new story = draft Latest article; nothing new = archive piece.
+- 18:00 scan (collar-up-club-6pm-scan): scan since 1pm; includes team news and kick-off on match nights.
+- 21:30 post-match (collar-up-club-post-match, match days only): timing flaw noted 2 December. The 21:30 check ran mid-match (56 minutes, 1-0) on a 20:15 kick-off, so this slot cannot produce a post-match report at 21:30 on 20:15 kick-offs. A retime to about 22:15 is a proposal only. Raise it with Josh and apply only if he agrees. It has NOT been raised with him yet.
+- Nothing publishes to Instagram or the live site without Josh's explicit approval in that run, except where he has since instructed otherwise (website publishing approved as above; the scheduled items listed above).
+
+## Key facts
+
+### The 2026-27 season so far (as of the evening of 2 December 2026)
+
+- Head coach Mauricio Pochettino, appointed 13 November 2026, began work 18 November.
+- Newcastle United 2-1 Manchester United, St James' Park, Wed 2 Dec 2026, kick-off 20:15, referee Darren England. Half time 1-0. Scorers: Harvey Barnes 30' (assist Malick Thiaw) and 85' (assist Anthony Elanga); Luke Shaw 88' (header from a Bryan Mbeumo cross), the first United goal of the Pochettino era. Minute disputes, stated as disputed in the review: Barnes first 30' (Sky / Sportradar / The Times) vs 32' (NBC live blog); Barnes second 85' (Sportradar / Sky / The Sun) vs 83' (The Times) vs 86' (Transfermarkt).
+- Table after the match: United 19th, 8 points from 13 games (W1 D5 L7, 15 scored, 29 conceded), three points behind 17th-placed Fulham. Palace bottom on 7 points, Sunderland 18th on 9 after losing at Liverpool.
+- Pochettino: three league defeats in three games (Liverpool 4-0 away, Brentford 4-0 at home, Newcastle 2-1 away), ten conceded, one scored, still waiting for his first point. Winless league run now eleven games (club record in the Premier League era). United's only league win of the season remains the 5-2 against Ipswich on 30 August.
+- Next fixture: Coventry City at home, Saturday 5 December, 15:00 GMT. Champions League: seven points, 19th in the league phase.
+- Confirmed lineups for Newcastle are in the site review and in the Instagram lineup post. Tonight was exactly two changes from the Brentford XI (Dalot and Maguire out, Shaw and De Ligt in).
+
+### Pochettino's start in context (verified 2 December 2026)
+
+- First United manager to lose his first three league games since John Chapman in 1921, only the second in club history (105 years).
+- Second only to Roy Hodgson's Crystal Palace in 2017 (first three lost 10-0) for the worst Premier League start aggregate.
+- Only the third United manager to lose his first two league games (Chapman 1921, Ten Hag 2022). Ten Hag's first three league games: Brighton 1-2, Brentford 0-4, Liverpool 2-1 win, 7 conceded, 3 points. He recovered to win the EFL Cup and finish third.
+- First time United conceded four or more goals in three straight league games since 1961. Consecutive league defeats by four or more goals, first since December 1963.
+- Eleven league games without a win, matching the worst run in 1989-90 under Ferguson.
+- His first game (Liverpool 4-0) was the joint-heaviest defeat for a United manager in his first game, equalling Lal Hilditch's 4-0 at Bolton in October 1926.
+- Goals conceded in each manager's first three league games: Pochettino 10, Ten Hag 7, Van Gaal 3, Solskjaer 3, Amorim 3, Moyes 2, Ferguson 2, Mourinho 1, Rangnick 1. Carrick is NOT in the table: only his first game could be verified (Man Utd 2-0 Man City, 17 Jan 2026). Chapman's actual 1921 results could NOT be verified, so the articles only state what TSN and talkSPORT report.
+- Pochettino "stop being toxic" (Sky Sports, 30 Nov 2026): headline quote "We need to stop being toxic and think in a positive way." Back-to-back 4-0 league defeats to start; 10-game winless run; fans chanted "you're not fit to wear the shirt" after Brentford; relegation for the first time since 1974 is a CONCERN in the reporting, never a fact. His "10 days" line is his own approximate wording.
+- Post-match quotes, Newcastle: Shaw spoke to NBC Sports (four quotes, in the review). Pochettino spoke to NBC Sports (three quotes: the defeat, the offside line "It was a mistake. We are not trying to play offside", and the defensive concept "you need to drop like a unit"). At the post-match press conference he said of Wilcox: "Always you feel sad because he's a boss, a guy who was involved in bringing me here. He's a very good person and our connection over the first few days was fantastic. But these things happen in football and it's a club decision." A January line was left out: its timing as tonight's is unverified. Fernandes gave no post-match interview; after the final whistle he confronted fourth official Bobby Madley and had to be pulled away.
+- No single quote warrants a standalone article. The fuller idea is a future tactical piece on Pochettino's defensive concept ("drop like a unit") across his first three games. It needs more games and more evidence, so it is a future piece, not one to draft now from quotes alone.
+
+### Ryan Giggs (the deep dive and the boundary)
+
+- Draft: "Ryan Giggs was never just a winger", Features / Icons, about 1,900 words, draft file `drafts/2026-12-03-ryan-giggs.md`. Angle is reinvention, not a trophy list: the flying winger who became a central midfielder, and the boy from Cardiff who never played for another club.
+- Verified numbers: 963 appearances (club record, 205 more than Charlton's 758); 168 goals; 632 Premier League appearances, all for one club, 109 goals, 162 assists (still the Premier League assists record); scored in 21 consecutive Premier League seasons (1992-93 to 2012-13) and played in all 22, plus 23 consecutive top-flight seasons counting the two First Division campaigns; 13 Premier League titles; 34 trophies; Wales 64 caps, 12 goals; Team GB captain at London 2012.
+- Correction to Josh's framing, stated in the draft: he did NOT score in every Premier League season he played. He scored in 21 of 22 and went scoreless in his final season, 2013-14.
+- Flags in the draft's notes: League Cups, three or four. The 34-trophy count uses three (1992, 2006, 2009). Wikipedia's honours list also includes 2009-10, but Giggs missed that final with a broken arm. Some sources count four and 35 trophies. First goal (4 May 1991 vs City) was credited to Giggs though it appeared to be a Colin Hendry own goal; the draft says so. Goals: 168 is the widely cited total; one source (Coaches Voice) gives 171. Premier League appearances: 632 was the record when he retired; Gareth Barry and then James Milner (658, retired June 2026) have since passed it. The draft says so.
+- BOUNDARY (Josh, 2 December 2026): "I want to avoid any conversation about the Ryan Giggs brother affair. We're not a gossip mag and he's one of our greatest ever most legendary players." No mention of the affair anywhere in Giggs coverage. The draft was verified clean of it. A short factual section on the 2020 arrest and the 2023 clearance (a different matter, not the affair) was removed because Josh said the piece is about his football only. It can be restored from the research if Josh wants it.
+- Spin-off idea (Josh, 2 December): "Premier League Hall of Fame's greatest exclusion", the footballing case for Giggs as the Hall of Fame's greatest omission, on his record alone, without discussing the affair or any personal-life reasons. Verified: Giggs has never been nominated for the Premier League Hall of Fame since it launched in 2021, and was omitted from the 2025 shortlist again while teammates Neville, Carrick, Vidic, Van der Sar, Owen, Evra and Sheringham were all on it.
+- Giggs reel (scheduled Fri 4 Dec 10:00): Ryan Giggs's solo goal vs Arsenal, FA Cup semi-final replay, Villa Park, 14 Apr 1999. 20 seconds. Arsenal 1-2 United (a.e.t.). Beckham 17', Bergkamp 69', Giggs 109'. Keane sent off. Schmeichel saved Bergkamp's penalty in the 90th minute after Phil Neville fouled Ray Parlour. Giggs intercepted Vieira's misplaced pass and beat five Arsenal players. The original tie was 0-0 on 11 April, also at Villa Park. Last ever FA Cup semi-final replay.
+
+### Jason Wilcox
+
+- Left as director of football Tue 1 Dec 2026, by mutual agreement, after 956 days. Ornstein / Whitwell broke it about 12:07 GMT, club confirmed about 15:30. Technical director 19 Apr 2024, director of football 4 Jun 2025. Reasons contested (BBC Dan Roan conflicts: "incredibly frustrated", no Pochettino link). Direct replacement to be hired, Pochettino involved but stays head coach. Most corroborated successors: Paul Mitchell and Laurence Stewart.
+- No free photo of Wilcox exists (site rule stands; Instagram follows Josh's "best image wins" instruction).
+- Wilcox downfall carousel v1 is live on Instagram in the banned maroon type-only style (https://www.instagram.com/p/DgdOhUCk5rc/). Josh said redo it. The v2 rebuild is done (five finished slides Josh generated himself, in `instagram/article-posts/wilcox-downfall-v2/final/`). To post v2, Josh must first delete the live v1 in the Instagram app (the CLI cannot delete). He has not yet confirmed he has done so. Do not post v2 until he says so. The article-order rebuild proposal is still unanswered.
+- Santos item (unverified): from a mutd_view Instagram post Josh sent twice, 2 December. "Jason Wilcox's relationship with Chelsea sporting director Joe Shields was seen by some as a factor in Manchester United's £50M signing of Andrey Santos. Omar Berrada handled the matter with agents. Wilcox has privately expressed his belief that Santos has not yet been used to best effect." Sourced to Whitwell and Crafton. Not yet checked against the Wilcox signings article. Josh has not confirmed whether he wants anything built from it.
+
+### Other key facts
+
+- Club founded 1878 as Newton Heath LYR. Munich air disaster 6 Feb 1958. Ferguson 1986-2013. Giggs 963 appearances record. Rooney 253 goals record. 68 major trophies.
+- United were 18th when Carrick was sacked, 19th only after Liverpool 22 Nov 2026.
+- Key future dates: Bobby Charlton born 11 Oct 1937, died 21 Oct 2023 (would have turned 90 on 11 Oct 2027). Nobby Stiles died 30 Oct 2020 (30 Oct 2027 is seven years on).
+- Newcastle fixture history (verified): 183 meetings, United 93 wins / 41 draws / Newcastle 49, goals 351-259. Four straight defeats at St James' Park. Last United win there 1-4, 17 Oct 2020. Biggest United win there 2-6, 12 Apr 2003 (Scholes hat-trick).
+- Treble reel (scheduled Thu 3 Dec 10:00): Bayern 1-2 United, Camp Nou, 26 May 1999, 25 seconds. Caption opens "Two goals. Two minutes. One Treble." Clip from UEFA's own flashback film on YouTube. The goal minutes are disputed in the article, so the caption says "stoppage time" and "two minutes later". "Football, bloody hell" is omitted because the article flags it unverified.
+- Keane reel (live): Juventus 2-3 United, Turin, 21 Apr 1999, 24 seconds, https://www.instagram.com/reel/Dgdey8Yzaoq/. Performance at about 22:01 on 2 Dec (57 minutes live): 122 views, all from non-followers, 3 likes, 0 comments / saves / shares, 1 repost (Josh himself), average watch 10.9s of 24s, skip rate 23.6%.
+
+## Boundaries and trademark
+
+- Never invent portfolio work, before and after clients, or fake websites. (This is an Allerton rule that applies everywhere.)
+- Do not present a concept business as a real client.
+- Do not manufacture website problems in outreach, research every prospect individually and verify observations. (Allerton outreach; included because the same honesty standard applies here.)
+- No mention of the Ryan Giggs brother affair anywhere in Giggs coverage. The site is not a gossip mag.
+- Trademark caution (still stands): Manchester United, Man Utd, MUFC, Old Trafford are club marks. Using them increases takedown risk if commercial, implying official status, or using the crest. Safer: the evocative name plus an "unofficial / independent, not affiliated" disclaimer in the site footer. Do not reproduce club crests in TCUC graphics.
+- Josh is half Scottish. He explicitly does NOT want that mentioned.
+- Do not paste widget tokens from subagent handoffs into replies without knowing what they show. (Lesson from 2 December: a stale options widget led Josh to tap "Yes, switch Pages on for me". See open items.)
+
+## Open items (unanswered as of the evening of 2 December 2026)
+
+1. **The "Pages" question.** On 2 December about 22:35 Josh tapped "Yes, switch Pages on for me" on a stale options widget Muse pasted into a reply without knowing what it showed. "Pages" most likely means GitHub Pages for the TCUC repo, but this was never confirmed with Josh, and it conflicts with the standing decision (GitHub Pages stays off, do not ask again). Nothing was enabled. Ask Josh in plain words whether he meant to switch GitHub Pages on for the site before touching anything. Do not act on the tap alone. Do NOT enable GitHub Pages.
+2. **The "105 years" stat piece.** Draft only, not approved, not scheduled. Do not schedule it unless Josh approves it.
+3. **Wilcox v2 carousel.** Post only after Josh confirms he has deleted the live maroon v1 in the app. The article-order rebuild proposal is still unanswered.
+4. **Laurie-format Wilcox cards** (`instagram/article-posts/wilcox-story/`): presented, awaiting Josh's verdict, including whether to remove the standfirst from the story card.
+5. **Santos item.** Unverified against the Wilcox signings article. Josh has not confirmed whether he wants anything built from it.
+6. **Keane reel rebuild offer.** The live reel uses the banned stretch treatment and a hook panel. Muse offered to rebuild it the new way (crop, no hook). Josh has not answered.
+7. **Post-match cron retime proposal.** Propose retiming the 21:30 post-match check to about 22:15 and apply only with Josh's agreement. Not yet raised with him.
+8. **Josh's unfinished "deep dive into..." comment request** (2 December 22:07). Muse asked "Into what?" There is no Luke Shaw deep dive on the site. Awaiting his answer. It may have been superseded by the review and quote work.
+9. **Mystery content on the account.** A story and a feed image post with caption "We know, boss. We know." appeared about 22:11-22:12 on 2 December (https://www.instagram.com/p/DgdmRTJNYJL/). Muse asked Josh "Was that you?" He has not answered. Likely posted by Josh himself from his phone, but unconfirmed.
+10. **Mobile optimisation pass and footer navigation build.** Unblocked, not started.
+11. **Day-by-day diary gaps** (1902-1945, 1993-2013, 2017-2026 matches) and the assists source decision before the diary can publish.
+12. **Amend `research/content-map-tactics-detailed.md`** with the games 16-29 corrections.
+13. **Martinez / Fernandes open question for Josh** (which match, TV or press conference, who was speaking, any remembered phrase).
+14. **Timeline hover illustrations.** Waiting on Josh's ChatGPT images.
+15. **Newcastle 2018 carousel** (`instagram/article-posts/newcastle-2018/`): Josh decided 2 December 17:18 it "feels odd tonight as we play them today". Held for a quieter day. Do not post it on a match night.
+16. **Newsletter.** Buttondown offer open and unanswered. No account created.
+17. **Wordography rebuild verdict** (Allerton) and the seven Local SEO FAQ answers and the first tactical publish decision and the Cafe Two Ten DM choice are Allerton items, not TCUC. They are listed here only so they are not mistaken for TCUC open items.
+18. **The "105 years" piece and the Giggs article and story** are drafts with no date. The Giggs reel goes out Friday 4 December 10:00 regardless.
+
+## Working with Josh
+
+- Josh works by precise visual feedback by screenshot and voice, spots layout problems himself, decides quickly between options, corrects plainly when something misses, and expects a rebuild rather than a defence. He prefers to judge a draft now over debating execution in advance.
+- For replicating reels he prefers the watch, millisecond-by-millisecond prompt, rebuild-from-prompt workflow: watch the video and audio, build a detailed timed prompt, then rebuild from that prompt.
+- He decides quickly between options. Present choices plainly rather than acting on them.
+- When he refines a criterion in his own words, keep his exact filter rather than substituting a plausible neighbouring one. Example: the daily history test is whether something is "a thing to discuss", not whether a date merely exists.
+- When he says he does not understand something, explain plainly. When he says "more of them", ask which format and scope he means. Never improvise an interpretation.
+- State scheduling limits and counts in plain complete sentences, counts as counts, never compressed into shorthand. If the meaning of a prior phrase or number is uncertain, say so and check the source rather than guessing.
+- Josh is Founder and Technical Lead at Allerton Digital, a sole trader web design and SEO business for UK service businesses, and works full time as operations manager for Whitfield Plumbing, Heating and Cooling in Shrewsbury. Allerton Digital is a separate project from The Collar Up Club. Its primary objective is one paying customer through Instagram. Prospecting stays outside Shropshire. Allerton work is not covered by this handover.
+- Married 1 April 2023. Birthday 7 May.
+
+## The content map files (added 2 December 2026)
+
+- `docs/content-map.md`: the human-readable map. Site hierarchy, every published article with its category and URL, each article's breadcrumbs and spin-offs with statuses, scheduled items with dates, research backlog. Built around the connective web model, with the Giggs draft as the worked example.
+- `docs/content-map.json`: the same map as structured data (articles, people, managers, categories, themes, connections, statuses, dates). The interactive page and any tool, including ChatGPT, can read it.
+- `map.html`: the interactive map page. It renders from `docs/content-map.json` and is live at https://thecollarupclub.co.uk/map.html. It is NOT added to the site navigation. It has four views (the web, hierarchy, schedule, research backlog), expand and collapse, filter by status and category, and a search box. Do not publish it to Instagram. Do not add it to the navigation without Josh saying so.
+- Regeneration: in `~/workspace/collar-up-club`, run `python3 build_content_map.py` (rebuilds `content-map-data.json` from app.js, to-be-built.md, the content maps and the drafts folder) then `python3 build_content_map_outputs.py` (rebuilds `docs/content-map.json` and `docs/content-map.md` in the push staging area). Then push the regenerated files in one commit. `map.html` reads the JSON, so it updates automatically when the JSON is repushed.
+
+## What this handover does not cover
+
+- Allerton Digital (Josh's business). Separate project, separate rules, separate Instagram account.
+- Why Is It Like That (a low-cost traffic-only experiment). Separate project.
+- Anything after the evening of 2 December 2026. Check the live site, the repo commit history, and the Instagram account before assuming the state described here is still current.

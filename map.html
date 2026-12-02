@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Collar Up Club - Content Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700;6..72,900&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --cream:#FBF6E9; --ink:#17130E; --maroon:#5E0B15; --maroon-bright:#7A1220; --gold:#C9A227; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--cream); color:var(--ink); font-family:Archivo,system-ui,sans-serif; line-height:1.55; }
+  a{ color:var(--maroon); }
+  header{ background:var(--maroon); color:var(--cream); padding:28px 20px 22px; }
+  header h1{ font-family:Newsreader,Georgia,serif; font-weight:900; font-size:34px; margin:0 0 6px; line-height:1.1; }
+  header p{ margin:0; max-width:760px; opacity:.92; }
+  header .counts{ margin-top:14px; display:flex; flex-wrap:wrap; gap:8px; }
+  .pill{ background:rgba(251,246,233,.14); border:1px solid rgba(251,246,233,.45); color:var(--cream); border-radius:999px; padding:4px 12px; font-size:13px; }
+  main{ max-width:1080px; margin:0 auto; padding:20px; }
+  .toolbar{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:6px 0 16px; }
+  .toolbar input[type=search]{ flex:1 1 260px; padding:10px 12px; font:inherit; border:2px solid var(--ink); border-radius:6px; background:#fff; }
+  .toolbar select{ padding:10px; font:inherit; border:2px solid var(--ink); border-radius:6px; background:#fff; }
+  .tabs{ display:flex; gap:8px; flex-wrap:wrap; margin:0 0 18px; }
+  .tabs button{ font:inherit; font-weight:700; padding:9px 16px; border:2px solid var(--maroon); border-radius:999px; background:transparent; color:var(--maroon); cursor:pointer; }
+  .tabs button.active{ background:var(--maroon); color:var(--cream); }
+  .view{ display:none; }
+  .view.active{ display:block; }
+  h2{ font-family:Newsreader,Georgia,serif; font-size:26px; margin:22px 0 8px; }
+  h3{ font-family:Newsreader,Georgia,serif; font-size:20px; margin:18px 0 6px; }
+  .card{ background:#fff; border:1px solid #e3dcc8; border-radius:10px; padding:16px 18px; margin:12px 0; }
+  .card h3{ margin-top:0; }
+  .muted{ color:#5c564a; font-size:14px; }
+  .tag{ display:inline-block; background:var(--cream); border:1px solid var(--gold); border-radius:999px; padding:2px 10px; font-size:12px; margin:2px 4px 2px 0; }
+  .status{ display:inline-block; border-radius:4px; padding:1px 8px; font-size:12px; font-weight:700; }
+  .status.published{ background:#dcead9; color:#1e4d1a; }
+  .status.draft{ background:#f6e3c8; color:#6b4a00; }
+  .status.idea{ background:#eee7d6; color:#5c564a; }
+  .cols{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:760px){ .cols{ grid-template-columns:1fr; } }
+  ul.nodelist{ list-style:none; padding:0; margin:0; max-height:420px; overflow:auto; }
+  ul.nodelist li{ padding:7px 10px; border-bottom:1px solid #eee5cf; cursor:pointer; }
+  ul.nodelist li:hover{ background:#f6efdc; }
+  ul.nodelist li.sel{ background:var(--maroon); color:var(--cream); }
+  ul.nodelist li.sel a{ color:var(--cream); }
+  details{ background:#fff; border:1px solid #e3dcc8; border-radius:8px; padding:10px 14px; margin:8px 0; }
+  details summary{ cursor:pointer; font-weight:700; font-family:Newsreader,Georgia,serif; font-size:18px; }
+  details details{ margin:8px 0 8px 12px; }
+  table{ width:100%; border-collapse:collapse; background:#fff; }
+  th,td{ text-align:left; padding:9px 10px; border-bottom:1px solid #eee5cf; vertical-align:top; }
+  th{ background:var(--maroon); color:var(--cream); font-family:Newsreader,Georgia,serif; }
+  .err{ background:#fbe3e3; border:1px solid #b3261e; color:#6b1111; padding:14px; border-radius:8px; }
+  footer{ max-width:1080px; margin:0 auto; padding:10px 20px 40px; color:#5c564a; font-size:13px; }
+  .giggs{ border:2px solid var(--gold); }
+  .giggs h2{ margin-top:0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>The Collar Up Club: content map</h1>
+  <p>The connective tissue of the site. One article connects to many things at once: categories, people, managers, eras, themes, other articles, and the breadcrumb pieces it spins off. Pick a node and see everything it touches.</p>
+  <div class="counts" id="counts"></div>
+</header>
+<main>
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="Search articles, people, themes and ideas..." aria-label="Search the map">
+    <select id="statusFilter" aria-label="Filter by status">
+      <option value="">All statuses</option>
+      <option value="published">Published</option>
+      <option value="draft">Draft</option>
+      <option value="idea">Idea / to be built</option>
+    </select>
+    <select id="catFilter" aria-label="Filter by category">
+      <option value="">All categories</option>
+    </select>
+  </div>
+  <nav class="tabs" aria-label="Map views">
+    <button data-view="web" class="active">The web</button>
+    <button data-view="hierarchy">Hierarchy</button>
+    <button data-view="schedule">Schedule</button>
+    <button data-view="backlog">Research backlog</button>
+  </nav>
+
+  <section class="view active" id="view-web">
+    <div id="webError"></div>
+    <div class="card giggs" id="giggsCard"></div>
+    <div class="cols">
+      <div class="card">
+        <h3>Articles (<span id="artCount"></span>)</h3>
+        <ul class="nodelist" id="articleList"></ul>
+      </div>
+      <div class="card">
+        <h3>People (<span id="peopleCount"></span>)</h3>
+        <ul class="nodelist" id="peopleList"></ul>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="card">
+        <h3>Themes (<span id="themeCount"></span>)</h3>
+        <ul class="nodelist" id="themeList"></ul>
+      </div>
+      <div class="card" id="detailCard">
+        <h3>Connections</h3>
+        <p class="muted">Click an article, a person or a theme to see everything it connects to.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-hierarchy">
+    <h2>Site hierarchy</h2>
+    <p class="muted">Home, Latest, Features and the All Things United shelves. Expand any branch. This is one way of looking at the site, not the only way: the web view shows the connections that cut across it.</p>
+    <div id="hierarchy"></div>
+  </section>
+
+  <section class="view" id="view-schedule">
+    <h2>Schedule</h2>
+    <div id="schedule"></div>
+  </section>
+
+  <section class="view" id="view-backlog">
+    <h2>Research backlog</h2>
+    <p class="muted">Ideas from <code>research/to-be-built.md</code> that are not tied to a published article, plus the archive ideas, tactical alternates and glossary. Everything here is an idea, not a published article, unless stated otherwise.</p>
+    <div id="backlog"></div>
+  </section>
+</main>
+<footer>
+  <p>Generated 2 December 2026 from the site sources: <code>git-site/app.js</code>, <code>research/to-be-built.md</code>, the content maps, <code>research/link-slugs.md</code> and <code>drafts/</code>. Structured data: <a href="docs/content-map.json">docs/content-map.json</a>. Human-readable map: <a href="docs/content-map.md">docs/content-map.md</a>. Regenerate with <code>python3 build_content_map.py &amp;&amp; python3 build_content_map_outputs.py</code> in the workspace, then push the regenerated JSON and markdown in one commit. This page reads <code>docs/content-map.json</code>, so it updates when the JSON is repushed. It is not linked from the site navigation.</p>
+</footer>
+<script>
+let DATA = null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const byId = {};
+let currentFilter = { q:'', status:'', cat:'' };
+
+function nodeLabel(id){
+  if(id.startsWith('cat:')) return id.slice(4) + ' (category)';
+  if(id.startsWith('section:')) return id.slice(8) + ' (section)';
+  if(id.startsWith('person:')) return id.slice(7);
+  if(id.startsWith('tag:')) return id.slice(4) + ' (theme)';
+  if(id.startsWith('shelf:')) return 'Shelf: ' + id.slice(6);
+  if(id.startsWith('idea-')){ const i = DATA.ideas[+id.slice(5)]; return i ? i.idea : id; }
+  if(byId[id]) return byId[id].title;
+  return id;
+}
+
+function edgesFor(id){
+  const out = [];
+  for(const e of DATA.edges){
+    if(e.from === id) out.push({dir:'out', kind:e.kind, other:e.to});
+    else if(e.to === id) out.push({dir:'in', kind:e.kind, other:e.from});
+  }
+  return out;
+}
+
+function showArticle(a){
+  const crumbs = DATA.ideas.filter(i => (i.sources||[]).includes(a.id));
+  const shelves = DATA.shelves.filter(s => s.articles.includes(a.id)).map(s => s.title);
+  let h = '<h3>' + esc(a.title) + '</h3>';
+  h += '<p><span class="status published">Published</span> ' + esc(a.section) + ' / ' + esc(a.cat) + (a.date ? ' &middot; ' + esc(a.date) : '') + (a.read ? ' &middot; ' + esc(a.read) : '') + '</p>';
+  h += '<p><a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.url) + '</a></p>';
+  if(shelves.length) h += '<p><strong>Shelves:</strong> ' + shelves.map(esc).join(', ') + '</p>';
+  if(a.people && a.people.length) h += '<p><strong>People named:</strong> ' + a.people.map(p => '<a href="#" data-person="' + esc(p) + '">' + esc(p) + '</a>').join(', ') + '</p>';
+  if(a.links && a.links.length) h += '<p><strong>Links to:</strong> ' + a.links.map(id => byId[id] ? '<a href="#" data-article="' + esc(id) + '">' + esc(byId[id].title) + '</a>' : esc(id)).join(', ') + '</p>';
+  if(crumbs.length){
+    h += '<p><strong>Breadcrumbs it spawns (' + crumbs.length + '):</strong></p><ul>' + crumbs.map(c => '<li>' + esc(c.idea) + ' <span class="status idea">' + esc(c.status) + '</span></li>').join('') + '</ul>';
+  } else {
+    h += '<p class="muted">No breadcrumbs recorded for this article yet.</p>';
+  }
+  $('#detailCard').innerHTML = h;
+  bindDetailLinks();
+}
+
+function showPerson(name){
+  const p = DATA.people.find(x => x.name === name);
+  const arts = DATA.articles.filter(a => (a.people||[]).includes(name));
+  let h = '<h3>' + esc(name) + '</h3>';
+  h += '<p><span class="tag">' + esc(p ? p.type : 'person') + '</span> Named in ' + arts.length + ' published article' + (arts.length === 1 ? '' : 's') + '.</p>';
+  h += '<ul>' + arts.map(a => '<li><a href="#" data-article="' + esc(a.id) + '">' + esc(a.title) + '</a> <span class="muted">(' + esc(a.section) + ' / ' + esc(a.cat) + ')</span></li>').join('') + '</ul>';
+  $('#detailCard').innerHTML = h;
+  bindDetailLinks();
+}
+
+function showTheme(tag){
+  const t = DATA.tag_index[tag];
+  const ideas = DATA.ideas.map((i,idx) => ({i, idx})).filter(x => (x.i.tags||[]).includes(tag));
+  let h = '<h3>' + esc(tag) + ' (theme)</h3>';
+  h += '<p>Used ' + (t ? t.uses : ideas.length) + ' times across the map.</p>';
+  h += '<p><strong>Ideas carrying this theme (' + ideas.length + '):</strong></p><ul>' + ideas.slice(0,60).map(x => '<li>' + esc(x.i.idea) + ' <span class="status idea">' + esc(x.i.status) + '</span></li>').join('') + '</ul>';
+  if(ideas.length > 60) h += '<p class="muted">Showing 60 of ' + ideas.length + '.</p>';
+  $('#detailCard').innerHTML = h;
+}
+
+function bindDetailLinks(){
+  document.querySelectorAll('#detailCard [data-article]').forEach(el => {
+    el.addEventListener('click', ev => { ev.preventDefault(); showArticle(byId[el.dataset.article]); });
+  });
+  document.querySelectorAll('#detailCard [data-person]').forEach(el => {
+    el.addEventListener('click', ev => { ev.preventDefault(); showPerson(el.dataset.person); });
+  });
+}
+
+function matchFilter(a){
+  const q = currentFilter.q.toLowerCase();
+  if(q && !(a.title.toLowerCase().includes(q) || (a.people||[]).join(' ').toLowerCase().includes(q))) return false;
+  if(currentFilter.cat && a.cat !== currentFilter.cat) return false;
+  return true;
+}
+
+function renderLists(){
+  const arts = DATA.articles.filter(matchFilter);
+  $('#artCount').textContent = arts.length + ' of ' + DATA.articles.length;
+  $('#articleList').innerHTML = arts.map(a =>
+    '<li data-article="' + esc(a.id) + '"><strong>' + esc(a.title) + '</strong><br><span class="muted">' + esc(a.section) + ' / ' + esc(a.cat) + (a.date ? ' &middot; ' + esc(a.date) : '') + '</span></li>'
+  ).join('') || '<li class="muted">No articles match.</li>';
+  document.querySelectorAll('#articleList [data-article]').forEach(el => {
+    el.addEventListener('click', () => {
+      document.querySelectorAll('#articleList li').forEach(x => x.classList.remove('sel'));
+      el.classList.add('sel');
+      showArticle(byId[el.dataset.article]);
+    });
+  });
+
+  const q = currentFilter.q.toLowerCase();
+  const people = DATA.people.filter(p => !q || p.name.toLowerCase().includes(q)).sort((a,b) => b.articles - a.articles);
+  $('#peopleCount').textContent = people.length + ' of ' + DATA.people.length;
+  $('#peopleList').innerHTML = people.slice(0,200).map(p =>
+    '<li data-person="' + esc(p.name) + '">' + esc(p.name) + ' <span class="muted">(' + esc(p.type) + ', ' + p.articles + ' articles)</span></li>'
+  ).join('') || '<li class="muted">No people match.</li>';
+  document.querySelectorAll('#peopleList [data-person]').forEach(el => {
+    el.addEventListener('click', () => {
+      document.querySelectorAll('#peopleList li').forEach(x => x.classList.remove('sel'));
+      el.classList.add('sel');
+      showPerson(el.dataset.person);
+    });
+  });
+
+  const themes = Object.keys(DATA.tag_index).filter(t => !q || t.toLowerCase().includes(q)).sort((a,b) => DATA.tag_index[b].uses - DATA.tag_index[a].uses);
+  $('#themeCount').textContent = themes.length + ' of ' + Object.keys(DATA.tag_index).length;
+  $('#themeList').innerHTML = themes.slice(0,200).map(t =>
+    '<li data-theme="' + esc(t) + '">' + esc(t) + ' <span class="muted">(' + DATA.tag_index[t].uses + ')</span></li>'
+  ).join('') || '<li class="muted">No themes match.</li>';
+  document.querySelectorAll('#themeList [data-theme]').forEach(el => {
+    el.addEventListener('click', () => {
+      document.querySelectorAll('#themeList li').forEach(x => x.classList.remove('sel'));
+      el.classList.add('sel');
+      showTheme(el.dataset.theme);
+    });
+  });
+}
+
+function renderGiggs(){
+  const g = DATA.giggs_example;
+  let h = '<h2>Worked example: the Ryan Giggs deep dive (draft)</h2>';
+  h += '<p>Headline: &ldquo;Ryan Giggs was never just a winger&rdquo;. Draft file <code>drafts/2026-12-03-ryan-giggs.md</code>. Category: Features / Icons. Status: draft, no date yet. About 1,900 words.</p>';
+  h += '<p><strong>Themes (' + g.themes.length + '):</strong> ' + g.themes.map(t => '<span class="tag">' + esc(t) + '</span>').join('') + '</p>';
+  h += '<p><strong>Links to ' + g.links.length + ' live articles:</strong> ' + g.links.map(id => byId[id] ? esc(byId[id].title) : esc(id)).join('; ') + '.</p>';
+  h += '<p><strong>Spawns ' + g.breadcrumbs.length + ' breadcrumb pieces:</strong></p><ul>' + g.breadcrumbs.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul>';
+  h += '<p><strong>Names ' + g.people.length + ' people</strong>, including Sir Alex Ferguson, David Moyes, Louis van Gaal, Eric Cantona, George Best, Bobby Charlton, Bryan Robson, Roy Keane and Wayne Rooney.</p>';
+  $('#giggsCard').innerHTML = h;
+}
+
+function renderHierarchy(){
+  const bySection = {};
+  for(const a of DATA.articles){ (bySection[a.section] = bySection[a.section] || {})[a.cat] = (bySection[a.section][a.cat] || []); bySection[a.section][a.cat].push(a); }
+  let h = '<details open><summary>Home (thecollarupclub.co.uk)</summary>';
+  h += '<p>Hero &middot; United right now (19th after 13 games, 8 points, W1 D5 L7) &middot; Latest (1 lead + 5 = 6) &middot; Timeline, green and gold &middot; Features &amp; Long Reads &middot; All Things United &middot; About / footer</p>';
+  for(const section of ['Latest','Features']){
+    h += '<details open><summary>' + esc(section) + '</summary>';
+    for(const cat of Object.keys(bySection[section] || {}).sort()){
+      const arts = bySection[section][cat];
+      h += '<details><summary>' + esc(cat) + ' (' + arts.length + ')</summary><ul>';
+      for(const a of arts) h += '<li><a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.title) + '</a>' + (a.date ? ' <span class="muted">' + esc(a.date) + '</span>' : '') + '</li>';
+      h += '</ul></details>';
+    }
+    h += '</details>';
+  }
+  h += '<details><summary>All Things United shelves (' + DATA.shelves.length + ')</summary>';
+  for(const s of DATA.shelves){
+    h += '<details><summary>' + esc(s.title) + ' (' + s.articles.length + ')</summary><ul>';
+    for(const id of s.articles) h += '<li>' + (byId[id] ? '<a href="' + esc(byId[id].url) + '" target="_blank" rel="noopener">' + esc(byId[id].title) + '</a>' : esc(id)) + '</li>';
+    h += '</ul></details>';
+  }
+  h += '</details></details>';
+  $('#hierarchy').innerHTML = h;
+}
+
+function renderSchedule(){
+  let h = '<h3>One-off items</h3><table><tr><th>Date</th><th>Item</th><th>Kind</th></tr>';
+  for(const s of DATA.scheduled) h += '<tr><td>' + esc(s.date) + '</td><td>' + esc(s.item) + '</td><td>' + esc(s.kind) + '</td></tr>';
+  h += '</table><h3>Daily jobs</h3><table><tr><th>Time</th><th>Job</th><th>What happens</th></tr>';
+  for(const j of DATA.daily_jobs) h += '<tr><td>' + esc(j.time) + '</td><td>' + esc(j.name) + ' <span class="muted">(' + esc(j.cron) + ')</span></td><td>' + esc(j.what) + '</td></tr>';
+  h += '</table>';
+  h += '<h3>Drafts with no date</h3><ul>';
+  for(const d of DATA.drafts) h += '<li><strong>' + esc(d.title) + '</strong> (' + esc(d.category) + ') - ' + (d.scheduled ? esc(d.scheduled) : 'no date') + '</li>';
+  h += '</ul>';
+  $('#schedule').innerHTML = h;
+}
+
+function renderBacklog(){
+  const artIds = new Set(DATA.articles.map(a => a.id));
+  const untied = DATA.ideas.filter(i => !(i.sources||[]).some(s => artIds.has(s)));
+  let h = '<h3>Ideas not tied to a published article (' + untied.length + ' of ' + DATA.ideas.length + ')</h3>';
+  h += '<ul>' + untied.slice(0,150).map(i => '<li>' + esc(i.idea) + (i.date ? ' <span class="muted">(' + esc(i.date) + ')</span>' : '') + ' <span class="status idea">' + esc(i.status) + '</span></li>').join('') + '</ul>';
+  if(untied.length > 150) h += '<p class="muted">Showing 150 of ' + untied.length + '. The full list is in docs/content-map.md and docs/content-map.json.</p>';
+  h += '<h3>Archive ideas (' + DATA.counts.archive_ideas + ')</h3>';
+  for(const sec of DATA.archive_sections){
+    h += '<details><summary>' + esc(sec.title) + ' (' + sec.ideas.length + ')</summary><ul>' + sec.ideas.map(i => '<li>' + esc(i.title) + '</li>').join('') + '</ul></details>';
+  }
+  h += '<h3>Tactical games: alternates not yet written (' + DATA.tactics_alternates.length + ')</h3><ul>';
+  for(const g of DATA.tactics_alternates) h += '<li><strong>' + esc(g.title) + '</strong> - ' + esc(g.note || '') + '</li>';
+  h += '</ul><h3>Glossary (' + DATA.glossary.length + ' terms)</h3><p>' + DATA.glossary.map(g => '<span class="tag">' + esc(g.slug) + '</span>').join('') + '</p>';
+  h += '<p class="muted">' + esc(DATA.counts.glossary_note) + '</p>';
+  $('#backlog').innerHTML = h;
+}
+
+function renderCounts(){
+  const c = DATA.counts;
+  $('#counts').innerHTML =
+    '<span class="pill">' + c.published_articles + ' published articles</span>' +
+    '<span class="pill">' + c.breadcrumbs_total + ' breadcrumb ideas</span>' +
+    '<span class="pill">' + c.drafts + ' drafts</span>' +
+    '<span class="pill">' + c.archive_ideas + ' archive ideas</span>' +
+    '<span class="pill">' + c.people_referenced + ' people</span>' +
+    '<span class="pill">' + c.edges + ' connections</span>';
+}
+
+document.querySelectorAll('.tabs button').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.tabs button').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    $('#view-' + b.dataset.view).classList.add('active');
+  });
+});
+
+$('#search').addEventListener('input', e => { currentFilter.q = e.target.value; renderLists(); });
+$('#statusFilter').addEventListener('change', e => { currentFilter.status = e.target.value; renderLists(); });
+$('#catFilter').addEventListener('change', e => { currentFilter.cat = e.target.value; renderLists(); });
+
+fetch('docs/content-map.json')
+  .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(d => {
+    DATA = d;
+    for(const a of DATA.articles) byId[a.id] = a;
+    const cats = [...new Set(DATA.articles.map(a => a.cat))].sort();
+    for(const c of cats){ const o = document.createElement('option'); o.value = c; o.textContent = c; $('#catFilter').appendChild(o); }
+    renderCounts();
+    renderGiggs();
+    renderLists();
+    renderHierarchy();
+    renderSchedule();
+    renderBacklog();
+  })
+  .catch(err => {
+    $('#webError').innerHTML = '<p class="err">Could not load docs/content-map.json (' + esc(err.message) + '). Open this page from the live site, https://thecollarupclub.co.uk/map.html, rather than as a downloaded file.</p>';
+  });
+</script>
+</body>
+</html>
