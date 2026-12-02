@@ -193,13 +193,24 @@ function byId(id){return document.getElementById(id);}
 function cardHTML(a){
   return '<img src="'+a.img+'" alt="'+esc(a.alt||"")+'" loading="lazy"><div class="c-body"><p class="meta">'+a.section+' · '+a.cat+'</p><h3><a href="#article-'+a.id+'" data-article="'+a.id+'">'+a.title+'</a></h3><p class="dek">'+a.dek+'</p><a class="readmore" href="#article-'+a.id+'" data-article="'+a.id+'">Read the story →</a></div>';
 }
+var latestExpanded = false, latestCat = "all";
 function renderLatest(cat){
+  latestCat = cat;
   var list = ARTICLES.filter(function(a){return a.section==="Latest" && (cat==="all"||a.cat===cat);});
-  var leads = list.slice(0,2), rest = list.slice(2);
+  var leads = list.slice(0,2), rest = latestExpanded ? list.slice(2) : list.slice(2,6);
   byId("latest-lead").innerHTML = leads.length ? leads.map(function(lead){return '<article class="lead-card">'+ '<img src="'+lead.img+'" alt="'+esc(lead.alt||"")+'"><p class="meta" style="margin-top:14px">'+lead.cat+' · '+lead.date+' · '+lead.read+'</p><h3><a href="#article-'+lead.id+'" data-article="'+lead.id+'">'+lead.title+'</a></h3><p class="dek">'+lead.dek+'</p><a class="readmore" href="#article-'+lead.id+'" data-article="'+lead.id+'">Read the story →</a></article>';}).join("") : '<p>No stories in this section yet.</p>';
   byId("latest-list").innerHTML = rest.map(function(a){
-    return '<a class="latest-item" href="#article-'+a.id+'" data-article="'+a.id+'"><img src="'+a.img+'" alt="'+esc(a.alt||"")+'" loading="lazy"><span><span class="meta">'+a.cat+' · '+a.date+'</span><h3>'+a.title+'</h3><p>'+a.dek+'</p></span></a>';
+    return '<a class="latest-item latest-item-text" href="#article-'+a.id+'" data-article="'+a.id+'"><span><span class="meta">'+a.cat+' · '+a.date+'</span><h3>'+a.title+'</h3><p>'+a.dek+'</p></span></a>';
   }).join("");
+  var toggle = byId("latest-toggle");
+  if(toggle){
+    if(list.length > 6){
+      toggle.hidden = false;
+      toggle.textContent = latestExpanded ? "Show fewer latest stories ↑" : "Show all " + list.length + " latest stories ↓";
+    } else {
+      toggle.hidden = true;
+    }
+  }
 }
 function renderFeatures(){
   var feats = ARTICLES.filter(function(a){return a.section==="Features";});
@@ -269,6 +280,7 @@ document.querySelectorAll(".tabs button").forEach(function(b){
   b.addEventListener("click", function(){
     document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed","false");});
     b.setAttribute("aria-pressed","true");
+    latestExpanded = false;
     renderLatest(b.getAttribute("data-cat"));
   });
 });
@@ -291,6 +303,7 @@ byId("search").addEventListener("input", function(){
   var hits = ARTICLES.filter(function(a){ return (a.title+" "+a.dek+" "+a.cat+" "+a.body.replace(/<[^>]+>/g," ")).toLowerCase().indexOf(q) > -1; });
   byId("results").innerHTML = hits.length ? hits.map(function(a){return '<a href="#article-'+a.id+'" data-article="'+a.id+'">'+a.title+' <span style="color:var(--ink2);font-family:var(--sans);font-size:12px;text-transform:uppercase;letter-spacing:.07em">'+a.section+' · '+a.cat+'</span></a>';}).join("") : '<p>No matches — try a name, a year, or a trophy.</p>';
 });
+byId("latest-toggle").addEventListener("click", function(){ latestExpanded = !latestExpanded; renderLatest(latestCat); });
 renderLatest("all"); renderFeatures(); renderTimeline("all"); renderATU();
 if(location.hash.indexOf("#article-")===0){ openArticle(location.hash.replace("#article-","")); }
 
