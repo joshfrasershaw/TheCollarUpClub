@@ -1,7 +1,7 @@
 # The Collar Up Club - project handover
 
 **For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
-**Last updated:** 3 December 2026 for approval rules. The operational snapshot below is dated 2 December 2026.
+**Last updated:** 3 December 2026 (morning voice call) for editorial approval rules and shared assistant workflow. The operational snapshot below is dated 2 December 2026.
 **Status:** live site, live Instagram, daily operation running.
 
 If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
@@ -19,11 +19,16 @@ Positioning, in Josh's words: "Basically, we are the Manchester United Independe
 
 ## Operating model
 
-Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily loop is automated once the format is right. Every day Muse looks for articles to write about, writes them, prepares them for item-specific approval before site publication, maps the breadcrumbs each piece opens, turns each published article into an Instagram post, and drives traffic to both the website and Instagram. SEO work and newsletter setup and management come behind the scenes later.
+Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily loop is automated once the format is right. Every day the assistants look for articles to write about, write them, follow the current editorial approval rules below, map the breadcrumbs each piece opens, prepare Instagram posts for published articles, and drive traffic to both the website and Instagram. SEO work and newsletter setup and management come behind the scenes later.
 
 Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and prepared for approval one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
 
-Current instruction from Josh, 3 December 2026: research, write, map and prepare social drafts freely. Publishing a website article requires Josh’s explicit approval for that specific item. Instagram scheduling and posting require his tap on that item. A queue entry is not permission. Check existing schedules for duplicates before any approved release.
+Current instruction from Josh, 3 December 2026 (morning voice call; supersedes blanket website approval rules): research, write, map and prepare social drafts freely.
+
+- **Evergreen website editorial:** historical articles, archival match tactical analysis, football-focused historical player profiles, heritage, glossary and other non-current features may be researched, fact-checked, written, scheduled and published autonomously without Josh's item-specific approval, provided they meet all editorial standards and the content map is maintained.
+- **Current website editorial:** breaking or latest news, current-season match reports and tactical analysis, transfer news and rumours, reactions and other pieces whose central subject is a live or recent development require Josh's explicit item-specific approval before publication or release scheduling. A historical angle does not exempt a piece driven by current news. If classification is genuinely unclear, hold publication for approval.
+- **Instagram:** scheduling and posting still require Josh's item-specific approval, including evergreen content. A queue entry is not approval. Check existing schedules for duplicates before release.
+- **Shared workflow:** GitHub main is the canonical handover and working record for all assistants, including ChatGPT and Muse. Read this file and the content maps before working, check current repo state, coordinate using the existing drafts, research backlog and schedule, and update the shared records when work or rules change. Muse may handle Instagram where its connector is better suited; all assistants follow the same approval boundaries. No separate copy-and-paste chat handover is required. Editorial autonomy does not bypass technical connector permissions or authorise unrelated settings changes.
 
 The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is how the queue is driven. Every published piece spins off about five more into `research/to-be-built.md`. Muse checks that file daily and works through it in the background. Josh does not want a daily reminder about it.
 
@@ -135,7 +140,7 @@ Account: @thecollarupclub, "The Collar Up Club | Man Utd". Bio: "Collar up. / Ma
 
 ### Approval model
 
-Both website publication and Instagram release require Josh’s explicit item-specific approval. The Instagram bio link and GitHub Pages require separate permission before any change.
+Instagram release (posting or scheduling) requires Josh’s explicit item-specific approval for every item. Website approval depends on whether the article is evergreen or current editorial, as defined in Operating model above. The Instagram bio link and GitHub Pages require separate permission before any change.
 
 ### Bio link
 
@@ -190,7 +195,7 @@ Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; 
 
 ### One-off items (exact, as approved 2 December 2026)
 
-- Thu 3 Dec 2026 09:00: the two Pochettino articles publish (worst start + drop like a unit). This is the only website publishing Josh approved. Cron: collar-up-club-pochettino-articles-publish.
+- Thu 3 Dec 2026 09:00: the two Pochettino articles publish (worst start + drop like a unit). This is the recorded approval for these current-news articles; the evergreen editorial exception in Operating model applies separately. Cron: collar-up-club-pochettino-articles-publish.
 - Thu 3 Dec 2026 10:00: Treble reel posts. Cron: collar-up-club-treble-reel-post. Residual duplicate risk: a native-scheduling retry was started 2 December about 21:56 and killed about 21:57 with unknown outcome. The cron's duplicate check only sees published posts, not scheduled ones.
 - Thu 3 Dec 2026 12:00: "10 in 3" photo-led stat piece. Cron: collar-up-club-pochettino-10-in-3-post.
 - Thu 3 Dec 2026 17:30: "Drop like a unit" photo-led stat piece. Cron: collar-up-club-pochettino-drop-unit-post.
@@ -206,7 +211,7 @@ Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; 
 - 13:00 scan (collar-up-club-1pm-scan): new story = draft Latest article; nothing new = archive piece.
 - 18:00 scan (collar-up-club-6pm-scan): scan since 1pm; includes team news and kick-off on match nights.
 - 21:30 post-match (collar-up-club-post-match, match days only): timing flaw noted 2 December. The 21:30 check ran mid-match (56 minutes, 1-0) on a 20:15 kick-off, so this slot cannot produce a post-match report at 21:30 on 20:15 kick-offs. A retime to about 22:15 is a proposal only. Raise it with Josh and apply only if he agrees. It has NOT been raised with him yet.
-- The schedule is a record of prior decisions. Do not initiate a new release without item-specific approval.
+- The schedule is a record of prior decisions. Current website editorial and all Instagram releases require item-specific approval; evergreen website editorial may be released autonomously under the Operating model. The recorded schedule and the separate hold for the 105 years piece are inconsistent; verify its actual approval and scheduling state before release rather than treating the schedule entry as approval.
 
 ## Key facts
 
