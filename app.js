@@ -474,13 +474,16 @@ function cardHTML(a){
 }
 var latestExpanded = false, latestCat = "all";
 function renderLatest(cat){
-  latestCat = cat;
-  var list = ARTICLES.filter(function(a){return a.section==="Latest" && (cat==="all"||a.cat===cat);});
-  var leads = list.slice(0,1), rest = latestExpanded ? list.slice(1) : list.slice(1,6);
-  byId("latest-lead").innerHTML = leads.length ? leads.map(function(lead){return '<article class="lead-card">'+(lead.img?'<img src="'+lead.img+'" alt="'+esc(lead.alt||"")+'">':'')+'<p class="meta" style="margin-top:14px">'+lead.cat+' · '+lead.date+' · '+lead.read+'</p><h3><a href="articles/'+lead.id+'.html">'+lead.title+'</a></h3><p class="dek">'+lead.dek+'</p><a class="readmore" href="articles/'+lead.id+'.html">Read the story →</a></article>';}).join("") : '<p>No stories in this section yet.</p>';
-  byId("latest-list").innerHTML = rest.map(function(a){
-    return '<a class="latest-item latest-item-text" href="articles/'+a.id+'.html"><span><span class="meta">'+a.cat+' · '+a.date+'</span><h3>'+a.title+'</h3><p>'+a.dek+'</p></span></a>';
-  }).join("");
+  latestCat=cat;
+  var list=ARTICLES.filter(function(a){return a.section==="Latest" && (cat==="all"||a.cat===cat);});
+  var lead=list[0], rest=list.slice(1,4);
+  var leadEl=byId("latest-lead"), listEl=byId("latest-list");
+  if(!leadEl||!listEl)return;
+  if(!lead){leadEl.textContent="No stories in this section yet.";listEl.innerHTML="";return;}
+  var leadImage=lead.img||"assets/feature-old-trafford.png";
+  var leadAlt=lead.img?(lead.alt||""):"Editorial illustration of Old Trafford";
+  leadEl.innerHTML='<article class="lead-card front-lead"><a class="front-lead-image" href="articles/'+lead.id+'.html"><img src="'+leadImage+'" alt="'+esc(leadAlt)+'"></a><div class="front-lead-copy"><p class="meta">'+esc(lead.cat)+' · '+esc(lead.date)+'</p><h3><a href="articles/'+lead.id+'.html">'+esc(lead.title)+'</a></h3><p class="dek">'+esc(lead.dek)+'</p><a class="readmore" href="articles/'+lead.id+'.html">Read the story →</a></div></article>';
+  listEl.innerHTML=rest.map(function(a){return '<a class="latest-item latest-item-text" href="articles/'+a.id+'.html">'+(a.img?'<img src="'+a.img+'" alt="" loading="lazy">':'')+'<span><span class="meta">'+esc(a.cat)+'</span><h3>'+esc(a.title)+'</h3><span class="front-date">'+esc(a.date)+' · '+esc(a.read)+'</span></span></a>';}).join("");
 }
 function renderFeatures(){
   var feats = ARTICLES.filter(function(a){return a.section==="Features";});
