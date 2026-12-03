@@ -2,6 +2,34 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "pochettino-tactical-analysis-newcastle",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "3 Dec 2026",
+   "read": "6 min read",
+   "title": "What Pochettino was trying to do at Newcastle",
+   "researched": "3 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/pochettino-tactical-analysis-newcastle.html",
+   "links": [
+    "2026-12-02-newcastle-2-1-united",
+    "pochettino-toxic",
+    "brentford-home"
+   ],
+   "people": [
+    "Anthony Elanga",
+    "Bryan Mbeumo",
+    "Gary Neville",
+    "Harvey Barnes",
+    "Leny Yoro",
+    "Luke Shaw",
+    "Malick Thiaw",
+    "Matthijs de Ligt",
+    "Mauricio Pochettino",
+    "Patrick Dorgu",
+    "Senne Lammens"
+   ]
+  },
+  {
    "id": "2026-12-02-newcastle-2-1-united",
    "section": "Latest",
    "cat": "Matchday",
@@ -6772,18 +6800,88 @@
    ],
    "status": "to be built",
    "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "pochettino-tactical-analysis-newcastle"
+   ],
+   "idea": "Pochettino's defensive line at Southampton and Tottenham: how the press protected it",
+   "tags": [
+    "Analysis",
+    "Tactics and analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "pochettino-tactical-analysis-newcastle"
+   ],
+   "idea": "The 4-2-3-1 at United: the responsibilities of the double pivot",
+   "tags": [
+    "Analysis",
+    "Tactics and analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "pochettino-tactical-analysis-newcastle"
+   ],
+   "idea": "How United can defend diagonal runs from wide forwards",
+   "tags": [
+    "Analysis",
+    "Tactics and analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "pochettino-tactical-analysis-newcastle"
+   ],
+   "idea": "Leny Yoro at right-back: the tactical trade-offs",
+   "tags": [
+    "Analysis",
+    "Tactics and analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "pochettino-tactical-analysis-newcastle"
+   ],
+   "idea": "United's possession against a compact block: what makes a pass progressive",
+   "tags": [
+    "Analysis",
+    "Tactics and analysis"
+   ],
+   "status": "to be built",
+   "done": false
   }
  ],
  "tag_index": {
   "Analysis": {
    "name": "Analysis",
    "type": "theme",
-   "uses": 152
+   "uses": 157
   },
   "Tactics and analysis": {
    "name": "Tactics and analysis",
    "type": "theme",
-   "uses": 79
+   "uses": 84
   },
   "History and resilience": {
    "name": "History and resilience",
@@ -7676,7 +7774,7 @@
    "name": "Luke Shaw",
    "type": "player",
    "slug": "luke-shaw",
-   "articles": 12,
+   "articles": 13,
    "source": "link-slugs.md"
   },
   {
@@ -7697,14 +7795,14 @@
    "name": "Gary Neville",
    "type": "player",
    "slug": "gary-neville",
-   "articles": 11,
+   "articles": 12,
    "source": "link-slugs.md"
   },
   {
    "name": "Mauricio Pochettino",
    "type": "manager",
    "slug": "mauricio-pochettino",
-   "articles": 11,
+   "articles": 12,
    "source": "link-slugs.md"
   },
   {
@@ -7802,7 +7900,7 @@
    "name": "Senne Lammens",
    "type": "player",
    "slug": "senne-lammens",
-   "articles": 7,
+   "articles": 8,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -7886,7 +7984,7 @@
    "name": "Anthony Elanga",
    "type": "player",
    "slug": "anthony-elanga",
-   "articles": 5,
+   "articles": 6,
    "source": "link-slugs.md"
   },
   {
@@ -7963,7 +8061,7 @@
    "name": "Matthijs de Ligt",
    "type": "player",
    "slug": "matthijs-de-ligt",
-   "articles": 5,
+   "articles": 6,
    "source": "link-slugs.md"
   },
   {
@@ -8047,7 +8145,7 @@
    "name": "Harvey Barnes",
    "type": "player",
    "slug": "harvey-barnes",
-   "articles": 4,
+   "articles": 5,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8061,7 +8159,7 @@
    "name": "Leny Yoro",
    "type": "player",
    "slug": "leny-yoro",
-   "articles": 4,
+   "articles": 5,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8152,7 +8250,7 @@
    "name": "Bryan Mbeumo",
    "type": "player",
    "slug": "bryan-mbeumo",
-   "articles": 3,
+   "articles": 4,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8565,7 +8663,7 @@
    "name": "Malick Thiaw",
    "type": "player",
    "slug": "malick-thiaw",
-   "articles": 2,
+   "articles": 3,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8649,7 +8747,7 @@
    "name": "Patrick Dorgu",
    "type": "player",
    "slug": "patrick-dorgu",
-   "articles": 2,
+   "articles": 3,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -22341,6 +22439,161 @@
    "from": "draft:ryan-giggs",
    "to": "tag:Louis van Gaal",
    "kind": "tagged"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "2026-12-02-newcastle-2-1-united",
+   "kind": "links-to"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "pochettino-toxic",
+   "kind": "links-to"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "brentford-home",
+   "kind": "links-to"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Anthony Elanga",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Bryan Mbeumo",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Gary Neville",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Harvey Barnes",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Leny Yoro",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Luke Shaw",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Malick Thiaw",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Matthijs de Ligt",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Patrick Dorgu",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "person:Senne Lammens",
+   "kind": "mentions"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "idea-374",
+   "kind": "spawns"
+  },
+  {
+   "from": "idea-374",
+   "to": "tag:Analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "idea-374",
+   "to": "tag:Tactics and analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "idea-375",
+   "kind": "spawns"
+  },
+  {
+   "from": "idea-375",
+   "to": "tag:Analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "idea-375",
+   "to": "tag:Tactics and analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "idea-376",
+   "kind": "spawns"
+  },
+  {
+   "from": "idea-376",
+   "to": "tag:Analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "idea-376",
+   "to": "tag:Tactics and analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "idea-377",
+   "kind": "spawns"
+  },
+  {
+   "from": "idea-377",
+   "to": "tag:Analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "idea-377",
+   "to": "tag:Tactics and analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "pochettino-tactical-analysis-newcastle",
+   "to": "idea-378",
+   "kind": "spawns"
+  },
+  {
+   "from": "idea-378",
+   "to": "tag:Analysis",
+   "kind": "tagged"
+  },
+  {
+   "from": "idea-378",
+   "to": "tag:Tactics and analysis",
+   "kind": "tagged"
   }
  ],
  "archive_sections": [
@@ -23339,15 +23592,15 @@
   "note": "Every click destination is its own separate page with its own slug. No JS views, no #article- hashes."
  },
  "counts": {
-  "published_articles": 53,
+  "published_articles": 54,
   "by_section": {
-   "Latest": 46,
+   "Latest": 47,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 5,
    "News": 4,
-   "Analysis": 35,
+   "Analysis": 36,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -23356,9 +23609,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 374,
+  "breadcrumbs_total": 379,
   "breadcrumbs_by_section": {
-   "null": 101,
+   "null": 106,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -23373,10 +23626,10 @@
   "shelves": 9,
   "people_referenced": 337,
   "tags_indexed": 162,
-  "edges": 2466
+  "edges": 2497
  },
  "meta": {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "generated_by": "build_content_map.py (data) + build_content_map_outputs.py (this file)",
   "sources": [
    "git-site/app.js (published articles, shelves, categories)",

@@ -1,6 +1,6 @@
 # The Collar Up Club - content map
 
-Generated 2 December 2026 from the site sources listed at the bottom of this file.
+Generated 3 December 2026 from the site sources listed at the bottom of this file.
 This is the connective tissue of the site, not just a hierarchy. One article
 connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
@@ -8,8 +8,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 53 (46 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 374 (all status "to be built" unless noted)
+- Published articles: 54 (47 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 379 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
@@ -17,9 +17,9 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Draft articles: 3
 - People referenced across the site: 337
 - Tags and themes indexed: 162
-- Connections between nodes: 2466
+- Connections between nodes: 2497
 
-By Latest category: Matchday 5, News 4, Analysis 35, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+By Latest category: Matchday 5, News 4, Analysis 36, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
 
 ## The web, not just the tree
 
@@ -100,7 +100,22 @@ not a published article.
 
 ### Latest
 
-#### Analysis (35)
+#### Analysis (36)
+
+**What Pochettino was trying to do at Newcastle**
+
+- URL: https://thecollarupclub.co.uk/articles/pochettino-tactical-analysis-newcastle.html
+- Date: 3 Dec 2026
+- 6 min read
+- People named: Anthony Elanga, Bryan Mbeumo, Gary Neville, Harvey Barnes, Leny Yoro, Luke Shaw, Malick Thiaw, Matthijs de Ligt, Mauricio Pochettino, Patrick Dorgu, Senne Lammens.
+- Links to: Newcastle match report, Pochettino's pre-match comments, Brentford defeat.
+- Breadcrumbs (to be built):
+  - Pochettino's defensive line at Southampton and Tottenham: how the press protected it
+  - The 4-2-3-1 at United: the responsibilities of the double pivot
+  - How United can defend diagonal runs from wide forwards
+  - Leny Yoro at right-back: the tactical trade-offs
+  - United's possession against a compact block: what makes a pass progressive
+
 
 **The night the front four ran free: Manchester United 7-1 Roma, 10 April 2007**
 
