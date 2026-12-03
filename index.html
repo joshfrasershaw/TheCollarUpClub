@@ -13,9 +13,9 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="mast wrap">
+<header class="mast wrap home-mast">
   <div class="mast-top">
-    <div><a class="brand" href="index.html">The Collar Up Club</a><span class="tagline">An independent Manchester United journal</span></div>
+    <div class="home-brand"><a class="home-badge" href="index.html" aria-label="The Collar Up Club home"><img src="assets/club-logo.webp" alt="" width="52" height="52"></a><div><a class="brand" href="index.html">The Collar Up Club</a><span class="tagline">An independent Manchester United journal</span></div></div>
     <div class="mast-actions">
       <button class="icon-btn" id="search-toggle" aria-label="Search articles" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
       <a class="btn" href="#newsletter">Subscribe</a>
@@ -34,38 +34,38 @@
 <main id="main">
 <div id="home-view">
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero home-hero">
     <div class="wrap hero-inner">
       <div>
-        <p class="eyebrow">The Collar Up Club</p>
-        <h1>Manchester United:<br>history, identity,<br>football culture.</h1>
-        <p class="intro">We’re United fans with questions. Independent journalism on the football, the people and the stories that make United, United — from Newton Heath in 1878 to the present day.</p>
+        <h1>Manchester United.<br>History, identity,<br>football culture.</h1>
+        <p class="intro">Independent journalism on the football, the people and the stories that make United, United.</p>
         <a class="btn gold" href="#latest">Read the latest →</a>
-        <div class="collar-mark">
-          <img src="assets/club-logo.webp" alt="The Collar Up Club circular logo" width="86" height="86">
-          <p>The collar is up for a reason. Eric Cantona wore it that way — and so do we, in print.</p>
-        </div>
       </div>
       <figure class="hero-photo" style="margin:0">
         <img src="assets/reference-photo-323191.jpg" alt="Old Trafford stadium exterior" fetchpriority="high">
         <figcaption class="hero-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Old_Trafford_outside_20060726_1.jpg">André Zahn</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a> · Display cropped</figcaption>
       </figure>
     </div>
+  </section>
+  <section class="home-honours" aria-label="Manchester United historical statistics">
     <div class="wrap"><div class="hero-stats">
-      <div><b>1878</b><span>Founded as Newton Heath LYR</span></div>
-      <div><b>20</b><span>League titles — joint record</span></div>
-      <div><b>3</b><span>European Cups · 1968, 1999, 2008</span></div>
-      <div><b>68</b><span>Major trophies in total</span></div>
+      <div><b>1878</b><span>Founded</span></div>
+      <div><b>20</b><span>League titles</span></div>
+      <div><b>3</b><span>European Cups</span></div>
+      <div><b>68</b><span>Major trophies</span></div>
     </div></div>
   </section>
-  <div class="snapshot"><div class="wrap">
-    <b>United right now</b>
-    <span>19th in the Premier League after 13 games — 8 points (W1 D5 L7)</span>
-    <span>Head coach: Mauricio Pochettino, appointed 13 Nov 2026</span>
-    <span>Last result: Newcastle 2–1 United, 2 Dec 2026</span>
-    <span>Director of football: post vacant since Jason Wilcox left on 1 Dec 2026</span>
-    <span style="opacity:.75">Position as researched 2 Dec 2026; season in progress</span>
-  </div></div>
+  <section class="snapshot home-snapshot" aria-labelledby="snapshot-heading">
+    <div class="wrap">
+      <div class="snapshot-heading"><h2 id="snapshot-heading">United right now</h2><span>Updated 2 December 2026</span></div>
+      <dl class="snapshot-grid">
+        <div><dt>League position</dt><dd>19th</dd></div>
+        <div><dt>Points</dt><dd>8 <small>from 13 games</small></dd></div>
+        <div><dt>Head coach</dt><dd>Mauricio Pochettino</dd></div>
+        <div><dt>Last result</dt><dd>Newcastle 2–1 United</dd></div>
+      </dl>
+    </div>
+  </section>
 
   <!-- LATEST -->
   <section class="block wrap" id="latest">
@@ -191,6 +191,7 @@
 
   <section class="block wrap" id="about" style="padding-bottom:56px">
     <div class="sec-head"><h2>About the journal</h2><span class="rule"></span></div>
+    <p class="about-collar">The collar is up for a reason. Eric Cantona wore it that way, and so do we, in print.</p>
     <p class="sec-sub" style="max-width:52em">The Collar Up Club is an independent Manchester United journal: history, tactical analysis of previous games, transfer stories checked properly, and what makes United special — Munich and the Busby Babes, the Class of ’92, Ferguson, the Treble, Fergie time and squeaky bum time. Curious and journal-like, not shouty news. Independent and unofficial — not affiliated with Manchester United Football Club. Facts on this page were researched on 1 December 2026 from the sources credited in each story; the 2026–27 season was in progress and is reported only to 28 November 2026.</p>
   </section>
 </div>
