@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "The Collar Up Club",
+  "short_name": "TCUC",
+  "description": "An independent Manchester United journal",
+  "start_url": "/mobile.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBF6E9",
+  "theme_color": "#5E0B15",
+  "icons": [
+    {
+      "src": "/assets/club-logo.webp",
+      "sizes": "any",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/collar.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
