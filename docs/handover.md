@@ -1,7 +1,7 @@
 # The Collar Up Club - project handover
 
 **For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
-**Last updated:** 2 December 2026 (evening, after Newcastle 2-1 United).
+**Last updated:** 3 December 2026 for approval rules. The operational snapshot below is dated 2 December 2026.
 **Status:** live site, live Instagram, daily operation running.
 
 If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
@@ -19,11 +19,11 @@ Positioning, in Josh's words: "Basically, we are the Manchester United Independe
 
 ## Operating model
 
-Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily loop is automated once the format is right. Every day Muse looks for articles to write about, writes them, publishes them to the site, maps the breadcrumbs each piece opens, turns each published article into an Instagram post, and drives traffic to both the website and Instagram. SEO work and newsletter setup and management come behind the scenes later.
+Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily loop is automated once the format is right. Every day Muse looks for articles to write about, writes them, prepares them for item-specific approval before site publication, maps the breadcrumbs each piece opens, turns each published article into an Instagram post, and drives traffic to both the website and Instagram. SEO work and newsletter setup and management come behind the scenes later.
 
-Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and posted one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
+Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and prepared for approval one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
 
-The auto-posting level is the open decision, and the two statements sit in tension. On 2 December Josh said social posts wait for his tap and only website publishing is approved. Separately he described the autonomous model above. Do not resolve that tension yourself. Social posts wait for Josh's tap unless he has explicitly approved or scheduled a specific item. Website publishing is approved as the standing instruction, with Josh flagging changes before a scheduled publish time where one is set. Writing and publishing, agreed on the same call: everything written gets published, power through as many as possible as fast as possible, writing and publishing concurrently.
+Current instruction from Josh, 3 December 2026: research, write, map and prepare social drafts freely. Publishing a website article requires Josh’s explicit approval for that specific item. Instagram scheduling and posting require his tap on that item. A queue entry is not permission. Check existing schedules for duplicates before any approved release.
 
 The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is how the queue is driven. Every published piece spins off about five more into `research/to-be-built.md`. Muse checks that file daily and works through it in the background. Josh does not want a daily reminder about it.
 
@@ -41,7 +41,7 @@ The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is 
 ## Content rules
 
 - Standard: Athletic / Tifo. Detailed, journalistic, well researched and sourced. Not gossip.
-- En-GB spelling. No em dashes in user-visible text. A direct quote's own punctuation is preserved verbatim when quoting.
+- En-GB spelling. No em dashes in anything readers see. Select a different passage or paraphrase accurately if a quotation contains one.
 - Nothing invented. Unverified items are flagged, never guessed. Disputed minutes, shapes and quotes stay disputed in the body, never in a facts list.
 - Sources: real URLs found by search only, never invented. Omit rather than fake.
 - Internal links only to articles that exist. No dead links. Internal linking is Wikipedia-style, no dead ends.
@@ -135,7 +135,7 @@ Account: @thecollarupclub, "The Collar Up Club | Man Utd". Bio: "Collar up. / Ma
 
 ### Approval model
 
-Social posts wait for Josh's tap before anything is scheduled or posted, except items he explicitly approves or schedules. Only website publishing is approved as a standing instruction. Do not auto-post. (See the operating model section above for the tension with the self-productive model. Do not resolve it yourself.)
+Both website publication and Instagram release require Josh’s explicit item-specific approval. The Instagram bio link and GitHub Pages require separate permission before any change.
 
 ### Bio link
 
@@ -206,7 +206,7 @@ Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; 
 - 13:00 scan (collar-up-club-1pm-scan): new story = draft Latest article; nothing new = archive piece.
 - 18:00 scan (collar-up-club-6pm-scan): scan since 1pm; includes team news and kick-off on match nights.
 - 21:30 post-match (collar-up-club-post-match, match days only): timing flaw noted 2 December. The 21:30 check ran mid-match (56 minutes, 1-0) on a 20:15 kick-off, so this slot cannot produce a post-match report at 21:30 on 20:15 kick-offs. A retime to about 22:15 is a proposal only. Raise it with Josh and apply only if he agrees. It has NOT been raised with him yet.
-- Nothing publishes to Instagram or the live site without Josh's explicit approval in that run, except where he has since instructed otherwise (website publishing approved as above; the scheduled items listed above).
+- The schedule is a record of prior decisions. Do not initiate a new release without item-specific approval.
 
 ## Key facts
 
