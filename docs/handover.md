@@ -1,7 +1,7 @@
 # The Collar Up Club - project handover
 
 **For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
-**Last updated:** 3 December 2026 (morning voice call) for editorial approval rules and shared assistant workflow. The operational snapshot below is dated 2 December 2026.
+**Last updated:** 3 December 2026 (morning voice call) for editorial approval rules, shared assistant workflow and the project vision. The operational snapshot below is dated 2 December 2026.
 **Status:** live site, live Instagram, daily operation running.
 
 If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
@@ -10,7 +10,9 @@ If you are ChatGPT checking in: start by reading this file in full, then `docs/c
 
 The Collar Up Club (TCUC) is an independent Manchester United journal: a website and an Instagram account run by Josh Fraser-Shaw. It is not the club, not affiliated with the club, and not official in any way.
 
-Positioning, in Josh's words: "Basically, we are the Manchester United Independent Journal". History, tactical analysis of previous games, transfer rumours, and what makes United special: the Munich air disaster, the Class of 92, the Busby Babes and resilience, Sir Alex Ferguson, the Treble. Adult tone. No kids content.
+Positioning, in Josh's words: "Basically, we are the Manchester United Independent Journal". The long-term vision, clarified on 3 December 2026, is an independent fan destination for discussing, learning about and exploring Manchester United across its entire history, from Newton Heath to the present. Education, history, tactical analysis and what makes United special are the core; a serious current-affairs newsroom complements the archive. The ambition is a trusted, interconnected reference for supporters, not a gossip feed. Adult tone. No kids content. A fan forum is an editorial/community aspiration here; a technical discussion board or comments system has not been commissioned.
+
+This is primarily an experiment in how much a small, coordinated set of AI assistants can achieve with free tools and existing allowances, with minimal manual intervention or additional spending. It is not currently a commercial business. Monetisation may be considered if a substantial audience develops (Josh gave 50,000 social followers and 7,000 newsletter subscribers as illustrative examples, not committed targets or forecasts). Do not purchase additional subscriptions or introduce monetisation without agreement.
 
 - Live site: https://thecollarupclub.co.uk (via Cloudflare)
 - Instagram: @thecollarupclub (account id 17841451113294353)
@@ -30,6 +32,8 @@ Current instruction from Josh, 3 December 2026 (morning voice call; supersedes b
 - **Instagram:** scheduling and posting still require Josh's item-specific approval, including evergreen content. A queue entry is not approval. Check existing schedules for duplicates before release.
 - **Shared workflow:** GitHub main is the canonical handover and working record for all assistants, including ChatGPT and Muse. Read this file and the content maps before working, check current repo state, coordinate using the existing drafts, research backlog and schedule, and update the shared records when work or rules change. Muse may handle Instagram where its connector is better suited; all assistants follow the same approval boundaries. No separate copy-and-paste chat handover is required. Editorial autonomy does not bypass technical connector permissions or authorise unrelated settings changes.
 
+The long-term automation ambition is a self-running editorial and distribution loop: discover, research, verify, draft, apply the relevant approval gate, publish, update the map, prepare social derivatives and build the next pieces. Use assistants according to their strengths and available allowances (for example Muse for Instagram and ChatGPT for coding and website work). Aim to reduce routine owner intervention, not to bypass the approval gates above. Multiple relevant posts may arise from a substantive story; volume is not a reason to repeat it or lower standards.
+
 The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is how the queue is driven. Every published piece spins off about five more into `research/to-be-built.md`. Muse checks that file daily and works through it in the background. Josh does not want a daily reminder about it.
 
 ## Branding
@@ -45,7 +49,8 @@ The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is 
 
 ## Content rules
 
-- Standard: Athletic / Tifo. Detailed, journalistic, well researched and sourced. Not gossip.
+- Standard: Athletic / Tifo. Detailed, journalistic, well researched and sourced. Not gossip. Prioritise educational evergreen coverage, including the club's origins, people, eras, tactical evolution, landmark matches and institutions. Current coverage should focus on verified breaking news, match reports, meaningful developments and evidence-led tactical analysis, not daily speculative transfer updates.
+- Transfer coverage is primarily analytical: sensible targets and squad needs, affordability, recruitment strategy and INEOS constraints, grounded in verifiable evidence and clearly separated from confirmed reporting. No rumour churn, gossip, invented budgets or unsupported claims of interest. Historically documented near-misses remain a valid archive strand.
 - En-GB spelling. No em dashes in anything readers see. Select a different passage or paraphrase accurately if a quotation contains one.
 - Nothing invented. Unverified items are flagged, never guessed. Disputed minutes, shapes and quotes stay disputed in the body, never in a facts list.
 - Sources: real URLs found by search only, never invented. Omit rather than fake.
@@ -130,6 +135,7 @@ Highlights:
 - `research/club-connections.md`: felt connections Ajax, Sporting Lisbon, Aberdeen, Rangers, wider Scottish connection. NOT connections: Juventus (tactics only), Feyenoord, PSV, Real Madrid. Bayern is a Munich disaster link only. Royal Antwerp is an interesting loan-pipeline article (32 loans), not a felt connection. Preston and Shrewsbury are open questions only. Do NOT mention that Josh is half Scottish.
 - `research/events-calendar.md`: about 333 events, about 214 dates.
 - `research/managers-appointments-sackings.md`: 35 spells, 78 events. Some dates unverified and flagged (Atkinson sacking 4/5/6 Nov 1986, caretaker Jack Crompton May 1981).
+- **The United Diary** is intended to be a comprehensive, date-indexed reference of United history, not just a match-results calendar: all verifiable matches, player arrivals and departures, signings, player births and deaths, trophy wins, managerial appointments and departures, and other documented club milestones. Distinguish comprehensive factual diary entries from selective anniversary articles (a birthday alone belongs in the diary but does not automatically merit an article). Link entries to relevant articles where available; preserve sources, uncertain dates and coverage gaps. Muse is already building this; coordinate rather than duplicating the work.
 - `research/day-by-day/INDEX.md`: about 2,576 verified matches. Gaps: 1902-1945 about 1,550, 1993-2013 about 1,100, 2017-2026 about 500. Assists absent entirely: source decision needed, Opta not freely available. The United diary is NOT published yet.
 - `research/2026-27-season-archive.md`: season archive, including the Martinez / Fernandes correction above.
 - `drafts/tactics/PROGRESS.md`: tactical writing progress and corrections.
