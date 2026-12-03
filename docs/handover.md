@@ -332,3 +332,7 @@ Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; 
 - Allerton Digital (Josh's business). Separate project, separate rules, separate Instagram account.
 - Why Is It Like That (a low-cost traffic-only experiment). Separate project.
 - Anything after the evening of 2 December 2026. Check the live site, the repo commit history, and the Instagram account before assuming the state described here is still current.
+
+
+### PWA design pass 2 (3 December 2026)
+Owner confirmed the installed iPhone app works and requested experimental iteration. App-only edits: compact sticky masthead, shorter hero, tighter article cards with original headlines retained, existing editorial imagery on archive tiles, a dated United Today snapshot derived from the website homepage, refresh button and pull-to-refresh gesture, versioned app assets and offline cache migration. Navigation and local reading list remain unchanged. No invented fixture details; no new subscriptions or editorial changes.
