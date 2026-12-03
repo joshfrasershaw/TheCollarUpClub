@@ -62,6 +62,15 @@ The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is 
 - Terms to use: Fergie time, squeaky bum time.
 - Content strands agreed 2 December: what-if transfers are a strand of their own, only real near-misses, never invented stories (players United genuinely almost signed who went elsewhere, for example Ronaldinho). Stadium is another strand: its history from the Newton Heath days, location, size and growth, where "Theatre of Dreams" comes from, plus a timeline of the new stadium and the people involved in it.
 
+### Editorial voice and language (3 December 2026)
+
+- Write as an informed football columnist or analyst for United supporters, rather than as a general newsreader, corporate communications writer or literary essayist. The Collar Up Club should develop its own voice; use the football expertise, supporter perspective, specificity and reporting discipline of Andy Mitten, Laurie Whitwell and Tifo as broad editorial reference points, not as a style to impersonate.
+- Reference reading: Andy Mitten's FourFourTwo columns on [Solskjaer and attacking football](https://www.fourfourtwo.com/features/andy-mitten-column-why-solskjaer-euphoria-died-and-what-must-happen-get-it-back) and [supporter protests](https://www.fourfourtwo.com/features/andy-mitten-column-rage-and-reality-two-very-different-things-when-it-comes-glazers-and). Notice the concrete match details, historical comparisons, football vocabulary, willingness to make a judgement and acknowledge complexity. Do not invent eyewitness experience, interviews, contacts or insider knowledge.
+- Avoid the habitual AI construction “it's not just X, it's Y”, including variants such as “this wasn't X, it was Y”, rhetorical reversals used for manufactured emphasis, and hollow dramatic slogans. Make the substantive point directly.
+- Avoid contextually peculiar words chosen to sound clever, corporate jargon, forced synonyms, unnecessary verbosity and manufactured profundity. Sophisticated vocabulary is welcome when it is natural, precise and useful. Use ordinary British football language where it communicates the idea better. Explain specialist tactical terms when needed.
+- News and factual archive pieces should distinguish verified fact from interpretation; opinion pieces may take a clear, reasoned position and tactical pieces should explain what happened on the pitch and why. Do not pretend all formats need the same tone. Do not pad with generic introductions or conclusions that repeat the headline.
+- Before publishing, read the prose as a football supporter would: would a knowledgeable person actually say this, and does the sentence add a fact, observation, argument or useful context? Rewrite or remove anything that fails. Preserve the existing sourcing, language and approval rules.
+
 ### Hard bans
 
 These must NEVER be stated as fact:
