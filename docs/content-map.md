@@ -100,7 +100,22 @@ not a published article.
 
 ### Latest
 
-#### Analysis (36)
+#### Analysis (37)
+
+**Paul Mitchell: the recruitment record behind United's potential director of football**
+
+- URL: https://thecollarupclub.co.uk/articles/paul-mitchell.html
+- Date: 3 Dec 2026
+- 18 min read
+- People named: Paul Mitchell, Mauricio Pochettino, Jason Wilcox, Les Reed, Ralf Rangnick, Eddie Howe, Daniel Levy, Darren Eales, Sadio Mané, Heung-min Son, Dele Alli, Toby Alderweireld, Christopher Nkunku, Dani Olmo.
+- Links to: [wilcox-gone](https://thecollarupclub.co.uk/articles/wilcox-gone.html), [wilcox-verdict](https://thecollarupclub.co.uk/articles/wilcox-verdict.html), [wilcox-targets](https://thecollarupclub.co.uk/articles/wilcox-targets.html), [wilcox-signings](https://thecollarupclub.co.uk/articles/wilcox-signings.html), [pochettino-tactical-analysis-newcastle](https://thecollarupclub.co.uk/articles/pochettino-tactical-analysis-newcastle.html), [pochettino-appointed](https://thecollarupclub.co.uk/articles/pochettino-appointed.html).
+- Breadcrumbs (to be built):
+  - The Southampton rebuild of 2014: how Mané, Tadić and Pellè replaced departing stars
+  - Mitchell and Pochettino at Tottenham: the football roles that took Spurs from fifth to a title challenge
+  - Red Bull's recruitment model: age profiles, pressing and player development
+  - What went wrong between Paul Mitchell and Eddie Howe at Newcastle?
+  - Sporting director or head of recruitment? The authority Manchester United must define
+
 
 **What Pochettino was trying to do at Newcastle**
 

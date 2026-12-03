@@ -2,6 +2,40 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "paul-mitchell",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "3 Dec 2026",
+   "read": "18 min read",
+   "title": "Paul Mitchell: the recruitment record behind United's potential director of football",
+   "researched": "3 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/paul-mitchell.html",
+   "links": [
+    "wilcox-gone",
+    "wilcox-verdict",
+    "wilcox-targets",
+    "wilcox-signings",
+    "pochettino-tactical-analysis-newcastle",
+    "pochettino-appointed"
+   ],
+   "people": [
+    "Paul Mitchell",
+    "Mauricio Pochettino",
+    "Jason Wilcox",
+    "Les Reed",
+    "Ralf Rangnick",
+    "Eddie Howe",
+    "Daniel Levy",
+    "Darren Eales",
+    "Sadio Mané",
+    "Heung-min Son",
+    "Dele Alli",
+    "Toby Alderweireld",
+    "Christopher Nkunku",
+    "Dani Olmo"
+   ]
+  },
+  {
    "id": "pochettino-tactical-analysis-newcastle",
    "section": "Latest",
    "cat": "Analysis",
@@ -6870,6 +6904,81 @@
    ],
    "status": "to be built",
    "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "paul-mitchell"
+   ],
+   "idea": "The Southampton rebuild of 2014: how Mané, Tadić and Pellè replaced departing stars",
+   "tags": [
+    "Analysis",
+    "Paul Mitchell",
+    "Mauricio Pochettino"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "paul-mitchell"
+   ],
+   "idea": "Mitchell and Pochettino at Tottenham: the football roles that took Spurs from fifth to a title challenge",
+   "tags": [
+    "Analysis",
+    "Paul Mitchell",
+    "Mauricio Pochettino"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "paul-mitchell"
+   ],
+   "idea": "Red Bull's recruitment model: age profiles, pressing and player development",
+   "tags": [
+    "Analysis",
+    "Paul Mitchell",
+    "Mauricio Pochettino"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "paul-mitchell"
+   ],
+   "idea": "What went wrong between Paul Mitchell and Eddie Howe at Newcastle?",
+   "tags": [
+    "Analysis",
+    "Paul Mitchell",
+    "Mauricio Pochettino"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "paul-mitchell"
+   ],
+   "idea": "Sporting director or head of recruitment? The authority Manchester United must define",
+   "tags": [
+    "Analysis",
+    "Paul Mitchell",
+    "Mauricio Pochettino"
+   ],
+   "status": "to be built",
+   "done": false
   }
  ],
  "tag_index": {
@@ -7802,14 +7911,14 @@
    "name": "Mauricio Pochettino",
    "type": "manager",
    "slug": "mauricio-pochettino",
-   "articles": 12,
+   "articles": 13,
    "source": "link-slugs.md"
   },
   {
    "name": "Jason Wilcox",
    "type": "staff",
    "slug": "jason-wilcox",
-   "articles": 10,
+   "articles": 11,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -9188,7 +9297,7 @@
    "name": "Dele Alli",
    "type": "player",
    "slug": "dele-alli",
-   "articles": 1,
+   "articles": 2,
    "source": "link-slugs.md"
   },
   {
@@ -10107,6 +10216,13 @@
    "slug": "rafael-da-silva",
    "articles": 0,
    "source": "link-slugs.md"
+  },
+  {
+   "name": "Paul Mitchell",
+   "type": "staff",
+   "slug": "paul-mitchell",
+   "articles": 1,
+   "source": "article"
   }
  ],
  "edges": [
@@ -22594,6 +22710,46 @@
    "from": "idea-378",
    "to": "tag:Tactics and analysis",
    "kind": "tagged"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "wilcox-gone",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "wilcox-verdict",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "wilcox-targets",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "wilcox-signings",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "pochettino-tactical-analysis-newcastle",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "pochettino-appointed",
+   "kind": "links-to"
   }
  ],
  "archive_sections": [
@@ -23592,15 +23748,15 @@
   "note": "Every click destination is its own separate page with its own slug. No JS views, no #article- hashes."
  },
  "counts": {
-  "published_articles": 54,
+  "published_articles": 55,
   "by_section": {
-   "Latest": 47,
+   "Latest": 48,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 5,
    "News": 4,
-   "Analysis": 36,
+   "Analysis": 37,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -23609,9 +23765,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 379,
+  "breadcrumbs_total": 384,
   "breadcrumbs_by_section": {
-   "null": 106,
+   "null": 111,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
