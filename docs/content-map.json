@@ -2,6 +2,37 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "michael-emenalo",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "4 Dec 2026",
+   "read": "18 min read",
+   "title": "Michael Emenalo: the man who built Chelsea's football infrastructure",
+   "researched": "4 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/michael-emenalo.html",
+   "links": [
+    "wilcox-gone",
+    "paul-mitchell",
+    "jordi-cruyff"
+   ],
+   "people": [
+    "Michael Emenalo",
+    "Christopher Vivell",
+    "Mauricio Pochettino",
+    "Paul Mitchell",
+    "Jordi Cruyff",
+    "Jason Wilcox",
+    "Roman Abramovich",
+    "Marina Granovskaia",
+    "Leonardo Jardim",
+    "Thierry Henry",
+    "Eden Hazard",
+    "Kevin De Bruyne",
+    "Mohamed Salah",
+    "N’Golo Kanté"
+   ]
+  },
+  {
    "id": "jordi-cruyff",
    "section": "Latest",
    "cat": "Analysis",
@@ -13,7 +44,8 @@
    "links": [
     "wilcox-gone",
     "paul-mitchell",
-    "wilcox-verdict"
+    "wilcox-verdict",
+    "michael-emenalo"
    ],
    "people": [
     "Jordi Cruyff",
@@ -44,7 +76,8 @@
     "wilcox-signings",
     "pochettino-tactical-analysis-newcastle",
     "pochettino-appointed",
-    "jordi-cruyff"
+    "jordi-cruyff",
+    "michael-emenalo"
    ],
    "people": [
     "Paul Mitchell",
@@ -7083,6 +7116,76 @@
    ],
    "status": "to be built",
    "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "michael-emenalo"
+   ],
+   "idea": "Chelsea’s loan system: what Manchester United can learn about developing players between 18 and 23",
+   "tags": [
+    "Analysis",
+    "Michael Emenalo"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "michael-emenalo"
+   ],
+   "idea": "Why Chelsea lost Kevin De Bruyne and Mohamed Salah: recruitment versus development",
+   "tags": [
+    "Analysis",
+    "Michael Emenalo"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "michael-emenalo"
+   ],
+   "idea": "Monaco’s 2018 rebuild and the cost of losing experienced players",
+   "tags": [
+    "Analysis",
+    "Michael Emenalo"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "michael-emenalo"
+   ],
+   "idea": "Dan Ashworth and Michael Emenalo: comparative football operating models",
+   "tags": [
+    "Analysis",
+    "Michael Emenalo"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "michael-emenalo"
+   ],
+   "idea": "Who should have the final say on a transfer at Manchester United?",
+   "tags": [
+    "Analysis",
+    "Michael Emenalo"
+   ],
+   "status": "to be built",
+   "done": false
   }
  ],
  "tag_index": {
@@ -8015,14 +8118,14 @@
    "name": "Mauricio Pochettino",
    "type": "manager",
    "slug": "mauricio-pochettino",
-   "articles": 14,
+   "articles": 15,
    "source": "link-slugs.md"
   },
   {
    "name": "Jason Wilcox",
    "type": "staff",
    "slug": "jason-wilcox",
-   "articles": 12,
+   "articles": 13,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8757,7 +8860,7 @@
    "name": "Eden Hazard",
    "type": "player",
    "slug": "eden-hazard",
-   "articles": 2,
+   "articles": 3,
    "source": "link-slugs.md"
   },
   {
@@ -8932,7 +9035,7 @@
    "name": "Mohamed Salah",
    "type": "player",
    "slug": "mohamed-salah",
-   "articles": 2,
+   "articles": 3,
    "source": "link-slugs.md"
   },
   {
@@ -9037,7 +9140,7 @@
    "name": "Thierry Henry",
    "type": "player",
    "slug": "thierry-henry",
-   "articles": 2,
+   "articles": 3,
    "source": "link-slugs.md"
   },
   {
@@ -10325,21 +10428,21 @@
    "name": "Paul Mitchell",
    "type": "staff",
    "slug": "paul-mitchell",
-   "articles": 2,
+   "articles": 3,
    "source": "article"
   },
   {
    "name": "Jordi Cruyff",
    "type": "staff",
    "slug": "jordi-cruyff",
-   "articles": 1,
+   "articles": 2,
    "source": "article"
   },
   {
    "name": "Christopher Vivell",
    "type": "staff",
    "slug": "christopher-vivell",
-   "articles": 1,
+   "articles": 2,
    "source": "article"
   },
   {
@@ -10360,6 +10463,48 @@
    "name": "Eran Zahavi",
    "type": "staff",
    "slug": "eran-zahavi",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Michael Emenalo",
+   "type": "staff",
+   "slug": "michael-emenalo",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Roman Abramovich",
+   "type": "staff",
+   "slug": "roman-abramovich",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Marina Granovskaia",
+   "type": "staff",
+   "slug": "marina-granovskaia",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Leonardo Jardim",
+   "type": "staff",
+   "slug": "leonardo-jardim",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Kevin De Bruyne",
+   "type": "player",
+   "slug": "kevin-de-bruyne",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "N’Golo Kanté",
+   "type": "player",
+   "slug": "n-golo-kante",
    "articles": 1,
    "source": "article"
   }
@@ -22924,6 +23069,41 @@
    "from": "wilcox-verdict",
    "to": "jordi-cruyff",
    "kind": "links-to"
+  },
+  {
+   "from": "michael-emenalo",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "michael-emenalo",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "michael-emenalo",
+   "to": "wilcox-gone",
+   "kind": "links-to"
+  },
+  {
+   "from": "michael-emenalo",
+   "to": "paul-mitchell",
+   "kind": "links-to"
+  },
+  {
+   "from": "michael-emenalo",
+   "to": "jordi-cruyff",
+   "kind": "links-to"
+  },
+  {
+   "from": "jordi-cruyff",
+   "to": "michael-emenalo",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "michael-emenalo",
+   "kind": "links-to"
   }
  ],
  "archive_sections": [
@@ -23922,15 +24102,15 @@
   "note": "Every click destination is its own separate page with its own slug. No JS views, no #article- hashes."
  },
  "counts": {
-  "published_articles": 56,
+  "published_articles": 57,
   "by_section": {
-   "Latest": 49,
+   "Latest": 50,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 5,
    "News": 4,
-   "Analysis": 38,
+   "Analysis": 39,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -23939,9 +24119,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 389,
+  "breadcrumbs_total": 394,
   "breadcrumbs_by_section": {
-   "null": 116,
+   "null": 121,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,

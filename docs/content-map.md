@@ -100,7 +100,22 @@ not a published article.
 
 ### Latest
 
-#### Analysis (38)
+#### Analysis (39)
+
+**Michael Emenalo: the man who built Chelsea's football infrastructure**
+
+- URL: https://thecollarupclub.co.uk/articles/michael-emenalo.html
+- Date: 4 Dec 2026
+- 18 min read
+- People named: Michael Emenalo, Christopher Vivell, Mauricio Pochettino, Paul Mitchell, Jordi Cruyff, Jason Wilcox, Roman Abramovich, Marina Granovskaia, Leonardo Jardim, Thierry Henry, Eden Hazard, Kevin De Bruyne, Mohamed Salah, N’Golo Kanté.
+- Links to: [wilcox-gone](https://thecollarupclub.co.uk/articles/wilcox-gone.html), [paul-mitchell](https://thecollarupclub.co.uk/articles/paul-mitchell.html), [jordi-cruyff](https://thecollarupclub.co.uk/articles/jordi-cruyff.html).
+- Breadcrumbs (to be built):
+  - Chelsea’s loan system: what Manchester United can learn about developing players between 18 and 23
+  - Why Chelsea lost Kevin De Bruyne and Mohamed Salah: recruitment versus development
+  - Monaco’s 2018 rebuild and the cost of losing experienced players
+  - Dan Ashworth and Michael Emenalo: comparative football operating models
+  - Who should have the final say on a transfer at Manchester United?
+
 
 **Jordi Cruyff: United have a recruiter. Do they need an architect?**
 
