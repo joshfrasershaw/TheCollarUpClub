@@ -24099,7 +24099,25 @@
   ],
   "latest_page": "https://thecollarupclub.co.uk/latest.html",
   "home": "https://thecollarupclub.co.uk/",
-  "note": "Every click destination is its own separate page with its own slug. No JS views, no #article- hashes."
+  "note": "Every click destination is its own separate page with its own slug. No JS views, no #article- hashes.",
+  "fixtures_page": "https://thecollarupclub.co.uk/fixtures.html",
+  "navigation": [
+   "Home",
+   "Latest",
+   "Fixtures",
+   "Timeline of United",
+   "Features",
+   "All Things United",
+   "About"
+  ],
+  "app_navigation": [
+   "Home",
+   "Latest",
+   "Fixtures",
+   "Archive",
+   "Saved",
+   "Club"
+  ]
  },
  "counts": {
   "published_articles": 57,

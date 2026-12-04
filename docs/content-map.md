@@ -6,6 +6,12 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Fixtures & results
+
+- Website: https://thecollarupclub.co.uk/fixtures.html
+- App: Fixtures tab, shared competitive first-team season calendar.
+- After matches, update results, upcoming fixtures, season totals and the homepage snapshot. Check cup draws and schedule changes. No automatic score feed is connected.
+
 ## Counts
 
 - Published articles: 54 (47 Latest, 7 Features)
