@@ -2,6 +2,33 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "jordi-cruyff",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "4 Dec 2026",
+   "read": "16 min read",
+   "title": "Jordi Cruyff: United have a recruiter. Do they need an architect?",
+   "researched": "4 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/jordi-cruyff.html",
+   "links": [
+    "wilcox-gone",
+    "paul-mitchell",
+    "wilcox-verdict"
+   ],
+   "people": [
+    "Jordi Cruyff",
+    "Christopher Vivell",
+    "Mauricio Pochettino",
+    "Paul Mitchell",
+    "Jason Wilcox",
+    "Omar Berrada",
+    "Mateu Alemany",
+    "Xavi",
+    "Marijn Beuker",
+    "Eran Zahavi"
+   ]
+  },
+  {
    "id": "paul-mitchell",
    "section": "Latest",
    "cat": "Analysis",
@@ -16,7 +43,8 @@
     "wilcox-targets",
     "wilcox-signings",
     "pochettino-tactical-analysis-newcastle",
-    "pochettino-appointed"
+    "pochettino-appointed",
+    "jordi-cruyff"
    ],
    "people": [
     "Paul Mitchell",
@@ -291,7 +319,8 @@
     "wilcox-gone",
     "wilcox-signings",
     "wilcox-targets",
-    "wilcox-timeline"
+    "wilcox-timeline",
+    "jordi-cruyff"
    ],
    "people": [
     "Ayden Heaven",
@@ -6979,6 +7008,81 @@
    ],
    "status": "to be built",
    "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "jordi-cruyff"
+   ],
+   "idea": "Christopher Vivell: the recruitment director United have chosen to retain",
+   "tags": [
+    "Analysis",
+    "Jordi Cruyff",
+    "Christopher Vivell"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "jordi-cruyff"
+   ],
+   "idea": "How Manchester United should divide responsibility between sporting director and head coach",
+   "tags": [
+    "Analysis",
+    "Jordi Cruyff",
+    "Christopher Vivell"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "jordi-cruyff"
+   ],
+   "idea": "Maccabi Tel Aviv’s three titles: Cruyff’s coach succession strategy",
+   "tags": [
+    "Analysis",
+    "Jordi Cruyff",
+    "Christopher Vivell"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "jordi-cruyff"
+   ],
+   "idea": "Barcelona’s 2022 rebuild: recruitment success and the price of financial levers",
+   "tags": [
+    "Analysis",
+    "Jordi Cruyff",
+    "Christopher Vivell"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "jordi-cruyff"
+   ],
+   "idea": "Ajax’s academy-to-first-team structure and what United can learn from it",
+   "tags": [
+    "Analysis",
+    "Jordi Cruyff",
+    "Christopher Vivell"
+   ],
+   "status": "to be built",
+   "done": false
   }
  ],
  "tag_index": {
@@ -7911,14 +8015,14 @@
    "name": "Mauricio Pochettino",
    "type": "manager",
    "slug": "mauricio-pochettino",
-   "articles": 13,
+   "articles": 14,
    "source": "link-slugs.md"
   },
   {
    "name": "Jason Wilcox",
    "type": "staff",
    "slug": "jason-wilcox",
-   "articles": 11,
+   "articles": 12,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8296,7 +8400,7 @@
    "name": "Omar Berrada",
    "type": "staff",
    "slug": "omar-berrada",
-   "articles": 4,
+   "articles": 5,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -10172,7 +10276,7 @@
    "name": "Xavi",
    "type": "player",
    "slug": "xavi",
-   "articles": 1,
+   "articles": 2,
    "source": "link-slugs.md"
   },
   {
@@ -10221,6 +10325,41 @@
    "name": "Paul Mitchell",
    "type": "staff",
    "slug": "paul-mitchell",
+   "articles": 2,
+   "source": "article"
+  },
+  {
+   "name": "Jordi Cruyff",
+   "type": "staff",
+   "slug": "jordi-cruyff",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Christopher Vivell",
+   "type": "staff",
+   "slug": "christopher-vivell",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Mateu Alemany",
+   "type": "staff",
+   "slug": "mateu-alemany",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Marijn Beuker",
+   "type": "staff",
+   "slug": "marijn-beuker",
+   "articles": 1,
+   "source": "article"
+  },
+  {
+   "name": "Eran Zahavi",
+   "type": "staff",
+   "slug": "eran-zahavi",
    "articles": 1,
    "source": "article"
   }
@@ -22750,6 +22889,41 @@
    "from": "paul-mitchell",
    "to": "pochettino-appointed",
    "kind": "links-to"
+  },
+  {
+   "from": "jordi-cruyff",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "jordi-cruyff",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "jordi-cruyff",
+   "to": "wilcox-gone",
+   "kind": "links-to"
+  },
+  {
+   "from": "jordi-cruyff",
+   "to": "paul-mitchell",
+   "kind": "links-to"
+  },
+  {
+   "from": "jordi-cruyff",
+   "to": "wilcox-verdict",
+   "kind": "links-to"
+  },
+  {
+   "from": "paul-mitchell",
+   "to": "jordi-cruyff",
+   "kind": "links-to"
+  },
+  {
+   "from": "wilcox-verdict",
+   "to": "jordi-cruyff",
+   "kind": "links-to"
   }
  ],
  "archive_sections": [
@@ -23748,15 +23922,15 @@
   "note": "Every click destination is its own separate page with its own slug. No JS views, no #article- hashes."
  },
  "counts": {
-  "published_articles": 55,
+  "published_articles": 56,
   "by_section": {
-   "Latest": 48,
+   "Latest": 49,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 5,
    "News": 4,
-   "Analysis": 37,
+   "Analysis": 38,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -23765,9 +23939,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 384,
+  "breadcrumbs_total": 389,
   "breadcrumbs_by_section": {
-   "null": 111,
+   "null": 116,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,

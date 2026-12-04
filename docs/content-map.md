@@ -100,7 +100,22 @@ not a published article.
 
 ### Latest
 
-#### Analysis (37)
+#### Analysis (38)
+
+**Jordi Cruyff: United have a recruiter. Do they need an architect?**
+
+- URL: https://thecollarupclub.co.uk/articles/jordi-cruyff.html
+- Date: 4 Dec 2026
+- 16 min read
+- People named: Jordi Cruyff, Christopher Vivell, Mauricio Pochettino, Paul Mitchell, Jason Wilcox, Omar Berrada, Mateu Alemany, Xavi, Marijn Beuker, Eran Zahavi.
+- Links to: [wilcox-gone](https://thecollarupclub.co.uk/articles/wilcox-gone.html), [paul-mitchell](https://thecollarupclub.co.uk/articles/paul-mitchell.html), [wilcox-verdict](https://thecollarupclub.co.uk/articles/wilcox-verdict.html).
+- Breadcrumbs (to be built):
+  - Christopher Vivell: the recruitment director United have chosen to retain
+  - How Manchester United should divide responsibility between sporting director and head coach
+  - Maccabi Tel Aviv’s three titles: Cruyff’s coach succession strategy
+  - Barcelona’s 2022 rebuild: recruitment success and the price of financial levers
+  - Ajax’s academy-to-first-team structure and what United can learn from it
+
 
 **Paul Mitchell: the recruitment record behind United's potential director of football**
 
