@@ -14,18 +14,29 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 54 (47 Latest, 7 Features)
+- Published articles: 65 (58 Latest, 7 Features)
 - Breadcrumb and spin-off ideas: 379 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
 - All Things United shelves: 9
 - Draft articles: 3
-- People referenced across the site: 337
+- People referenced across the site: 352
 - Tags and themes indexed: 162
-- Connections between nodes: 2497
+- Connections between nodes: 2587
 
-By Latest category: Matchday 5, News 4, Analysis 36, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+By category: Matchday 7, News 6, Analysis 43, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+
+## Coventry coverage · 6 December 2026
+
+- News: [The 95 minutes that delayed United against Coventry](https://thecollarupclub.co.uk/articles/coventry-carrington-delay.html)
+- Matchday: [United 3–1 Coventry: Cunha and Fernandes give Pochettino his first win](https://thecollarupclub.co.uk/articles/2026-12-05-united-3-1-coventry.html)
+- News: [What Avram Glazer said after Carrington, and what he did not](https://thecollarupclub.co.uk/articles/coventry-avram-glazer-response.html)
+- Matchday: [One result, three accounts: Pochettino, Cunha and Lampard after Coventry](https://thecollarupclub.co.uk/articles/coventry-post-match-reaction.html)
+- Analysis: [What United got back when Cunha and Mbeumo started](https://thecollarupclub.co.uk/articles/coventry-recalls.html)
+- Analysis: [Anatomy of a goal: the run inside that put United three up](https://thecollarupclub.co.uk/articles/coventry-fernandes-third-goal.html)
+- Analysis: [What Coventry found after half-time](https://thecollarupclub.co.uk/articles/coventry-second-half.html)
+- Analysis: [What United can take from Coventry into Leipzig](https://thecollarupclub.co.uk/articles/coventry-to-leipzig.html)
 
 ## The web, not just the tree
 

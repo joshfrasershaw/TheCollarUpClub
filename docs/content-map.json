@@ -2,6 +2,170 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "coventry-carrington-delay",
+   "section": "Latest",
+   "cat": "News",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "The 95 minutes that delayed United against Coventry",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-carrington-delay.html",
+   "links": [
+    "coventry-avram-glazer-response",
+    "coventry-post-match-reaction",
+    "2026-12-05-united-3-1-coventry"
+   ],
+   "people": [
+    "Mauricio Pochettino",
+    "Frank Lampard"
+   ]
+  },
+  {
+   "id": "2026-12-05-united-3-1-coventry",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "United 3–1 Coventry: Cunha and Fernandes give Pochettino his first win",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/2026-12-05-united-3-1-coventry.html",
+   "links": [
+    "coventry-carrington-delay",
+    "coventry-post-match-reaction",
+    "coventry-recalls",
+    "coventry-avram-glazer-response",
+    "coventry-fernandes-third-goal",
+    "coventry-second-half",
+    "coventry-to-leipzig"
+   ],
+   "people": [
+    "Matheus Cunha",
+    "Bruno Fernandes",
+    "Mauricio Pochettino"
+   ]
+  },
+  {
+   "id": "coventry-avram-glazer-response",
+   "section": "Latest",
+   "cat": "News",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "What Avram Glazer said after Carrington, and what he did not",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-avram-glazer-response.html",
+   "links": [
+    "coventry-carrington-delay",
+    "ownership-identity"
+   ],
+   "people": [
+    "Avram Glazer",
+    "Jim Ratcliffe"
+   ]
+  },
+  {
+   "id": "coventry-post-match-reaction",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "One result, three accounts: Pochettino, Cunha and Lampard after Coventry",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-post-match-reaction.html",
+   "links": [
+    "coventry-carrington-delay",
+    "2026-12-05-united-3-1-coventry",
+    "coventry-second-half"
+   ],
+   "people": [
+    "Mauricio Pochettino",
+    "Matheus Cunha",
+    "Frank Lampard"
+   ]
+  },
+  {
+   "id": "coventry-recalls",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "What United got back when Cunha and Mbeumo started",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-recalls.html",
+   "links": [
+    "2026-12-05-united-3-1-coventry",
+    "coventry-fernandes-third-goal",
+    "coventry-to-leipzig"
+   ],
+   "people": [
+    "Matheus Cunha",
+    "Bryan Mbeumo",
+    "Bruno Fernandes",
+    "Mauricio Pochettino"
+   ]
+  },
+  {
+   "id": "coventry-fernandes-third-goal",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "Anatomy of a goal: the run inside that put United three up",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-fernandes-third-goal.html",
+   "links": [
+    "coventry-recalls",
+    "2026-12-05-united-3-1-coventry",
+    "coventry-to-leipzig"
+   ],
+   "people": [
+    "Diogo Dalot",
+    "Bruno Fernandes"
+   ]
+  },
+  {
+   "id": "coventry-second-half",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "What Coventry found after half-time",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-second-half.html",
+   "links": [
+    "2026-12-05-united-3-1-coventry",
+    "coventry-post-match-reaction",
+    "coventry-to-leipzig"
+   ],
+   "people": [
+    "Jack Rudoni",
+    "Senne Lammens",
+    "Brandon Thomas-Asante",
+    "Frank Lampard"
+   ]
+  },
+  {
+   "id": "coventry-to-leipzig",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "6 Dec 2026",
+   "read": "2 min read",
+   "title": "What United can take from Coventry into Leipzig",
+   "researched": "6 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/coventry-to-leipzig.html",
+   "links": [
+    "coventry-recalls",
+    "coventry-fernandes-third-goal",
+    "coventry-second-half"
+   ],
+   "people": [
+    "Mauricio Pochettino",
+    "Bruno Fernandes",
+    "Matheus Cunha",
+    "Bryan Mbeumo",
+    "Senne Lammens"
+   ]
+  },
+  {
    "id": "michael-emenalo",
    "section": "Latest",
    "cat": "Analysis",
@@ -8118,7 +8282,7 @@
    "name": "Mauricio Pochettino",
    "type": "manager",
    "slug": "mauricio-pochettino",
-   "articles": 15,
+   "articles": 20,
    "source": "link-slugs.md"
   },
   {
@@ -8174,7 +8338,7 @@
    "name": "Bruno Fernandes",
    "type": "player",
    "slug": "bruno-fernandes",
-   "articles": 8,
+   "articles": 12,
    "source": "link-slugs.md"
   },
   {
@@ -8216,7 +8380,7 @@
    "name": "Senne Lammens",
    "type": "player",
    "slug": "senne-lammens",
-   "articles": 8,
+   "articles": 10,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8328,7 +8492,7 @@
    "name": "Diogo Dalot",
    "type": "player",
    "slug": "diogo-dalot",
-   "articles": 5,
+   "articles": 6,
    "source": "link-slugs.md"
   },
   {
@@ -8342,7 +8506,7 @@
    "name": "Jim Ratcliffe",
    "type": "staff",
    "slug": "jim-ratcliffe",
-   "articles": 5,
+   "articles": 6,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8566,7 +8730,7 @@
    "name": "Bryan Mbeumo",
    "type": "player",
    "slug": "bryan-mbeumo",
-   "articles": 4,
+   "articles": 6,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -9021,7 +9185,7 @@
    "name": "Matheus Cunha",
    "type": "player",
    "slug": "matheus-cunha",
-   "articles": 2,
+   "articles": 6,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -9623,7 +9787,7 @@
    "name": "Frank Lampard",
    "type": "player",
    "slug": "frank-lampard",
-   "articles": 1,
+   "articles": 4,
    "source": "link-slugs.md"
   },
   {
@@ -10507,6 +10671,27 @@
    "slug": "n-golo-kante",
    "articles": 1,
    "source": "article"
+  },
+  {
+   "name": "Avram Glazer",
+   "type": "person",
+   "slug": "avram-glazer",
+   "articles": 1,
+   "source": "Coventry coverage"
+  },
+  {
+   "name": "Jack Rudoni",
+   "type": "person",
+   "slug": "jack-rudoni",
+   "articles": 1,
+   "source": "Coventry coverage"
+  },
+  {
+   "name": "Brandon Thomas-Asante",
+   "type": "person",
+   "slug": "brandon-thomas-asante",
+   "articles": 1,
+   "source": "Coventry coverage"
   }
  ],
  "edges": [
@@ -23104,6 +23289,346 @@
    "from": "paul-mitchell",
    "to": "michael-emenalo",
    "kind": "links-to"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "coventry-avram-glazer-response",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "coventry-post-match-reaction",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-carrington-delay",
+   "to": "person:Frank Lampard",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-carrington-delay",
+   "kind": "links-to"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-post-match-reaction",
+   "kind": "links-to"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-recalls",
+   "kind": "links-to"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "person:Matheus Cunha",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-avram-glazer-response",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-avram-glazer-response",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-avram-glazer-response",
+   "to": "coventry-carrington-delay",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-avram-glazer-response",
+   "to": "ownership-identity",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-avram-glazer-response",
+   "to": "person:Avram Glazer",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-avram-glazer-response",
+   "to": "person:Jim Ratcliffe",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "coventry-carrington-delay",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "coventry-second-half",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "person:Matheus Cunha",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-post-match-reaction",
+   "to": "person:Frank Lampard",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "coventry-fernandes-third-goal",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "coventry-to-leipzig",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "person:Matheus Cunha",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "person:Bryan Mbeumo",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-recalls",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "coventry-recalls",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "coventry-to-leipzig",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "person:Diogo Dalot",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-fernandes-third-goal",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "coventry-post-match-reaction",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "coventry-to-leipzig",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "person:Jack Rudoni",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "person:Senne Lammens",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "person:Brandon Thomas-Asante",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-second-half",
+   "to": "person:Frank Lampard",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "coventry-recalls",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "coventry-fernandes-third-goal",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "coventry-second-half",
+   "kind": "links-to"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "person:Matheus Cunha",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "person:Bryan Mbeumo",
+   "kind": "mentions"
+  },
+  {
+   "from": "coventry-to-leipzig",
+   "to": "person:Senne Lammens",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-avram-glazer-response",
+   "kind": "links-to"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-fernandes-third-goal",
+   "kind": "links-to"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-second-half",
+   "kind": "links-to"
+  },
+  {
+   "from": "2026-12-05-united-3-1-coventry",
+   "to": "coventry-to-leipzig",
+   "kind": "links-to"
   }
  ],
  "archive_sections": [
@@ -24120,15 +24645,15 @@
   ]
  },
  "counts": {
-  "published_articles": 57,
+  "published_articles": 65,
   "by_section": {
-   "Latest": 50,
+   "Latest": 58,
    "Features": 7
   },
   "by_cat": {
-   "Matchday": 5,
-   "News": 4,
-   "Analysis": 39,
+   "Matchday": 7,
+   "News": 6,
+   "Analysis": 43,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -24152,9 +24677,9 @@
   "glossary_note": "49 entries: 44 with the glossary- prefix, 5 without (offside, set-pieces, stoppage-time, super-sub, sweeper).",
   "drafts": 3,
   "shelves": 9,
-  "people_referenced": 337,
+  "people_referenced": 352,
   "tags_indexed": 162,
-  "edges": 2497
+  "edges": 2587
  },
  "meta": {
   "generated": "2026-12-03",
