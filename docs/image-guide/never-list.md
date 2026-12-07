@@ -1,0 +1,15 @@
+# Never list
+
+A rejection log, not a list of formats to fill. For new rejections add the concrete failure and a better choice. Generalise the lesson rather than banning a useful style.
+
+| Rejected approach | Better choice |
+|---|---|
+| Old Trafford street view with sky, cars and bollards for a story about a potential buyer. | Lead with an image of the actual subject, or a clear ownership image that does not imply talks. |
+| Decade-old unrelated conference photo for a possible takeover, or generic training pitches to stand in for a new scout. | Find a relevant cleared portrait or evidence; otherwise hold the art. |
+| A giant “$33” that could be mistaken for the offer price. | Lead with the finding and keep a contractual number together with its meaning. |
+| An object used as a stand-in for Kath Phipps on a tribute. | Centre the person with a cleared portrait or a documented memorial directly tied to her. Otherwise skip social art. No synthetic likenesses for tributes. |
+| A scarf generated because a flag was supplied as a framing reference. | Borrow the close crop, not an unrelated object. Don't invent a slide to use the example. |
+| “No formal offer disclosed” on a cover already saying “weighs a bid”. | Stop after the accurate headline. To warrant a second line, it must add a distinct sourced fact. |
+| Archive dates, photo credits, licence notes and source names over the image. | Put these at the end of the caption. If the photo is misleading without its date, pick a different photo. |
+| Using “BREAKING” on tentative interest, copying a publisher’s stamp or lettering, inventing a badge or redrawing the club crest. | Use TCUC’s own mark and scale the treatment to certainty and importance. |
+| Art that merely matches the colours, a stock photo pasted above a maroon panel, or carousel slides that don't belong to the same story. | Use bold editorial composition around one subject, and advance the story with each slide. |
