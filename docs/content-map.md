@@ -27,6 +27,11 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 By category: Matchday 8, News 7, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
 
+## Leipzig preview · Monday team news update
+
+- [United v Leipzig preview](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html#team-news) updated 7 December: Yoro and Martínez out, Maguire faces a late check.
+- Follow-up after team sheets: note United’s actual centre-back pairing, then test how well they cover Nusa’s flank rather than predicting the selection.
+
 ## Saudi consortium interest · 7 December 2026
 
 - [Saudi group reportedly exploring Manchester United bid](https://thecollarupclub.co.uk/articles/saudi-consortium-manchester-united-bid-december-2026.html) → Carrington protest, Avram Glazer’s response and ownership features.
