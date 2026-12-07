@@ -2,6 +2,27 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "solskjaer-red-card-newcastle-1998",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "7 Dec 2026",
+   "read": "3 min read",
+   "title": "The red card that divided Ole and Fergie",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/solskjaer-red-card-newcastle-1998.html",
+   "links": [
+    "fergie-time",
+    "1999-05-26-bayern-1-2-united"
+   ],
+   "people": [
+    "Ole Gunnar Solskjaer",
+    "Sir Alex Ferguson",
+    "Rob Lee",
+    "Raymond van der Gouw",
+    "Arsène Wenger"
+   ]
+  },
+  {
    "id": "coventry-carrington-delay",
    "section": "Latest",
    "cat": "News",
@@ -8233,7 +8254,7 @@
    "name": "Sir Alex Ferguson",
    "type": "manager",
    "slug": "sir-alex-ferguson",
-   "articles": 20,
+   "articles": 21,
    "source": "link-slugs.md"
   },
   {
@@ -8352,7 +8373,7 @@
    "name": "Ole Gunnar Solskjaer",
    "type": "manager",
    "slug": "ole-gunnar-solskjaer",
-   "articles": 8,
+   "articles": 9,
    "source": "link-slugs.md"
   },
   {
@@ -10692,6 +10713,24 @@
    "slug": "brandon-thomas-asante",
    "articles": 1,
    "source": "Coventry coverage"
+  },
+  {
+   "name": "Rob Lee",
+   "type": "person",
+   "articles": 1,
+   "source": "Solskjaer red card feature"
+  },
+  {
+   "name": "Raymond van der Gouw",
+   "type": "person",
+   "articles": 1,
+   "source": "Solskjaer red card feature"
+  },
+  {
+   "name": "Arsène Wenger",
+   "type": "person",
+   "articles": 1,
+   "source": "Solskjaer red card feature"
   }
  ],
  "edges": [
@@ -23629,6 +23668,51 @@
    "from": "2026-12-05-united-3-1-coventry",
    "to": "coventry-to-leipzig",
    "kind": "links-to"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "fergie-time",
+   "kind": "links-to"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "1999-05-26-bayern-1-2-united",
+   "kind": "links-to"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "person:Ole Gunnar Solskjaer",
+   "kind": "mentions"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "person:Sir Alex Ferguson",
+   "kind": "mentions"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "person:Rob Lee",
+   "kind": "mentions"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "person:Raymond van der Gouw",
+   "kind": "mentions"
+  },
+  {
+   "from": "solskjaer-red-card-newcastle-1998",
+   "to": "person:Arsène Wenger",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -24645,15 +24729,15 @@
   ]
  },
  "counts": {
-  "published_articles": 65,
+  "published_articles": 66,
   "by_section": {
-   "Latest": 58,
+   "Latest": 59,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 7,
    "News": 6,
-   "Analysis": 43,
+   "Analysis": 44,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -24677,9 +24761,9 @@
   "glossary_note": "49 entries: 44 with the glossary- prefix, 5 without (offside, set-pieces, stoppage-time, super-sub, sweeper).",
   "drafts": 3,
   "shelves": 9,
-  "people_referenced": 352,
+  "people_referenced": 355,
   "tags_indexed": 162,
-  "edges": 2587
+  "edges": 2596
  },
  "meta": {
   "generated": "2026-12-03",
