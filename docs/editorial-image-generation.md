@@ -25,6 +25,19 @@
 - **Type:** Newsreader for headlines and serif body; Archivo for small metadata or useful labels, in the production layout, not baked into generated art. English (UK), sentence case, confident hierarchy, no novelty sports fonts. Use the approved mark on the cover only, placed after generation; no invented badges or team crests. Keep the website hero clear of repeated headlines when the page already displays one.
 - **Accuracy and rights:** check faces, playing era, kit, stadium, season, scores, dates and line-ups against sources. No invented quotes, text inside generated graphics, unofficial line-ups presented as confirmed, or unlicensed press photos. Use verified, cleared documentary photography for straight news; an illustrative feature can use clearly editorial artwork, never a fake match photograph. Keep existing restrictions on match footage, music, and standalone Reels. Record provenance, permissions, credit and any changes for reference photos and final assets.
 
+## The TCUC news family: let the design signal the weight
+
+Use the **same visual signature, not the same card**. Borrow the recognisability of a publisher that owns one colour and the immediacy of a photo-led cover: one dominant image, a headline in the quiet part of the frame, and an own-brand accent. For TCUC use a compact, muted old-gold label, a small TCUC wordmark, and the house type. Rotate the underlying cream, ink and maroon, and vary the crop, placement and image scale. Never copy another outlet's fluorescent yellow ground, masthead, type or artwork. The label and headline must make sense at grid size.
+
+| Desk label | When to use it | Visual treatment |
+|---|---|---|
+| **Team news** | Availability, training returns, ordinary injury updates; distinguish confirmed from suspected and report only as sourced. | Natural photo colour, quieter cream or ink, restrained gold label or no label. Name the player and the actual change. |
+| **Reported** | Credibly sourced but unconfirmed, or exploratory developments such as a group weighing a bid. | Strong story-specific photo or subject, one subdued gold label, immediate attribution or qualification on the cover. Never use confirmed or breaking language simply because a rumour is dramatic. |
+| **Breaking** | A new, verified, consequential development such as evidence of a formal takeover bid, an official sale announcement or a major appointment. | Strongest contrast: ink or deep maroon with cream type and a more visible old-gold label. For a bid, say bid, not deal. For an agreement pending approvals, say so; reserve **Confirmed** for the precise milestone that has actually been established. Update the design and wording as the stage changes. |
+| **Tribute** | A confirmed death or sensitive remembrance. High importance, deliberately low visual volume. | Respectful, cleared portrait with soft cream or quiet ink, name-led type, no urgency badge, clickbait or engagement prompt. |
+
+Decide **factual certainty and significance separately** before choosing the label and level of contrast. “Saudi group exploring a United bid” is **Reported** and should make clear no formal offer has been disclosed. A verified formal offer (even for £7bn, if that figure is verified) can be **Breaking** without calling it a completed sale. A training return or an injury update stays **Team news** even if newly reported; the desk label never makes a tentative timeline sound confirmed. These are examples, not claims of new developments. For a carousel, make slide one the news and use subsequent slides for what is confirmed and what changes next, not repeated decorative treatments.
+
 ## Choose one art family
 
 | Family | When to use it | How it looks / what to vary |
