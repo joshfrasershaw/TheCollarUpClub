@@ -14,7 +14,7 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 69 (62 Latest, 7 Features)
+- Published articles: 70 (63 Latest, 7 Features)
 - Breadcrumb and spin-off ideas: 379 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
@@ -25,7 +25,14 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Tags and themes indexed: 162
 - Connections between nodes: 2629
 
-By category: Matchday 8, News 6, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+By category: Matchday 8, News 7, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+
+## Saudi consortium interest · 7 December 2026
+
+- [Saudi group reportedly exploring Manchester United bid](https://thecollarupclub.co.uk/articles/saudi-consortium-manchester-united-bid-december-2026.html) → Carrington protest, Avram Glazer’s response and ownership features.
+- Follow-up: Why February 2027 matters to a United sale: explain the $33 protection and the separate drag-along right from the original agreement and latest filing.
+- Follow-up: Reconstruct the 2023 sale process and compare the proposed full takeover with what the Glazers ultimately sold to Ratcliffe.
+- Follow-up: Explain the difference between voting control and economic ownership at United, using the Class A and Class B structure in the annual report.
 
 ## Coventry coverage · 6 December 2026
 

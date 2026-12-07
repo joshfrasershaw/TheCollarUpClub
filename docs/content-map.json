@@ -2,6 +2,25 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "saudi-consortium-manchester-united-bid-december-2026",
+   "section": "Latest",
+   "cat": "News",
+   "date": "7 Dec 2026",
+   "read": "2 min read",
+   "title": "Saudi group reportedly exploring Manchester United bid",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/saudi-consortium-manchester-united-bid-december-2026.html",
+   "links": [
+    "coventry-carrington-delay",
+    "coventry-avram-glazer-response",
+    "ownership-identity"
+   ],
+   "people": [
+    "Avram Glazer",
+    "Jim Ratcliffe"
+   ]
+  },
+  {
    "id": "bryan-robson-captain-before-the-titles",
    "section": "Latest",
    "cat": "Analysis",
@@ -7437,6 +7456,45 @@
    "tags": [
     "Analysis",
     "Michael Emenalo"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "saudi-consortium-manchester-united-bid-december-2026"
+   ],
+   "idea": "Why February 2027 matters to a United sale: explain the $33 protection and the separate drag-along right from the original agreement and latest filing.",
+   "tags": [
+    "Ownership and identity"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "saudi-consortium-manchester-united-bid-december-2026"
+   ],
+   "idea": "Reconstruct the 2023 sale process and compare the proposed full takeover with what the Glazers ultimately sold to Ratcliffe.",
+   "tags": [
+    "Ownership and identity"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "saudi-consortium-manchester-united-bid-december-2026"
+   ],
+   "idea": "Explain the difference between voting control and economic ownership at United, using the Class A and Class B structure in the annual report.",
+   "tags": [
+    "Ownership and identity"
    ],
    "status": "to be built",
    "done": false
@@ -23983,6 +24041,26 @@
    "from": "bryan-robson-captain-before-the-titles",
    "to": "person:Eric Cantona",
    "kind": "mentions"
+  },
+  {
+   "from": "saudi-consortium-manchester-united-bid-december-2026",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "saudi-consortium-manchester-united-bid-december-2026",
+   "to": "coventry-carrington-delay",
+   "kind": "crosslink"
+  },
+  {
+   "from": "saudi-consortium-manchester-united-bid-december-2026",
+   "to": "coventry-avram-glazer-response",
+   "kind": "crosslink"
+  },
+  {
+   "from": "saudi-consortium-manchester-united-bid-december-2026",
+   "to": "ownership-identity",
+   "kind": "crosslink"
   }
  ],
  "archive_sections": [
@@ -24999,14 +25077,14 @@
   ]
  },
  "counts": {
-  "published_articles": 69,
+  "published_articles": 70,
   "by_section": {
-   "Latest": 62,
+   "Latest": 63,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 8,
-   "News": 6,
+   "News": 7,
    "Analysis": 46,
    "Opinion": 2,
    "History": 1,
@@ -25016,7 +25094,7 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 394,
+  "breadcrumbs_total": 397,
   "breadcrumbs_by_section": {
    "null": 121,
    "Club connections — from club-connections.md (2 December 2026)": 28,
@@ -25033,7 +25111,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2629
+  "edges": 2633
  },
  "meta": {
   "generated": "2026-12-03",
