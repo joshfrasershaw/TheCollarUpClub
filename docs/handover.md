@@ -1,7 +1,7 @@
 # The Collar Up Club - project handover
 
 **For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
-**Last updated:** 3 December 2026 (morning voice call) for editorial approval rules, shared assistant workflow and the project vision. The operational snapshot below is dated 2 December 2026.
+**Last updated:** 7 December 2026 for the recurring editorial workflow. Other operational snapshots retain their original dates.
 **Status:** live site, live Instagram, daily operation running.
 
 If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
@@ -25,14 +25,14 @@ Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily 
 
 Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and prepared for approval one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
 
-Current instruction from Josh, 3 December 2026 (morning voice call; supersedes blanket website approval rules): research, write, map and prepare social drafts freely.
+Current editorial policy, 7 December 2026. This supersedes the earlier article-by-article approval rules for the workflow below.
 
-- **Evergreen website editorial:** historical articles, archival match tactical analysis, football-focused historical player profiles, heritage, glossary and other non-current features may be researched, fact-checked, written, scheduled and published autonomously without Josh's item-specific approval, provided they meet all editorial standards and the content map is maintained.
-- **Current website editorial:** breaking or latest news, current-season match reports and tactical analysis, transfer news and rumours, reactions and other pieces whose central subject is a live or recent development require Josh's explicit item-specific approval before publication or release scheduling. A historical angle does not exempt a piece driven by current news. If classification is genuinely unclear, hold publication for approval.
-- **Instagram:** scheduling and posting still require Josh's item-specific approval, including evergreen content. A queue entry is not approval. Check existing schedules for duplicates before release.
+- **New website editorial:** research, verify, write, and publish substantive current United news, match previews, reports and analysis, or original evergreen history and culture. Do not pad the news cycle or publish speculation as fact.
+- **Instagram companions:** create and publish one matching post for each newly published article, in the account’s existing editorial style. Verify the article is live first, use cleared or original assets, and check both queues for duplicates. Buffer is the primary queue, Metricool the backup. This does not cover previous articles, standalone archive Reels, or unrelated account changes; their existing permissions remain in force.
+- **Cadence:** check at 09:00, 12:00, 16:00 and 20:00 UK time. Prioritise verified news, then due fixture coverage, then worthwhile archive work. Preserve related story ideas in the repo.
 - **Shared workflow:** GitHub main is the canonical handover and working record for all assistants, including ChatGPT and Muse. Read this file and the content maps before working, check current repo state, coordinate using the existing drafts, research backlog and schedule, and update the shared records when work or rules change. Muse may handle Instagram where its connector is better suited; all assistants follow the same approval boundaries. No separate copy-and-paste chat handover is required. Editorial autonomy does not bypass technical connector permissions or authorise unrelated settings changes.
 
-The long-term automation ambition is a self-running editorial and distribution loop: discover, research, verify, draft, apply the relevant approval gate, publish, update the map, prepare social derivatives and build the next pieces. Use assistants according to their strengths and available allowances (for example Muse for Instagram and ChatGPT for coding and website work). Aim to reduce routine owner intervention, not to bypass the approval gates above. Multiple relevant posts may arise from a substantive story; volume is not a reason to repeat it or lower standards.
+The long-term automation ambition is a self-running editorial and distribution loop: discover, research, verify, draft, publish, update the map, release the companion and build the next pieces. Use assistants according to their strengths and available allowances (for example Muse for Instagram and ChatGPT for coding and website work). Keep releases within the scope above and follow any separate approval requirements. Multiple relevant posts may arise from a substantive story; volume is not a reason to repeat it or lower standards.
 
 The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is how the queue is driven. Every published piece spins off about five more into `research/to-be-built.md`. Muse checks that file daily and works through it in the background. Josh does not want a daily reminder about it.
 
@@ -155,7 +155,7 @@ Account: @thecollarupclub, "The Collar Up Club | Man Utd". Bio: "Collar up. / Ma
 
 ### Approval model
 
-Instagram release (posting or scheduling) requires Josh’s explicit item-specific approval for every item. Website approval depends on whether the article is evergreen or current editorial, as defined in Operating model above. The Instagram bio link and GitHub Pages require separate permission before any change.
+Article companions follow the standing editorial workflow in Operating model above. Standalone archive Reels and releases outside that workflow retain item-specific approval. The Instagram bio link and GitHub Pages require separate permission before any change.
 
 ### Bio link
 
@@ -226,7 +226,7 @@ Sequence: affiliates (Kitbag / Fanatics, Amazon books) plus tips (Ko-fi) first; 
 - 13:00 scan (collar-up-club-1pm-scan): new story = draft Latest article; nothing new = archive piece.
 - 18:00 scan (collar-up-club-6pm-scan): scan since 1pm; includes team news and kick-off on match nights.
 - 21:30 post-match (collar-up-club-post-match, match days only): timing flaw noted 2 December. The 21:30 check ran mid-match (56 minutes, 1-0) on a 20:15 kick-off, so this slot cannot produce a post-match report at 21:30 on 20:15 kick-offs. A retime to about 22:15 is a proposal only. Raise it with Josh and apply only if he agrees. It has NOT been raised with him yet.
-- The schedule is a record of prior decisions. Current website editorial and all Instagram releases require item-specific approval; evergreen website editorial may be released autonomously under the Operating model. The recorded schedule and the separate hold for the 105 years piece are inconsistent; verify its actual approval and scheduling state before release rather than treating the schedule entry as approval.
+- The schedule is a record of prior decisions, not a backfill queue. New website editorial and its matching Instagram companions follow the 7 December Operating model above. The recorded schedule and the separate hold for the 105 years piece are inconsistent; verify its actual approval and scheduling state before release rather than treating the schedule entry as approval.
 
 ## Key facts
 
