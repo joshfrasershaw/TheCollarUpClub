@@ -38,6 +38,8 @@ The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is 
 
 ## Branding
 
+**7 December 2026 artwork benchmark, for website and Instagram:** [The approved Solskjaer cover](https://thecollarupclub.co.uk/assets/solskjaer-red-card-newcastle-1998-editorial.jpg). Lead with one recognisable person or moment at phone size; make it visually dominant with a purposeful crop, strong serif and the established cream, maroon and black. Avoid clip-art objects, generic symbols or empty layouts, and don't pad a carousel when one image tells the story. Match the website’s lead art, cards and social previews to the same quality. For current news prefer a verified, cleared photograph; don't invent documentary imagery. For archive features, use original, clearly editorial illustrations. If suitable art isn't ready, leave it out of the article and hold the Instagram post rather than publishing filler.
+
 - Cream background #FBF6E9, ink #17130E, maroon #5E0B15, maroon-bright #7A1220, gold #C9A227.
 - Site fonts: Newsreader (serif), Archivo (sans).
 - Instagram posts must look like the intro carousel: cream background, black serif headline and body, one clean editorial line-art illustration at the bottom, logo only on the cover slide.
