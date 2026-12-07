@@ -14,8 +14,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 70 (63 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 379 (all status "to be built" unless noted)
+- Published articles: 73 (66 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 403 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
@@ -23,9 +23,15 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Draft articles: 3
 - People referenced across the site: 361
 - Tags and themes indexed: 162
-- Connections between nodes: 2629
+- Connections between nodes: 2641
 
 By category: Matchday 8, News 7, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+
+## Injury and recovery updates · 7 December 2026
+
+- [Yoro faces weeks out as Pochettino questions Coventry warm-up](https://thecollarupclub.co.uk/articles/leny-yoro-muscle-injury-december-2026.html) → [2026-12-05-united-3-1-coventry](https://thecollarupclub.co.uk/articles/2026-12-05-united-3-1-coventry.html), [coventry-carrington-delay](https://thecollarupclub.co.uk/articles/coventry-carrington-delay.html), [leipzig-preview-2026-12-08](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html)
+- [Rashford returns to group training ahead of Leipzig](https://thecollarupclub.co.uk/articles/marcus-rashford-returns-training-december-2026.html) → [rashford-leipzig-2020-two-nights](https://thecollarupclub.co.uk/articles/rashford-leipzig-2020-two-nights.html), [leipzig-preview-2026-12-08](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html), [2026-12-05-united-3-1-coventry](https://thecollarupclub.co.uk/articles/2026-12-05-united-3-1-coventry.html)
+- Follow-ups: How match-delay protocols balance preparation and player welfare; United’s centre-back selection against Leipzig and how it worked; Yoro’s defensive development since arriving from Lille; Rashford’s role in Pochettino’s attacking structure once he is fit; Rashford’s Champions League scoring record for United; How United rotate their front line over the December fixtures.
 
 ## FA Cup third-round draw · 7 December 2026
 
