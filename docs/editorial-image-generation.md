@@ -15,7 +15,7 @@ Use real approved examples as references, including the actual pixels for genera
 
 ## 1. Decide what the reader should see
 
-- Write the factual story in a sentence. Decide what is **verified, attributed or unknown**, and whether the news is consequential. Then name the one person, documented action or specific subject the reader should see first.
+- Open the original reporting and the finished article before making the cover. Build the headline from what that source actually reports, not from a working prompt, another fan account or a visual reference. Write the factual story in a sentence. Decide what is **verified, attributed or unknown**, and whether the news is consequential. Then name the one person, documented action or specific subject the reader should see first.
 - Actually look at two viable image candidates or treatments. Pick the one that says most about this story in the crop. A faraway training pitch is no substitute for a scout; an old unrelated conference photo is not evidence of takeover activity. If a composite contains real owners, make it unmistakably editorial, use independent portraits, and never imply a shared meeting, offer, or relationship not reported.
 - On news prefer cleared, story-specific documentary photography. An archival photo must be relevant. Put its date and context, photographer, source and licence at the end of the caption, not on the image. Do not add “archive photograph”, image dates, photo credits, source names or licence lines to the art. If the image would mislead without those notes, choose a different image or change the headline; never expect a caption credit to cure a misleading cover. Clearly labelled original illustration may accompany analysis, opinion or history. Never fabricate a news photograph, a quote, a likeness for a tribute or a sports event.
 - If none earns the lead, leave the verified website story text-only where appropriate. Do not put a placeholder in a social mockup merely to meet a deadline. Use another suitable story if the assignment requires a private design proof.
@@ -23,7 +23,7 @@ Use real approved examples as references, including the actual pixels for genera
 ## 2. Set the volume, then choose a layout
 
 - **Team news:** names and the exact update, not predictions as facts. More air, a dominant training or player image, cream or ink. A missing training session is not being ruled out.
-- **Reported:** attribution must be legible on the cover. A private group exploring a bid is not a bid. No double labels such as “Breaking / Reported”.
+- **Reported:** write the uncertainty into the verb or use one short label if necessary. “Saudi group weighs a bid for United” already communicates the stage; do not add a second line saying there is no formal offer. Attribute the original reporting in the caption or article. No double labels such as “Breaking / Reported”.
 - **Breaking:** reserved for a fresh and consequential verified development. Strong scale and contrast rather than noisy packaging. A formal offer, an agreed deal and completion are three separate headlines. Numbers that sound like prices need their context on the same slide.
 - **Remembrance:** no requirement to fill this category. Centre a respectful, cleared image of the person, or a documented and directly relevant memorial where appropriate. If neither exists, skip the art or the social post. Never stand in an unrelated object, generic stock or an AI likeness for a person. No engagement prompts, branded urgency, or illustrative props masquerading as remembrance.
 
@@ -35,7 +35,7 @@ Prompt for an original illustration (only when appropriate):
 
 > The story is [verified sentence]. The cover image focuses on [specific portrait, gesture, incident or object]. Use [actual TCUC reference] for [one concrete visual trait] but not its composition. Frame [subject and scale], keep [where] quiet for separately typeset headline, use [chosen palette emphasis] and restrained print texture. Clear silhouette, high contrast, no text, copied marks or invented documentary details. Export one original image at [portrait or landscape size]. Label as illustration in the handoff.
 
-Typeset the shortest accurate headline yourself. Inspect the actual 1080 × 1350 sRGB Instagram export at phone and grid size next to a strong TCUC reference. Check the actual 1600 × 900 website hero separately, with no duplicated social headline. Reject on any of these tests:
+Typeset the shortest accurate headline yourself. The cover gets the story; the caption and article get the context. No repeated caveat, checklist of what did not happen, or strap that merely paraphrases the headline. Add a second line only if it delivers a distinct, sourced fact that the reader needs to understand the story. If taking it off doesn't change the meaning, take it off. Inspect the actual 1080 × 1350 sRGB Instagram export at phone and grid size next to a strong TCUC reference. Check the actual 1600 × 900 website hero separately, with no duplicated social headline. Reject on any of these tests:
 
 1. **Swap test:** Would the same image still work unchanged on an unrelated United story?
 2. **Two-second test:** Is the intended subject the first thing the eye finds? Is the headline legible and assertive without a caption?
