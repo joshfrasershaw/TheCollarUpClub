@@ -2,6 +2,31 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "leipzig-preview-2026-12-08",
+   "title": "United v Leipzig: Can United keep control after they go forward?",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "7 Dec 2026",
+   "read": "3 min read",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html",
+   "links": [
+    "coventry-to-leipzig",
+    "2026-12-05-united-3-1-coventry",
+    "coventry-recalls"
+   ],
+   "people": [
+    "Matheus Cunha",
+    "Antonio Nusa",
+    "Christopher Nkunku",
+    "Marcus Rashford",
+    "Bruno Fernandes",
+    "Harry Maguire",
+    "Luke Shaw",
+    "Leny Yoro"
+   ]
+  },
+  {
    "id": "solskjaer-red-card-newcastle-1998",
    "section": "Latest",
    "cat": "Analysis",
@@ -8261,7 +8286,7 @@
    "name": "Marcus Rashford",
    "type": "player",
    "slug": "marcus-rashford",
-   "articles": 15,
+   "articles": 16,
    "source": "link-slugs.md"
   },
   {
@@ -8275,7 +8300,7 @@
    "name": "Luke Shaw",
    "type": "player",
    "slug": "luke-shaw",
-   "articles": 13,
+   "articles": 14,
    "source": "link-slugs.md"
   },
   {
@@ -8359,7 +8384,7 @@
    "name": "Bruno Fernandes",
    "type": "player",
    "slug": "bruno-fernandes",
-   "articles": 12,
+   "articles": 13,
    "source": "link-slugs.md"
   },
   {
@@ -8443,7 +8468,7 @@
    "name": "Harry Maguire",
    "type": "player",
    "slug": "harry-maguire",
-   "articles": 6,
+   "articles": 7,
    "source": "link-slugs.md"
   },
   {
@@ -8660,7 +8685,7 @@
    "name": "Leny Yoro",
    "type": "player",
    "slug": "leny-yoro",
-   "articles": 5,
+   "articles": 6,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -9206,7 +9231,7 @@
    "name": "Matheus Cunha",
    "type": "player",
    "slug": "matheus-cunha",
-   "articles": 6,
+   "articles": 7,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -10731,6 +10756,18 @@
    "type": "person",
    "articles": 1,
    "source": "Solskjaer red card feature"
+  },
+  {
+   "name": "Antonio Nusa",
+   "type": "person",
+   "articles": 1,
+   "source": "Leipzig preview"
+  },
+  {
+   "name": "Christopher Nkunku",
+   "type": "person",
+   "articles": 1,
+   "source": "Leipzig preview"
   }
  ],
  "edges": [
@@ -23713,6 +23750,71 @@
    "from": "solskjaer-red-card-newcastle-1998",
    "to": "person:Arsène Wenger",
    "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "coventry-to-leipzig",
+   "kind": "links-to"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "links-to"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "coventry-recalls",
+   "kind": "links-to"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Matheus Cunha",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Antonio Nusa",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Christopher Nkunku",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Marcus Rashford",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Harry Maguire",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Luke Shaw",
+   "kind": "mentions"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "person:Leny Yoro",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -24729,13 +24831,13 @@
   ]
  },
  "counts": {
-  "published_articles": 66,
+  "published_articles": 67,
   "by_section": {
-   "Latest": 59,
+   "Latest": 60,
    "Features": 7
   },
   "by_cat": {
-   "Matchday": 7,
+   "Matchday": 8,
    "News": 6,
    "Analysis": 44,
    "Opinion": 2,
@@ -24761,9 +24863,9 @@
   "glossary_note": "49 entries: 44 with the glossary- prefix, 5 without (offside, set-pieces, stoppage-time, super-sub, sweeper).",
   "drafts": 3,
   "shelves": 9,
-  "people_referenced": 355,
+  "people_referenced": 357,
   "tags_indexed": 162,
-  "edges": 2596
+  "edges": 2609
  },
  "meta": {
   "generated": "2026-12-03",

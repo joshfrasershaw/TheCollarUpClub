@@ -14,18 +14,18 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 66 (59 Latest, 7 Features)
+- Published articles: 67 (60 Latest, 7 Features)
 - Breadcrumb and spin-off ideas: 379 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
 - All Things United shelves: 9
 - Draft articles: 3
-- People referenced across the site: 355
+- People referenced across the site: 357
 - Tags and themes indexed: 162
-- Connections between nodes: 2596
+- Connections between nodes: 2609
 
-By category: Matchday 7, News 6, Analysis 44, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+By category: Matchday 8, News 6, Analysis 44, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
 
 ## Coventry coverage · 6 December 2026
 
@@ -44,6 +44,13 @@ By category: Matchday 7, News 6, Analysis 44, Opinion 2, History 1, Icons 2, Aca
 - Follow-up: explain how the denial of an obvious goalscoring opportunity rule changed and what makes a red card different from a yellow today; source IFAB laws and dated examples.
 - Follow-up: reconstruct where the 1997/98 title race turned in March and April, using match-by-match dates and games in hand, not the final one-point gap.
 - Follow-up: compare Solskjaer off the bench against Newcastle in April 1998, Forest in February 1999 and Bayern in May 1999.
+
+## United v Leipzig preview · 7 December 2026
+
+- [Published preview](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html) → Coventry match report, Coventry-to-Leipzig analysis and Cunha/Mbeumo tactical piece.
+- Follow-up: track who protected United’s full-backs after turnovers against Leipzig, and compare with the Coventry second half.
+- Archive: compare the two Leipzig matches in 2020, from Rashford’s first senior hat-trick to United’s group-stage exit six weeks later.
+- Profile: examine Cunha’s Leipzig years via the club’s archive and contrast how he received the ball there with his role at United.
 
 ## The web, not just the tree
 
