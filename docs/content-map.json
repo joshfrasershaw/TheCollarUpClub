@@ -2,6 +2,29 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "bryan-robson-captain-before-the-titles",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "7 Dec 2026",
+   "read": "5 min read",
+   "title": "Bryan Robson: The captain United learned to win without",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/bryan-robson-captain-before-the-titles.html",
+   "links": [
+    "1984-03-21-united-3-0-barcelona",
+    "1999-04-21-juventus-2-3-united"
+   ],
+   "people": [
+    "Bryan Robson",
+    "Steve Bruce",
+    "Ron Atkinson",
+    "Sir Alex Ferguson",
+    "Mark Hughes",
+    "Roy Keane",
+    "Eric Cantona"
+   ]
+  },
+  {
    "id": "rashford-leipzig-2020-two-nights",
    "title": "United won 5–0. Six weeks later, Leipzig sent them out.",
    "section": "Latest",
@@ -8300,7 +8323,7 @@
    "name": "Sir Alex Ferguson",
    "type": "manager",
    "slug": "sir-alex-ferguson",
-   "articles": 21,
+   "articles": 22,
    "source": "link-slugs.md"
   },
   {
@@ -8510,7 +8533,7 @@
    "name": "Roy Keane",
    "type": "player",
    "slug": "roy-keane",
-   "articles": 6,
+   "articles": 7,
    "source": "link-slugs.md"
   },
   {
@@ -8804,7 +8827,7 @@
    "name": "Bryan Robson",
    "type": "player",
    "slug": "bryan-robson",
-   "articles": 3,
+   "articles": 4,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8839,7 +8862,7 @@
    "name": "Eric Cantona",
    "type": "player",
    "slug": "eric-cantona",
-   "articles": 3,
+   "articles": 4,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -10795,6 +10818,24 @@
    "type": "person",
    "articles": 1,
    "source": "2020 Leipzig archive"
+  },
+  {
+   "name": "Steve Bruce",
+   "type": "person",
+   "articles": 1,
+   "source": "Bryan Robson archive"
+  },
+  {
+   "name": "Ron Atkinson",
+   "type": "person",
+   "articles": 1,
+   "source": "Bryan Robson archive"
+  },
+  {
+   "name": "Mark Hughes",
+   "type": "person",
+   "articles": 1,
+   "source": "Bryan Robson archive"
   }
  ],
  "edges": [
@@ -23887,6 +23928,61 @@
    "from": "rashford-leipzig-2020-two-nights",
    "to": "person:Julian Nagelsmann",
    "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "1984-03-21-united-3-0-barcelona",
+   "kind": "links-to"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "1999-04-21-juventus-2-3-united",
+   "kind": "links-to"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Bryan Robson",
+   "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Steve Bruce",
+   "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Ron Atkinson",
+   "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Sir Alex Ferguson",
+   "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Mark Hughes",
+   "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Roy Keane",
+   "kind": "mentions"
+  },
+  {
+   "from": "bryan-robson-captain-before-the-titles",
+   "to": "person:Eric Cantona",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -24903,15 +24999,15 @@
   ]
  },
  "counts": {
-  "published_articles": 68,
+  "published_articles": 69,
   "by_section": {
-   "Latest": 61,
+   "Latest": 62,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 8,
    "News": 6,
-   "Analysis": 45,
+   "Analysis": 46,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -24935,9 +25031,9 @@
   "glossary_note": "49 entries: 44 with the glossary- prefix, 5 without (offside, set-pieces, stoppage-time, super-sub, sweeper).",
   "drafts": 3,
   "shelves": 9,
-  "people_referenced": 358,
+  "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2618
+  "edges": 2629
  },
  "meta": {
   "generated": "2026-12-03",

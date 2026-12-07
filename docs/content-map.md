@@ -14,18 +14,18 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 68 (61 Latest, 7 Features)
+- Published articles: 69 (62 Latest, 7 Features)
 - Breadcrumb and spin-off ideas: 379 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
 - All Things United shelves: 9
 - Draft articles: 3
-- People referenced across the site: 358
+- People referenced across the site: 361
 - Tags and themes indexed: 162
-- Connections between nodes: 2618
+- Connections between nodes: 2629
 
-By category: Matchday 8, News 6, Analysis 45, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+By category: Matchday 8, News 6, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
 
 ## Coventry coverage · 6 December 2026
 
@@ -57,6 +57,13 @@ By category: Matchday 8, News 6, Analysis 45, Opinion 2, History 1, Icons 2, Aca
 - [Archive article](https://thecollarupclub.co.uk/articles/rashford-leipzig-2020-two-nights.html) → the current Leipzig match preview.
 - Follow-up: how the substitutions turned United’s 1–0 lead into a rout in October.
 - Archive idea: reconstruct the 2020 Group H table after each round, and explain the difference between head-to-head and aggregate across two legs.
+
+## Bryan Robson · 7 December 2026
+
+- [Profile: The captain United learned to win without](https://thecollarupclub.co.uk/articles/bryan-robson-captain-before-the-titles.html) → the 1984 Barcelona comeback and the transition to Ferguson’s title side.
+- Follow-up: reconstruct Robson’s contribution to both goals in the 1991 Cup Winners’ Cup final using footage and Hughes’s account.
+- Follow-up: put footage alongside Robson’s five FA Cup semi-final goals and see how often he arrives from deeper midfield.
+- Follow-up: the different ways Bruce, Keane and Cantona inherited parts of Robson’s role.
 
 ## The web, not just the tree
 
