@@ -8,7 +8,11 @@ Check the finished export, not the brief or the draft. For Instagram use 1080 ×
 | Two seconds | The subject is immediate and the headline reads without opening the caption. | Background, number, label or type competes with the subject; the words are thin, clipped or unreadable. |
 | Misread | Image, verb and numbers mean exactly what the original reporting supports. | A reported possibility looks confirmed, a provision looks like a bid price, or a composite looks like a meeting. A second line adds no new fact. |
 | Sequence | Each carousel slide advances the same story: development, new evidence, or consequence. | A slide repeats the cover or could be removed without losing anything. Never quietly replace a requested carousel with a single. |
+| House style | An original social illustration for routine football news has bold, recognisable subject-specific composition, clean editorial shapes, restrained print texture and substantial serif hierarchy; a documented exception justifies photography. | Generic broadcaster graphic, AI photograph presented as editorial art, stock image with a footer, badge/icon clutter, random props, or colours alone masquerading as house style. |
+| Finish | Actual house fonts and authentic mark where used; no invented logos or generated gibberish; portrait composition holds in phone and grid crops; texture does not harm clarity. | Recreated branding, misspellings, illegible type, distorted crests, excessive grain, square art stretched into portrait, or an image that only works full size. |
 | Respect and rights | Correct people, event and context; appropriate asset, permissions, licence and caption credit; respectful of people affected. | Generic or invented historical/tribute imagery, wrong attribution, misleading photo, missing permission or image credit. |
+
+For illustrated football covers, compare against the Stamford Bridge FA Cup draw direction described in the visual guide: would this look like a finished independent football journal cover rather than a television fixture graphic? A visually polished image still fails if the factual story, branding or layout is wrong.
 
 The cover gets the story; the caption and article get the context. Give a second line only to a distinct, sourced fact the reader needs.
 
