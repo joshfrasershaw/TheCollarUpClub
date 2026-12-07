@@ -67,3 +67,5 @@
 @media(prefers-reduced-motion:reduce){.app-refresh[aria-busy=true] svg{animation:none}}
 
 .app-nav a{min-width:0}.app-nav a span{font-size:10px}.app-next-fixture{display:block;text-decoration:none;border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:8px}.app-next-fixture small,.app-next-fixture span,.app-next-fixture b{display:block}.app-next-fixture small{font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.06em}.app-next-fixture b{font-size:20px;margin:4px 0}.app-next-fixture span{font:12px/1.5 var(--sans);color:var(--ink2)}
+/* Crop the existing ownership social artwork to its illustration in landscape cards. */
+img[src$="saudi-bid-sir-jim-cover.jpg"]{object-fit:cover;object-position:50% 0%;}
