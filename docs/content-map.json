@@ -2,6 +2,27 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "rashford-leipzig-2020-two-nights",
+   "title": "United won 5–0. Six weeks later, Leipzig sent them out.",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "7 Dec 2026",
+   "read": "3 min read",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/rashford-leipzig-2020-two-nights.html",
+   "people": [
+    "Marcus Rashford",
+    "Ole Gunnar Solskjaer",
+    "Anthony Martial",
+    "Bruno Fernandes",
+    "Julian Nagelsmann"
+   ],
+   "links": [
+    "leipzig-preview-2026-12-08",
+    "coventry-to-leipzig"
+   ]
+  },
+  {
    "id": "leipzig-preview-2026-12-08",
    "title": "United v Leipzig: Can United keep control after they go forward?",
    "section": "Latest",
@@ -8286,7 +8307,7 @@
    "name": "Marcus Rashford",
    "type": "player",
    "slug": "marcus-rashford",
-   "articles": 16,
+   "articles": 17,
    "source": "link-slugs.md"
   },
   {
@@ -8384,7 +8405,7 @@
    "name": "Bruno Fernandes",
    "type": "player",
    "slug": "bruno-fernandes",
-   "articles": 13,
+   "articles": 14,
    "source": "link-slugs.md"
   },
   {
@@ -8398,7 +8419,7 @@
    "name": "Ole Gunnar Solskjaer",
    "type": "manager",
    "slug": "ole-gunnar-solskjaer",
-   "articles": 9,
+   "articles": 10,
    "source": "link-slugs.md"
   },
   {
@@ -8440,7 +8461,7 @@
    "name": "Anthony Martial",
    "type": "player",
    "slug": "anthony-martial",
-   "articles": 6,
+   "articles": 7,
    "source": "link-slugs.md"
   },
   {
@@ -10768,6 +10789,12 @@
    "type": "person",
    "articles": 1,
    "source": "Leipzig preview"
+  },
+  {
+   "name": "Julian Nagelsmann",
+   "type": "person",
+   "articles": 1,
+   "source": "2020 Leipzig archive"
   }
  ],
  "edges": [
@@ -23815,6 +23842,51 @@
    "from": "leipzig-preview-2026-12-08",
    "to": "person:Leny Yoro",
    "kind": "mentions"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "leipzig-preview-2026-12-08",
+   "kind": "links-to"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "coventry-to-leipzig",
+   "kind": "links-to"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "person:Marcus Rashford",
+   "kind": "mentions"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "person:Ole Gunnar Solskjaer",
+   "kind": "mentions"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "person:Anthony Martial",
+   "kind": "mentions"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "rashford-leipzig-2020-two-nights",
+   "to": "person:Julian Nagelsmann",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -24831,15 +24903,15 @@
   ]
  },
  "counts": {
-  "published_articles": 67,
+  "published_articles": 68,
   "by_section": {
-   "Latest": 60,
+   "Latest": 61,
    "Features": 7
   },
   "by_cat": {
    "Matchday": 8,
    "News": 6,
-   "Analysis": 44,
+   "Analysis": 45,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -24863,9 +24935,9 @@
   "glossary_note": "49 entries: 44 with the glossary- prefix, 5 without (offside, set-pieces, stoppage-time, super-sub, sweeper).",
   "drafts": 3,
   "shelves": 9,
-  "people_referenced": 357,
+  "people_referenced": 358,
   "tags_indexed": 162,
-  "edges": 2609
+  "edges": 2618
  },
  "meta": {
   "generated": "2026-12-03",
