@@ -38,14 +38,16 @@ The content map (`docs/content-map.md`, `docs/content-map.json`, `map.html`) is 
 
 ## Branding
 
+**Required visual brief:** Before preparing any website or Instagram imagery, read [Editorial image generation](editorial-image-generation.md). It contains the approved examples, art families, reusable generator prompt and release checks. It supersedes earlier blanket preferences about always using the same layout or texture. It does not change which releases are authorised.
+
 **7 December 2026 artwork benchmark, for website and Instagram:** [The approved Solskjaer cover](https://thecollarupclub.co.uk/assets/solskjaer-red-card-newcastle-1998-editorial.jpg). Lead with one recognisable person or moment at phone size; make it visually dominant with a purposeful crop, strong serif and the established cream, maroon and black. Avoid clip-art objects, generic symbols or empty layouts, and don't pad a carousel when one image tells the story. Match the website’s lead art, cards and social previews to the same quality. For current news prefer a verified, cleared photograph; don't invent documentary imagery. For archive features, use original, clearly editorial illustrations. If suitable art isn't ready, leave it out of the article and hold the Instagram post rather than publishing filler.
 
 - Cream background #FBF6E9, ink #17130E, maroon #5E0B15, maroon-bright #7A1220, gold #C9A227.
 - Site fonts: Newsreader (serif), Archivo (sans).
-- Instagram posts must look like the intro carousel: cream background, black serif headline and body, one clean editorial line-art illustration at the bottom, logo only on the cover slide.
+- Instagram uses the visual families in the editorial image generation guide. The intro carousel’s cream and serif layout is one option, not the required layout for every story.
 - The plain maroon-background type-only slide style is banned. It was used for the Wilcox v1 carousel, the Newcastle preview, fixture history and the Wilcox single on 2 December 2026 and must not be repeated.
 - No horizontal divider lines under headings on Instagram slides. Josh reads them as AI furniture. Separation comes from type size, weight, spacing and colour blocks only. The only line allowed is the small attribution dash before a quoted person's name.
-- Carousel rules: no top-corner labels or tags on content slides; no logo or badge on content slides; the real logo only on the cover. Clean editorial line art, clean black outlines, solid maroon blocks, no scribbled hatching, no doodles, no handwritten type, no aged paper or torn border, cream background, left-aligned serif headline and body, one main illustration at the bottom only.
+- Carousel rules: one story and consistent design across the slides; no decorative corner tags or badge on content slides. Use the real logo only on the cover where appropriate. Choose the art treatment from the guide, not a fixed illustration position.
 - Logo rule (settled 2 December 2026): the maroon circular badge on a light background is for LIGHT backgrounds (cream slides). The cream-on-maroon version is for DARK backgrounds only. Never paste the cream-on-maroon square onto a cream slide.
 - Do not reproduce the club crest in any TCUC graphic. The TCUC collar-up badge is original and safe.
 
