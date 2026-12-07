@@ -7,7 +7,14 @@
 1. Read the finished article and write one literal sentence: **“This piece shows [what], because [specific evidence or episode].”** Name a tangible image that can carry that argument: a referee’s raised card, a collar, a scarf on railings, the manager under a particular stand. “A player with a stadium behind him” is not an idea.
 2. Look at the repo examples below and the most recent live and queued work. Pick **one primary style reference** and, when useful, **one contrasting reference** from the same family. Pass the actual files to the image generator when available; a filename or URL in a prompt is not a substitute for seeing the image. Ask it to borrow the rendering and composition principles, not the reference person, layout or framing.
 3. Choose a family to fit the piece. Change at least two visible decisions from recent covers: subject scale, viewpoint, framing, texture level, background treatment, image-to-type balance, or colour emphasis. Avoid running the same composition back to back unless it is a deliberate named series. Never pick a variant just because it is easy.
-4. Generate clean artwork without headlines, logos, badges, statistics or credits. Add verified typography afterwards, using the actual brand assets. Prepare the crops and slides, then review the finished visuals together before delivery.
+4. Start with clean artwork or a cleared photograph, without a baked-in headline. Add verified typography afterwards, using the actual brand assets. Prepare the crops and slides, then review the finished visuals together before delivery.
+
+## Select a subject before selecting an image
+
+- **Name the angle, then rank the subjects.** Look for at least two genuinely different candidates or treatments: (1) an actual person, organisation, place or object central to the reporting; (2) the most specific honest symbol if the people involved aren't known or a direct image isn't available. Start with those subjects, not a broad search for Manchester United. A photo only establishing “this is United” is background, not the lead. A stadium is the lead when the story is about the stadium.
+- **Ask “What does this picture imply?”** For an unnamed Saudi consortium story, a verified Glazer or Ratcliffe image can make the ownership angle concrete if captioned as the current ownership, not as people who have met a bidder. A strong close-up of a United corner flag can work as an honest fallback. Saudi photography is useful when the place or subject adds context; a random skyline, Saudi official, royal or PIF image can falsely identify or imply state backing for a private group. Never combine people or symbols to suggest a meeting, deal or relationship that hasn't been established. Label archive photos and be clear about who or what they depict.
+- **Photography, illustration and sourced graphics are equal options, not quotas.** If a cleared photo captures the subject better, use it. The crop, composition and image quality must do the work: one deliberate focal point, clear details and no empty sky, traffic or background louder than the subject. Use illustration for suitable archive or opinion pieces; don't fake documentary images. A graphic must explain one fact the reader couldn't get from the cover alone.
+- **Keep the identity, vary the composition.** Rotate cream-led, ink-led and maroon-led arrangements; use green and gold when the story warrants it. Let a good photo fill the frame where it works. Don't repeat photo-above/cream-below, a headline band or a cutout simply because the previous post used it. Keep type, spacing and editorial voice as the constants.
 
 ## What makes it recognisably TCUC
 
@@ -64,10 +71,10 @@ Fill in the brackets. Attach the selected visual references if supported. Make a
 
 Look at the **actual rendered output**, full-size and as a phone-size strip, next to an approved reference. Fail it if any answer is **no**:
 
-1. Is the subject or story instantly recognisable without the caption, not just technically relevant?
+1. Hide the headline and caption. Can you point to the specific person, object, detail or event this story is about? If the honest answer is only “Manchester United”, reject it. Compare the two candidate treatments before picking the winner.
 2. Would it hold its own next to Pochettino, Cantona, the scarf and Ole? Is the treatment recognisably TCUC but visibly different from the last unrelated post?
 3. Does every slide advance the same story, with no repetitive or placeholder artwork?
-4. Is all text legible, correctly typeset and verified? Are likeness, factual context, crop, contrast, rights and credit right?
+4. At thumbnail size, do the first things you see lead to the right conclusion? Could a big number be mistaken for a bid price, or an archive photo for a meeting? Verify the text, hierarchy, likeness, crop, contrast, rights and credit. Check that the image and headline still work in the actual profile-grid crop.
 5. Have the web and social outputs been checked separately and is the release permitted?
 
-Reject, then revise the failing brief, crop or render. If it still looks like a generic photo pasted into a template or a coaching handout, **hold it**. No deadline makes weak art good.
+Reject, then revise the failing brief, crop or render. If it still looks like a generic photo pasted into a template or a coaching handout, **hold it**. No deadline makes weak art good. If the cover fails, publish the verified article without a hero if needed, and hold the Instagram companion. This is an editorial quality gate, not a request for Josh to approve routine posts.
