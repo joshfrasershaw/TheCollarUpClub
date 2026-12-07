@@ -27,6 +27,11 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 By category: Matchday 8, News 7, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
 
+## FA Cup third-round draw · 7 December 2026
+
+- [United draw Chelsea away in the FA Cup third round](https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html) → Stamford Bridge, 9–10 January weekend, exact kick-off pending.
+- Follow-ups: revisit the winning headers at the Bridge in 2019; compare October’s league defeat with January’s cup approach once the teams are known.
+
 ## Leipzig preview · Monday team news update
 
 - [United v Leipzig preview](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html#team-news) updated 7 December: Yoro and Martínez out, Maguire faces a late check.
