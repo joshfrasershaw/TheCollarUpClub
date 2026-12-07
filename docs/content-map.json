@@ -1,7 +1,66 @@
 {
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
-  {"id":"chelsea-away-fa-cup-third-round-2027","section":"Latest","cat":"News","date":"7 Dec 2026","read":"2 min read","title":"United draw Chelsea away in the FA Cup third round","researched":"7 Dec 2026","url":"https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html","links":["leipzig-preview-2026-12-08"],"people":["Ole Gunnar Solskjaer","Ander Herrera","Paul Pogba","Mauricio Pochettino"]},
+  {
+   "id": "leny-yoro-muscle-injury-december-2026",
+   "title": "Yoro faces weeks out as Pochettino questions Coventry warm-up",
+   "links": [
+    "2026-12-05-united-3-1-coventry",
+    "coventry-carrington-delay",
+    "leipzig-preview-2026-12-08"
+   ],
+   "people": [
+    "Leny Yoro",
+    "Mauricio Pochettino",
+    "Lisandro Martinez",
+    "Harry Maguire",
+    "Luke Shaw"
+   ],
+   "section": "Latest",
+   "cat": "News",
+   "date": "7 Dec 2026",
+   "read": "2 min read",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/leny-yoro-muscle-injury-december-2026.html"
+  },
+  {
+   "id": "marcus-rashford-returns-training-december-2026",
+   "title": "Rashford returns to group training ahead of Leipzig",
+   "links": [
+    "rashford-leipzig-2020-two-nights",
+    "leipzig-preview-2026-12-08",
+    "2026-12-05-united-3-1-coventry"
+   ],
+   "people": [
+    "Marcus Rashford",
+    "Mauricio Pochettino"
+   ],
+   "section": "Latest",
+   "cat": "News",
+   "date": "7 Dec 2026",
+   "read": "2 min read",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/marcus-rashford-returns-training-december-2026.html"
+  },
+  {
+   "id": "chelsea-away-fa-cup-third-round-2027",
+   "section": "Latest",
+   "cat": "News",
+   "date": "7 Dec 2026",
+   "read": "2 min read",
+   "title": "United draw Chelsea away in the FA Cup third round",
+   "researched": "7 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html",
+   "links": [
+    "leipzig-preview-2026-12-08"
+   ],
+   "people": [
+    "Ole Gunnar Solskjaer",
+    "Ander Herrera",
+    "Paul Pogba",
+    "Mauricio Pochettino"
+   ]
+  },
   {
    "id": "saudi-consortium-manchester-united-bid-december-2026",
    "section": "Latest",
@@ -7500,6 +7559,84 @@
    ],
    "status": "to be built",
    "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "leny-yoro-muscle-injury-december-2026"
+   ],
+   "idea": "How match-delay protocols balance preparation and player welfare",
+   "tags": [
+    "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "leny-yoro-muscle-injury-december-2026"
+   ],
+   "idea": "United’s centre-back selection against Leipzig and how it worked",
+   "tags": [
+    "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "leny-yoro-muscle-injury-december-2026"
+   ],
+   "idea": "Yoro’s defensive development since arriving from Lille",
+   "tags": [
+    "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "marcus-rashford-returns-training-december-2026"
+   ],
+   "idea": "Rashford’s role in Pochettino’s attacking structure once he is fit",
+   "tags": [
+    "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "marcus-rashford-returns-training-december-2026"
+   ],
+   "idea": "Rashford’s Champions League scoring record for United",
+   "tags": [
+    "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "marcus-rashford-returns-training-december-2026"
+   ],
+   "idea": "How United rotate their front line over the December fixtures",
+   "tags": [
+    "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
   }
  ],
  "tag_index": {
@@ -8390,7 +8527,7 @@
    "name": "Marcus Rashford",
    "type": "player",
    "slug": "marcus-rashford",
-   "articles": 17,
+   "articles": 18,
    "source": "link-slugs.md"
   },
   {
@@ -8404,7 +8541,7 @@
    "name": "Luke Shaw",
    "type": "player",
    "slug": "luke-shaw",
-   "articles": 14,
+   "articles": 15,
    "source": "link-slugs.md"
   },
   {
@@ -8432,7 +8569,7 @@
    "name": "Mauricio Pochettino",
    "type": "manager",
    "slug": "mauricio-pochettino",
-   "articles": 20,
+   "articles": 22,
    "source": "link-slugs.md"
   },
   {
@@ -8572,7 +8709,7 @@
    "name": "Harry Maguire",
    "type": "player",
    "slug": "harry-maguire",
-   "articles": 7,
+   "articles": 8,
    "source": "link-slugs.md"
   },
   {
@@ -8789,7 +8926,7 @@
    "name": "Leny Yoro",
    "type": "player",
    "slug": "leny-yoro",
-   "articles": 6,
+   "articles": 7,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -8950,7 +9087,7 @@
    "name": "Lisandro Martinez",
    "type": "player",
    "slug": "lisandro-martinez",
-   "articles": 3,
+   "articles": 4,
    "source": "link-slugs.md"
   },
   {
@@ -24063,6 +24200,46 @@
    "from": "saudi-consortium-manchester-united-bid-december-2026",
    "to": "ownership-identity",
    "kind": "crosslink"
+  },
+  {
+   "from": "marcus-rashford-returns-training-december-2026",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "marcus-rashford-returns-training-december-2026",
+   "to": "rashford-leipzig-2020-two-nights",
+   "kind": "link"
+  },
+  {
+   "from": "marcus-rashford-returns-training-december-2026",
+   "to": "leipzig-preview-2026-12-08",
+   "kind": "link"
+  },
+  {
+   "from": "marcus-rashford-returns-training-december-2026",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "link"
+  },
+  {
+   "from": "leny-yoro-muscle-injury-december-2026",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "leny-yoro-muscle-injury-december-2026",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "link"
+  },
+  {
+   "from": "leny-yoro-muscle-injury-december-2026",
+   "to": "coventry-carrington-delay",
+   "kind": "link"
+  },
+  {
+   "from": "leny-yoro-muscle-injury-december-2026",
+   "to": "leipzig-preview-2026-12-08",
+   "kind": "link"
   }
  ],
  "archive_sections": [
@@ -25079,15 +25256,15 @@
   ]
  },
  "counts": {
-  "published_articles": 70,
+  "published_articles": 73,
   "by_section": {
-   "Latest": 63,
+   "Latest": 66,
    "Features": 7
   },
   "by_cat": {
-   "Matchday": 8,
-   "News": 7,
+   "News": 10,
    "Analysis": 46,
+   "Matchday": 8,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -25096,9 +25273,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 397,
+  "breadcrumbs_total": 403,
   "breadcrumbs_by_section": {
-   "null": 121,
+   "null": 130,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25113,7 +25290,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2633
+  "edges": 2641
  },
  "meta": {
   "generated": "2026-12-03",
