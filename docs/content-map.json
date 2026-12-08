@@ -2,6 +2,29 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "2026-12-08-united-1-1-leipzig",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "8 Dec 2026",
+   "read": "2 min read",
+   "title": "United 1–1 Leipzig: Mount’s opener earns a point under pressure",
+   "researched": "8 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/2026-12-08-united-1-1-leipzig.html",
+   "links": [
+    "leipzig-preview-2026-12-08",
+    "2026-12-05-united-3-1-coventry"
+   ],
+   "people": [
+    "Mason Mount",
+    "Matheus Cunha",
+    "Joshua Zirkzee",
+    "Senne Lammens",
+    "Ridle Baku",
+    "Brajan Gruda",
+    "Antonio Nusa"
+   ]
+  },
+  {
    "id": "leny-yoro-muscle-injury-december-2026",
    "title": "Yoro faces weeks out as Pochettino questions Coventry warm-up",
    "links": [
@@ -138,7 +161,8 @@
     "coventry-to-leipzig",
     "2026-12-05-united-3-1-coventry",
     "coventry-recalls",
-    "coventry-carrington-delay"
+    "coventry-carrington-delay",
+    "2026-12-08-united-1-1-leipzig"
    ],
    "people": [
     "Matheus Cunha",
@@ -7636,6 +7660,22 @@
    "idea": "How United rotate their front line over the December fixtures",
    "tags": [
     "Analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2026-12-08-united-1-1-leipzig",
+    "leipzig-preview-2026-12-08"
+   ],
+   "idea": "Compare how United made Mount’s run and failed to track Baku’s, using the two moves and the placement of the deeper midfielders.",
+   "tags": [
+    "Matchday",
+    "Tactics and analysis",
+    "Mason Mount"
    ],
    "status": "to be built",
    "done": false
@@ -24242,6 +24282,61 @@
    "from": "leny-yoro-muscle-injury-december-2026",
    "to": "leipzig-preview-2026-12-08",
    "kind": "link"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "leipzig-preview-2026-12-08",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "2026-12-05-united-3-1-coventry",
+   "kind": "crosslink"
+  },
+  {
+   "from": "leipzig-preview-2026-12-08",
+   "to": "2026-12-08-united-1-1-leipzig",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Mason Mount",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Matheus Cunha",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Joshua Zirkzee",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Senne Lammens",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Ridle Baku",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Brajan Gruda",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "person:Antonio Nusa",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25258,15 +25353,15 @@
   ]
  },
  "counts": {
-  "published_articles": 73,
+  "published_articles": 74,
   "by_section": {
-   "Latest": 66,
+   "Latest": 67,
    "Features": 7
   },
   "by_cat": {
    "News": 10,
    "Analysis": 46,
-   "Matchday": 8,
+   "Matchday": 9,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -25275,9 +25370,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 403,
+  "breadcrumbs_total": 404,
   "breadcrumbs_by_section": {
-   "null": 130,
+   "null": 131,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25292,7 +25387,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2641
+  "edges": 2652
  },
  "meta": {
   "generated": "2026-12-03",

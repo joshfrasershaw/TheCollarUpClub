@@ -6,6 +6,11 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Leipzig full time: 8 December 2026
+
+- [United 1–1 Leipzig: Mount’s opener earns a point under pressure](https://thecollarupclub.co.uk/articles/2026-12-08-united-1-1-leipzig.html) → preview and the Coventry match report.
+- Follow-up: Compare how United made Mount’s run and failed to track Baku’s, using the two moves and the placement of the deeper midfielders.
+
 ## Fixtures & results
 
 - Website: https://thecollarupclub.co.uk/fixtures.html
@@ -14,8 +19,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 73 (66 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 403 (all status "to be built" unless noted)
+- Published articles: 74 (67 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 404 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
