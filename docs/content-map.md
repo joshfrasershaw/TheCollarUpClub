@@ -38,6 +38,10 @@ By category: Matchday 8, News 7, Analysis 46, Opinion 2, History 1, Icons 2, Aca
 - [United draw Chelsea away in the FA Cup third round](https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html) → Stamford Bridge, 9–10 January weekend, exact kick-off pending.
 - Follow-ups: revisit the winning headers at the Bridge in 2019; compare October’s league defeat with January’s cup approach once the teams are known.
 
+## Leipzig preview · Carrington update, 8 December
+
+- [RetroReds’ Tuesday statement](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html#carrington-update) → [Saturday’s delay](https://thecollarupclub.co.uk/articles/coventry-carrington-delay.html).
+
 ## Leipzig preview · Monday team news update
 
 - [United v Leipzig preview](https://thecollarupclub.co.uk/articles/leipzig-preview-2026-12-08.html#team-news) updated 7 December: Yoro and Martínez out, Maguire faces a late check.
