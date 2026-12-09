@@ -6,6 +6,11 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Youth League: 9 December 2026
+
+- [Helafu scores twice to keep United’s Youth League hopes alive](https://thecollarupclub.co.uk/articles/2026-12-09-united-u19-leipzig-helafu.html) → connects to the senior Leipzig game.
+- Follow-up: Check United’s final Youth League position after the Wednesday fixtures and, if through, identify their opponent after the Friday draw.
+
 ## Leipzig full time: 8 December 2026
 
 - [United 1–1 Leipzig: Mount’s opener earns a point under pressure](https://thecollarupclub.co.uk/articles/2026-12-08-united-1-1-leipzig.html) → preview and the Coventry match report.
@@ -19,8 +24,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 74 (67 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 404 (all status "to be built" unless noted)
+- Published articles: 75 (68 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 405 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
