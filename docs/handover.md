@@ -1,7 +1,7 @@
 # The Collar Up Club - project handover
 
 **For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
-**Last updated:** 7 December 2026 for the recurring editorial workflow. Other operational snapshots retain their original dates.
+**Last updated:** 9 December 2026 for the recurring editorial workflow. Other operational snapshots retain their original dates.
 **Status:** live site, live Instagram, daily operation running.
 
 If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
@@ -21,16 +21,16 @@ This is primarily an experiment in how much a small, coordinated set of AI assis
 
 ## Operating model
 
-**Current social workflow (7 December): Private review only.** Website editorial can continue. Prepare complete social artwork and caption off-repo and hand them to the editor privately. The scheduled desk must not post, queue, schedule, edit, delete, or retry any Instagram content. An approval for one finished post is not permission to resume automatic posting. This overrides older social release descriptions in this handover.
+**Current social workflow (9 December): Single-image article companions.** The editorial desk may release one finished, checked Instagram feed image and caption per new, verified live article. Standalone Reels, Stories, carousels, backfills and previously rejected or deleted posts are outside this workflow.
 
 Josh's brief (voice call, 2 December 2026): Collar Up is Muse's baby. The daily loop is automated once the format is right. Every day the assistants look for articles to write about, write them, follow the current editorial approval rules below, map the breadcrumbs each piece opens, prepare Instagram posts for published articles, and drive traffic to both the website and Instagram. SEO work and newsletter setup and management come behind the scenes later.
 
 Self-productive model (Josh, 2 December): the content map is the connective tissue and drives the queue, so every piece gets built, reels are found and prepared for approval one to three a day, and the main feed gets as many relevant posts as possible, two a day on a non-game day and six or seven on a game day, so the engine keeps running even if Josh steps away.
 
-Current editorial policy, 7 December 2026. This supersedes the earlier article-by-article approval rules for the workflow below.
+Current editorial policy, 9 December 2026. This supersedes the earlier article-by-article approval rules for the workflow below.
 
 - **New website editorial:** research, verify, write, and publish substantive current United news, match previews, reports and analysis, or original evergreen history and culture. Do not pad the news cycle or publish speculation as fact.
-- **Instagram companions:** after research, writing and website publication, select a concise excerpt, produce a distinct 4:5 TCUC cover under the current image guide, write the caption and verify the live article. Use Buffer for Instagram delivery when the editor explicitly authorises release; unattended scheduled desks remain private-review-only. Never queue a failed or missing visual, and verify the sent status before retrying. A text-only Buffer idea is preparation, not publication.
+- **Instagram companions:** after research, writing and website publication, select a concise excerpt, produce a distinct 4:5 TCUC cover under the current image guide, write the caption and verify the live article. Use Buffer for Instagram delivery. Check both queues and the public feed for duplicates, and confirm the live permalink after submission. Do not retry an ambiguous result. Use Metricool only if no Buffer submission was made. Never queue a failed or missing visual.
 - **Cadence:** check at 09:00, 12:00, 16:00 and 20:00 UK time. Prioritise verified news, then due fixture coverage, then worthwhile archive work. Preserve related story ideas in the repo.
 - **Shared workflow:** GitHub main is the canonical handover and working record for all assistants, including ChatGPT and Muse. Read this file and the content maps before working, check current repo state, coordinate using the existing drafts, research backlog and schedule, and update the shared records when work or rules change. Muse may handle Instagram where its connector is better suited; all assistants follow the same approval boundaries. No separate copy-and-paste chat handover is required. Editorial autonomy does not bypass technical connector permissions or authorise unrelated settings changes.
 

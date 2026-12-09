@@ -17,6 +17,15 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Published follow-up: [Why Mason Mount’s run caught Leipzig out](https://thecollarupclub.co.uk/articles/2026-12-09-mason-mount-run-from-deep.html).
 - Next: If Mount is used deeper at Palace, identify who covers midfield when he makes a forward run.
 
+## The 1990 Cup final replay
+
+- [When Ferguson dropped his No. 1 for a cup final](https://thecollarupclub.co.uk/articles/1990-fa-cup-final-replay-sealey-martin.html) → Bryan Robson and United’s next FA Cup tie.
+- Follow-up: Trace Les Sealey from the Luton loan to keeping goal in the 1991 European final.
+- Follow-up: Reconstruct Steve Coppell’s first-final plan and what changed when Ian Wright came on.
+- Follow-up: Compare Ferguson’s handling of Jim Leighton in 1990 with his other selection decisions in finals.
+- Follow-up: Follow Neil Webb’s route from Nottingham Forest to the pass that won United the Cup.
+- Follow-up: Read the two captains’ accounts against the two 1990 games and report what altered in the replay.
+
 ## Fixtures & results
 
 - Website: https://thecollarupclub.co.uk/fixtures.html
@@ -25,8 +34,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 76 (69 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 406 (all status "to be built" unless noted)
+- Published articles: 77 (70 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 411 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
@@ -36,7 +45,7 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Tags and themes indexed: 162
 - Connections between nodes: 2641
 
-By category: Matchday 8, News 7, Analysis 46, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
+By category: Matchday 8, News 7, Analysis 47, Opinion 2, History 1, Icons 2, Academy 1, Ferguson 1, Heritage 1, Club 1.
 
 ## Injury and recovery updates · 7 December 2026
 
@@ -1025,7 +1034,7 @@ Untied ideas: 273 of 374 total.
 - FA Cup win 4-0 v Chelsea, 1994  -  United's first League-and-Cup Double (date: 14 May) [to be built]
 - Cup Winners' Cup win 2-1 v Barcelona, 1991  -  first European trophy under Ferguson (date: 15 May) [to be built]
 - Premier League title clinched v Tottenham, 1999  -  first leg of the Treble (date: 16 May) [to be built]
-- FA Cup replay win 1-0 v Crystal Palace, 1990  -  Ferguson's first United trophy (date: 17 May) [to be built]
+- [FA Cup replay win 1-0 v Crystal Palace, 1990](https://thecollarupclub.co.uk/articles/1990-fa-cup-final-replay-sealey-martin.html) (date: 17 May) [published]
 - FA Cup win 1-0 v Everton, 1985  -  Whiteside's winner, Moran sent off (date: 18 May) [to be built]
 - Ferguson's last game, West Brom 5-5 United, 2013 (date: 19 May) [to be built]
 - FA Cup win 1977 v Liverpool; Champions League win 2008 v Chelsea, Moscow; FA Cup win 2016 v Crystal Palace (date: 21 May) [to be built]

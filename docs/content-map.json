@@ -2,6 +2,30 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "1990-fa-cup-final-replay-sealey-martin",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "9 Dec 2026",
+   "read": "4 min read",
+   "title": "When Ferguson dropped his No. 1 for a cup final",
+   "researched": "9 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/1990-fa-cup-final-replay-sealey-martin.html",
+   "links": [
+    "bryan-robson-captain-before-the-titles",
+    "chelsea-away-fa-cup-third-round-2027"
+   ],
+   "people": [
+    "Alex Ferguson",
+    "Jim Leighton",
+    "Les Sealey",
+    "Lee Martin",
+    "Ian Wright",
+    "Mark Hughes",
+    "Archie Knox",
+    "Neil Webb"
+   ]
+  },
+  {
    "id": "2026-12-09-mason-mount-run-from-deep",
    "section": "Latest",
    "cat": "Analysis",
@@ -5236,8 +5260,11 @@
     "History and resilience",
     "Sir Alex Ferguson"
    ],
-   "status": "to be built",
-   "done": false
+   "status": "published",
+   "done": true,
+   "sources": [
+    "1990-fa-cup-final-replay-sealey-martin"
+   ]
   },
   {
    "kind": "date",
@@ -7747,6 +7774,76 @@
    "tags": [
     "Analysis",
     "Tactics and analysis"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "1990-fa-cup-final-replay-sealey-martin"
+   ],
+   "idea": "Trace Les Sealey from the Luton loan to keeping goal in the 1991 European final.",
+   "tags": [
+    "History and resilience",
+    "Sir Alex Ferguson"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "1990-fa-cup-final-replay-sealey-martin"
+   ],
+   "idea": "Reconstruct Steve Coppell’s first-final plan and what changed when Ian Wright came on.",
+   "tags": [
+    "History and resilience",
+    "Sir Alex Ferguson"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "1990-fa-cup-final-replay-sealey-martin"
+   ],
+   "idea": "Compare Ferguson’s handling of Jim Leighton in 1990 with his other selection decisions in finals.",
+   "tags": [
+    "History and resilience",
+    "Sir Alex Ferguson"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "1990-fa-cup-final-replay-sealey-martin"
+   ],
+   "idea": "Follow Neil Webb’s route from Nottingham Forest to the pass that won United the Cup.",
+   "tags": [
+    "History and resilience",
+    "Sir Alex Ferguson"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "1990-fa-cup-final-replay-sealey-martin"
+   ],
+   "idea": "Read the two captains’ accounts against the two 1990 games and report what altered in the replay.",
+   "tags": [
+    "History and resilience",
+    "Sir Alex Ferguson"
    ],
    "status": "to be built",
    "done": false
@@ -24488,6 +24585,61 @@
    "from": "2026-12-09-mason-mount-run-from-deep",
    "to": "person:Mauricio Pochettino",
    "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "bryan-robson-captain-before-the-titles",
+   "kind": "crosslink"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "chelsea-away-fa-cup-third-round-2027",
+   "kind": "crosslink"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Alex Ferguson",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Jim Leighton",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Les Sealey",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Lee Martin",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Ian Wright",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Mark Hughes",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Archie Knox",
+   "kind": "mentions"
+  },
+  {
+   "from": "1990-fa-cup-final-replay-sealey-martin",
+   "to": "person:Neil Webb",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25504,14 +25656,14 @@
   ]
  },
  "counts": {
-  "published_articles": 76,
+  "published_articles": 77,
   "by_section": {
-   "Latest": 69,
+   "Latest": 70,
    "Features": 7
   },
   "by_cat": {
    "News": 10,
-   "Analysis": 47,
+   "Analysis": 48,
    "Matchday": 10,
    "Opinion": 2,
    "History": 1,
@@ -25521,9 +25673,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 406,
+  "breadcrumbs_total": 411,
   "breadcrumbs_by_section": {
-   "null": 133,
+   "null": 138,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25538,7 +25690,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2668
+  "edges": 2679
  },
  "meta": {
   "generated": "2026-12-03",

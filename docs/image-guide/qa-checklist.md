@@ -20,4 +20,4 @@ The cover gets the story; the caption and article get the context. Give a second
 
 1. First fail: identify the failed test and revise the image or headline once. Do not simply change fonts or colours to try again.
 2. Second fail: **website** may publish without art if the story is verified and website publication is authorised. **Instagram** holds; no public post or queue entry. Tell the editor which test failed. Do not send the failing image as an approval-ready deliverable. For a scheduled private proof, switch to a suitable verified subject if necessary.
-3. Pass: hand off the complete, correctly ordered final files and caption privately. A QA pass is not publishing permission. The editor must approve the exact version before a social send.
+3. Pass: hand off the complete, correctly ordered final files and caption privately. A QA pass is not publishing permission. Use the release scope in the [handover](../handover.md). Where a release is outside that scope, get the editor’s approval of the exact version before sending.
