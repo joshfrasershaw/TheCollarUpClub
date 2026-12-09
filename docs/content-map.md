@@ -14,7 +14,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 ## Leipzig full time: 8 December 2026
 
 - [United 1–1 Leipzig: Mount’s opener earns a point under pressure](https://thecollarupclub.co.uk/articles/2026-12-08-united-1-1-leipzig.html) → preview and the Coventry match report.
-- Follow-up: Compare how United made Mount’s run and failed to track Baku’s, using the two moves and the placement of the deeper midfielders.
+- Published follow-up: [Why Mason Mount’s run caught Leipzig out](https://thecollarupclub.co.uk/articles/2026-12-09-mason-mount-run-from-deep.html).
+- Next: If Mount is used deeper at Palace, identify who covers midfield when he makes a forward run.
 
 ## Fixtures & results
 
@@ -24,8 +25,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 75 (68 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 405 (all status "to be built" unless noted)
+- Published articles: 76 (69 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 406 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49

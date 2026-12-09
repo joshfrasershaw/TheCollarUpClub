@@ -2,6 +2,26 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "2026-12-09-mason-mount-run-from-deep",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "9 Dec 2026",
+   "read": "3 min read",
+   "title": "Why Mason Mount’s run caught Leipzig out",
+   "researched": "9 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/2026-12-09-mason-mount-run-from-deep.html",
+   "links": [
+    "2026-12-08-united-1-1-leipzig"
+   ],
+   "people": [
+    "Mason Mount",
+    "Andrey Santos",
+    "Joshua Zirkzee",
+    "Ridle Baku",
+    "Mauricio Pochettino"
+   ]
+  },
+  {
    "id": "2026-12-09-united-u19-leipzig-helafu",
    "section": "Latest",
    "cat": "Matchday",
@@ -33,7 +53,8 @@
    "links": [
     "leipzig-preview-2026-12-08",
     "2026-12-05-united-3-1-coventry",
-    "2026-12-09-united-u19-leipzig-helafu"
+    "2026-12-09-united-u19-leipzig-helafu",
+    "2026-12-09-mason-mount-run-from-deep"
    ],
    "people": [
     "Mason Mount",
@@ -7690,7 +7711,8 @@
    "section": null,
    "sources": [
     "2026-12-08-united-1-1-leipzig",
-    "leipzig-preview-2026-12-08"
+    "leipzig-preview-2026-12-08",
+    "2026-12-09-mason-mount-run-from-deep"
    ],
    "idea": "Compare how United made Mount’s run and failed to track Baku’s, using the two moves and the placement of the deeper midfielders.",
    "tags": [
@@ -7698,8 +7720,8 @@
     "Tactics and analysis",
     "Mason Mount"
    ],
-   "status": "to be built",
-   "done": false
+   "status": "published",
+   "done": true
   },
   {
    "kind": "source",
@@ -7711,6 +7733,20 @@
    "tags": [
     "Matchday",
     "Academy"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2026-12-09-mason-mount-run-from-deep"
+   ],
+   "idea": "If Mount is used deeper at Palace, identify who covers midfield when he makes a forward run.",
+   "tags": [
+    "Analysis",
+    "Tactics and analysis"
    ],
    "status": "to be built",
    "done": false
@@ -24412,6 +24448,46 @@
    "from": "2026-12-09-united-u19-leipzig-helafu",
    "to": "person:Adam Lawrence",
    "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "2026-12-08-united-1-1-leipzig",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-08-united-1-1-leipzig",
+   "to": "2026-12-09-mason-mount-run-from-deep",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "person:Mason Mount",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "person:Andrey Santos",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "person:Joshua Zirkzee",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "person:Ridle Baku",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-mason-mount-run-from-deep",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25428,14 +25504,14 @@
   ]
  },
  "counts": {
-  "published_articles": 75,
+  "published_articles": 76,
   "by_section": {
-   "Latest": 68,
+   "Latest": 69,
    "Features": 7
   },
   "by_cat": {
    "News": 10,
-   "Analysis": 46,
+   "Analysis": 47,
    "Matchday": 10,
    "Opinion": 2,
    "History": 1,
@@ -25445,9 +25521,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 405,
+  "breadcrumbs_total": 406,
   "breadcrumbs_by_section": {
-   "null": 132,
+   "null": 133,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25462,7 +25538,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2660
+  "edges": 2668
  },
  "meta": {
   "generated": "2026-12-03",
