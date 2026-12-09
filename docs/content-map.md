@@ -6,6 +6,13 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## The January recruitment window
+
+- [Who runs United’s January window after Wilcox?](https://thecollarupclub.co.uk/articles/2026-12-09-united-january-director-of-football.html) → Wilcox’s departure and previous recruitment.
+- Follow-up: Track who the club formally says will oversee recruitment approvals for the January window.
+- Follow-up: When Wilcox’s successor is announced, compare the new remit with the previous role.
+- Follow-up: Compare United’s winter deals with the immediate squad needs Pochettino identified in December.
+
 ## Youth League: 9 December 2026
 
 - [Helafu’s double helps send United into the Youth League knockouts](https://thecollarupclub.co.uk/articles/2026-12-09-united-u19-leipzig-helafu.html) → connects to the senior Leipzig game.
@@ -35,8 +42,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 77 (70 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 411 (all status "to be built" unless noted)
+- Published articles: 78 (71 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 414 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49

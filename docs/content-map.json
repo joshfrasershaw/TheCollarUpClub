@@ -2,6 +2,24 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "2026-12-09-united-january-director-of-football",
+   "section": "Latest",
+   "cat": "News",
+   "date": "9 Dec 2026",
+   "read": "2 min read",
+   "title": "Who runs United’s January window after Wilcox?",
+   "researched": "9 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/2026-12-09-united-january-director-of-football.html",
+   "links": [
+    "wilcox-gone",
+    "wilcox-signings"
+   ],
+   "people": [
+    "Jason Wilcox",
+    "Mauricio Pochettino"
+   ]
+  },
+  {
    "id": "1990-fa-cup-final-replay-sealey-martin",
    "section": "Latest",
    "cat": "Analysis",
@@ -7844,6 +7862,48 @@
    "tags": [
     "History and resilience",
     "Sir Alex Ferguson"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2026-12-09-united-january-director-of-football"
+   ],
+   "idea": "Track who the club formally says will oversee recruitment approvals for the January window.",
+   "tags": [
+    "News",
+    "Recruitment"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2026-12-09-united-january-director-of-football"
+   ],
+   "idea": "When Wilcox’s successor is announced, compare the new remit with the previous role.",
+   "tags": [
+    "News",
+    "Recruitment"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2026-12-09-united-january-director-of-football"
+   ],
+   "idea": "Compare United’s winter deals with the immediate squad needs Pochettino identified in December.",
+   "tags": [
+    "News",
+    "Recruitment"
    ],
    "status": "to be built",
    "done": false
@@ -24640,6 +24700,31 @@
    "from": "1990-fa-cup-final-replay-sealey-martin",
    "to": "person:Neil Webb",
    "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "wilcox-gone",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "wilcox-signings",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "person:Jason Wilcox",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "person:Mauricio Pochettino",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25656,13 +25741,13 @@
   ]
  },
  "counts": {
-  "published_articles": 77,
+  "published_articles": 78,
   "by_section": {
-   "Latest": 70,
+   "Latest": 71,
    "Features": 7
   },
   "by_cat": {
-   "News": 10,
+   "News": 11,
    "Analysis": 48,
    "Matchday": 10,
    "Opinion": 2,
@@ -25673,9 +25758,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 411,
+  "breadcrumbs_total": 414,
   "breadcrumbs_by_section": {
-   "null": 138,
+   "null": 141,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25690,7 +25775,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2679
+  "edges": 2684
  },
  "meta": {
   "generated": "2026-12-03",
