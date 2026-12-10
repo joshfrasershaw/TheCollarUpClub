@@ -27,7 +27,7 @@
    "date": "9 Dec 2026",
    "read": "2 min read",
    "title": "Who runs United’s January window after Wilcox?",
-   "researched": "9 Dec 2026",
+   "researched": "10 Dec 2026",
    "url": "https://thecollarupclub.co.uk/articles/2026-12-09-united-january-director-of-football.html",
    "links": [
     "wilcox-gone",
@@ -35,7 +35,10 @@
    ],
    "people": [
     "Jason Wilcox",
-    "Mauricio Pochettino"
+    "Mauricio Pochettino",
+    "Christopher Vivell",
+    "Omar Berrada",
+    "Jim Ratcliffe"
    ]
   },
   {
@@ -9096,7 +9099,7 @@
    "name": "Jim Ratcliffe",
    "type": "staff",
    "slug": "jim-ratcliffe",
-   "articles": 6,
+   "articles": 7,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -9257,7 +9260,7 @@
    "name": "Omar Berrada",
    "type": "staff",
    "slug": "omar-berrada",
-   "articles": 5,
+   "articles": 6,
    "source": "supplement (named in newer articles)"
   },
   {
@@ -11196,7 +11199,7 @@
    "name": "Christopher Vivell",
    "type": "staff",
    "slug": "christopher-vivell",
-   "articles": 2,
+   "articles": 3,
    "source": "article"
   },
   {
@@ -24788,6 +24791,21 @@
    "from": "2026-12-10-christian-eriksen-retires",
    "to": "person:Amad Diallo",
    "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "person:Christopher Vivell",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "person:Omar Berrada",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-09-united-january-director-of-football",
+   "to": "person:Jim Ratcliffe",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25838,7 +25856,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2690
+  "edges": 2693
  },
  "meta": {
   "generated": "2026-12-03",

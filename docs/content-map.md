@@ -14,6 +14,7 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 ## The January recruitment window
 
 - [Who runs United’s January window after Wilcox?](https://thecollarupclub.co.uk/articles/2026-12-09-united-january-director-of-football.html) → Wilcox’s departure and previous recruitment.
+- 10 December update: The Times reports a bigger role for Christopher Vivell and sign-off by Omar Berrada and Sir Jim Ratcliffe.
 - Follow-up: Track who the club formally says will oversee recruitment approvals for the January window.
 - Follow-up: When Wilcox’s successor is announced, compare the new remit with the previous role.
 - Follow-up: Compare United’s winter deals with the immediate squad needs Pochettino identified in December.
