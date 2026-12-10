@@ -6,6 +6,13 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Palace at Wembley: 2016
+
+- [How ten-man United won the 2016 FA Cup](https://thecollarupclub.co.uk/articles/2016-fa-cup-final-lingard-palace.html) → Valencia’s deliveries, Lingard’s volley and the 1990 replay.
+- Follow-up: Trace Antonio Valencia’s switch from winger to full-back through the 2016 final and his later role under Mourinho.
+- Follow-up: Compare Lingard’s three goals for United at Wembley: the FA Cup final, Community Shield and League Cup final.
+- Follow-up: Revisit how Rooney played as a central midfielder in his first FA Cup final win.
+
 ## Christian Eriksen retires
 
 - [Christian Eriksen retires: the passes United will remember](https://thecollarupclub.co.uk/articles/2026-12-10-christian-eriksen-retires.html) → the passes behind Rashford’s two goals against Arsenal in 2022 and the Villa farewell.
@@ -48,8 +55,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 79 (72 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 415 (all status "to be built" unless noted)
+- Published articles: 80 (73 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 418 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49
@@ -1051,7 +1058,8 @@ Untied ideas: 273 of 374 total.
 - [FA Cup replay win 1-0 v Crystal Palace, 1990](https://thecollarupclub.co.uk/articles/1990-fa-cup-final-replay-sealey-martin.html) (date: 17 May) [published]
 - FA Cup win 1-0 v Everton, 1985  -  Whiteside's winner, Moran sent off (date: 18 May) [to be built]
 - Ferguson's last game, West Brom 5-5 United, 2013 (date: 19 May) [to be built]
-- FA Cup win 1977 v Liverpool; Champions League win 2008 v Chelsea, Moscow; FA Cup win 2016 v Crystal Palace (date: 21 May) [to be built]
+- FA Cup win 1977 v Liverpool; Champions League win 2008 v Chelsea, Moscow (date: 21 May) [to be built]
+- [How ten-man United won the 2016 FA Cup](https://thecollarupclub.co.uk/articles/2016-fa-cup-final-lingard-palace.html) (date: 21 May) [published]
 - George Best birthday, born 1946; FA Cup win 2-0 v Newcastle, 1999  -  second leg of the Treble (date: 22 May) [to be built]
 - Europa League win 2-0 v Ajax, 2017, Stockholm (date: 24 May) [to be built]
 - FA Cup wins 1963 v Leicester and 2024 v Man City (date: 25 May) [to be built]

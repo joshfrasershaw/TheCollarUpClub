@@ -2,6 +2,32 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "2016-fa-cup-final-lingard-palace",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "10 Dec 2026",
+   "read": "3 min read",
+   "title": "How ten-man United won the 2016 FA Cup",
+   "researched": "10 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/2016-fa-cup-final-lingard-palace.html",
+   "links": [
+    "1990-fa-cup-final-replay-sealey-martin",
+    "2026-12-09-mason-mount-run-from-deep"
+   ],
+   "people": [
+    "Jesse Lingard",
+    "Antonio Valencia",
+    "Wayne Rooney",
+    "Juan Mata",
+    "David de Gea",
+    "Chris Smalling",
+    "Marouane Fellaini",
+    "Marcus Rashford",
+    "Anthony Martial",
+    "Jason Puncheon"
+   ]
+  },
+  {
    "id": "2026-12-10-christian-eriksen-retires",
    "section": "Latest",
    "cat": "News",
@@ -5333,12 +5359,15 @@
    "kind": "date",
    "section": "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)",
    "date": "21 May",
-   "idea": "FA Cup win 1977 v Liverpool; Champions League win 2008 v Chelsea, Moscow; FA Cup win 2016 v Crystal Palace",
+   "idea": "FA Cup win 1977 v Liverpool; Champions League win 2008 v Chelsea, Moscow",
    "tags": [
     "History and resilience"
    ],
    "status": "to be built",
-   "done": false
+   "done": false,
+   "sources": [
+    "2016-fa-cup-final-lingard-palace"
+   ]
   },
   {
    "kind": "date",
@@ -7943,6 +7972,51 @@
    ],
    "status": "to be built",
    "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2016-fa-cup-final-lingard-palace"
+   ],
+   "idea": "Trace Antonio Valencia’s switch from winger to full-back through the 2016 final and his later role under Mourinho.",
+   "tags": [
+    "Analysis",
+    "FA Cup",
+    "Wembley"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2016-fa-cup-final-lingard-palace"
+   ],
+   "idea": "Compare Lingard’s three goals for United at Wembley: the FA Cup final, Community Shield and League Cup final.",
+   "tags": [
+    "Analysis",
+    "FA Cup",
+    "Wembley"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2016-fa-cup-final-lingard-palace"
+   ],
+   "idea": "Revisit how Rooney played as a central midfielder in his first FA Cup final win.",
+   "tags": [
+    "Analysis",
+    "FA Cup",
+    "Wembley"
+   ],
+   "status": "to be built",
+   "done": false
   }
  ],
  "tag_index": {
@@ -8833,14 +8907,14 @@
    "name": "Marcus Rashford",
    "type": "player",
    "slug": "marcus-rashford",
-   "articles": 18,
+   "articles": 19,
    "source": "link-slugs.md"
   },
   {
    "name": "David de Gea",
    "type": "player",
    "slug": "david-de-gea",
-   "articles": 13,
+   "articles": 14,
    "source": "link-slugs.md"
   },
   {
@@ -8917,7 +8991,7 @@
    "name": "Wayne Rooney",
    "type": "player",
    "slug": "wayne-rooney",
-   "articles": 9,
+   "articles": 10,
    "source": "link-slugs.md"
   },
   {
@@ -8987,7 +9061,7 @@
    "name": "Anthony Martial",
    "type": "player",
    "slug": "anthony-martial",
-   "articles": 7,
+   "articles": 8,
    "source": "link-slugs.md"
   },
   {
@@ -9022,7 +9096,7 @@
    "name": "Jesse Lingard",
    "type": "player",
    "slug": "jesse-lingard",
-   "articles": 6,
+   "articles": 7,
    "source": "link-slugs.md"
   },
   {
@@ -9064,14 +9138,14 @@
    "name": "Antonio Valencia",
    "type": "player",
    "slug": "antonio-valencia",
-   "articles": 5,
+   "articles": 6,
    "source": "link-slugs.md"
   },
   {
    "name": "Chris Smalling",
    "type": "player",
    "slug": "chris-smalling",
-   "articles": 5,
+   "articles": 6,
    "source": "link-slugs.md"
   },
   {
@@ -9120,7 +9194,7 @@
    "name": "Juan Mata",
    "type": "player",
    "slug": "juan-mata",
-   "articles": 5,
+   "articles": 6,
    "source": "link-slugs.md"
   },
   {
@@ -9407,7 +9481,7 @@
    "name": "Marouane Fellaini",
    "type": "player",
    "slug": "marouane-fellaini",
-   "articles": 3,
+   "articles": 4,
    "source": "link-slugs.md"
   },
   {
@@ -24806,6 +24880,71 @@
    "from": "2026-12-09-united-january-director-of-football",
    "to": "person:Jim Ratcliffe",
    "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "1990-fa-cup-final-replay-sealey-martin",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "2026-12-09-mason-mount-run-from-deep",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Jesse Lingard",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Antonio Valencia",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Wayne Rooney",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Juan Mata",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:David de Gea",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Chris Smalling",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Marouane Fellaini",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Marcus Rashford",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Anthony Martial",
+   "kind": "mentions"
+  },
+  {
+   "from": "2016-fa-cup-final-lingard-palace",
+   "to": "person:Jason Puncheon",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25822,14 +25961,14 @@
   ]
  },
  "counts": {
-  "published_articles": 79,
+  "published_articles": 80,
   "by_section": {
-   "Latest": 72,
+   "Latest": 73,
    "Features": 7
   },
   "by_cat": {
    "News": 12,
-   "Analysis": 48,
+   "Analysis": 49,
    "Matchday": 10,
    "Opinion": 2,
    "History": 1,
@@ -25839,9 +25978,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 415,
+  "breadcrumbs_total": 418,
   "breadcrumbs_by_section": {
-   "null": 142,
+   "null": 145,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25856,7 +25995,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2693
+  "edges": 2706
  },
  "meta": {
   "generated": "2026-12-03",
