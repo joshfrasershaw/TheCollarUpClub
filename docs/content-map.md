@@ -6,6 +6,11 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Christian Eriksen retires
+
+- [Christian Eriksen retires: the passes United will remember](https://thecollarupclub.co.uk/articles/2026-12-10-christian-eriksen-retires.html) → the passes behind Rashford’s two goals against Arsenal in 2022 and the Villa farewell.
+- Follow-up: Revisit how Eriksen and Fernandes split the creative work in Ten Hag’s first season.
+
 ## The January recruitment window
 
 - [Who runs United’s January window after Wilcox?](https://thecollarupclub.co.uk/articles/2026-12-09-united-january-director-of-football.html) → Wilcox’s departure and previous recruitment.
@@ -42,8 +47,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
 ## Counts
 
-- Published articles: 78 (71 Latest, 7 Features)
-- Breadcrumb and spin-off ideas: 414 (all status "to be built" unless noted)
+- Published articles: 79 (72 Latest, 7 Features)
+- Breadcrumb and spin-off ideas: 415 (all status "to be built" unless noted)
 - Archive research ideas: 78
 - Tactical games published: 29, alternates not yet written: 8
 - Glossary terms: 49

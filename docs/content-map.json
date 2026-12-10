@@ -2,6 +2,25 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "2026-12-10-christian-eriksen-retires",
+   "section": "Latest",
+   "cat": "News",
+   "date": "10 Dec 2026",
+   "read": "2 min read",
+   "title": "Christian Eriksen retires: the passes United will remember",
+   "researched": "10 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/2026-12-10-christian-eriksen-retires.html",
+   "links": [
+    "2026-12-09-mason-mount-run-from-deep"
+   ],
+   "people": [
+    "Christian Eriksen",
+    "Bruno Fernandes",
+    "Marcus Rashford",
+    "Amad Diallo"
+   ]
+  },
+  {
    "id": "2026-12-09-united-january-director-of-football",
    "section": "Latest",
    "cat": "News",
@@ -7904,6 +7923,20 @@
    "tags": [
     "News",
     "Recruitment"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "2026-12-10-christian-eriksen-retires"
+   ],
+   "idea": "Revisit how Eriksen and Fernandes split the creative work in Ten Hag’s first season.",
+   "tags": [
+    "Analysis",
+    "Midfield"
    ],
    "status": "to be built",
    "done": false
@@ -24725,6 +24758,36 @@
    "from": "2026-12-09-united-january-director-of-football",
    "to": "person:Mauricio Pochettino",
    "kind": "mentions"
+  },
+  {
+   "from": "2026-12-10-christian-eriksen-retires",
+   "to": "cat:News",
+   "kind": "category"
+  },
+  {
+   "from": "2026-12-10-christian-eriksen-retires",
+   "to": "2026-12-09-mason-mount-run-from-deep",
+   "kind": "crosslink"
+  },
+  {
+   "from": "2026-12-10-christian-eriksen-retires",
+   "to": "person:Christian Eriksen",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-10-christian-eriksen-retires",
+   "to": "person:Bruno Fernandes",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-10-christian-eriksen-retires",
+   "to": "person:Marcus Rashford",
+   "kind": "mentions"
+  },
+  {
+   "from": "2026-12-10-christian-eriksen-retires",
+   "to": "person:Amad Diallo",
+   "kind": "mentions"
   }
  ],
  "archive_sections": [
@@ -25741,13 +25804,13 @@
   ]
  },
  "counts": {
-  "published_articles": 78,
+  "published_articles": 79,
   "by_section": {
-   "Latest": 71,
+   "Latest": 72,
    "Features": 7
   },
   "by_cat": {
-   "News": 11,
+   "News": 12,
    "Analysis": 48,
    "Matchday": 10,
    "Opinion": 2,
@@ -25758,9 +25821,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 414,
+  "breadcrumbs_total": 415,
   "breadcrumbs_by_section": {
-   "null": 141,
+   "null": 142,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -25775,7 +25838,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2684
+  "edges": 2690
  },
  "meta": {
   "generated": "2026-12-03",
