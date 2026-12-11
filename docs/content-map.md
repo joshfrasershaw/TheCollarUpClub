@@ -6,6 +6,12 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Palace away preview · 11 December 2026
+
+- [Published preview](https://thecollarupclub.co.uk/articles/palace-preview-2026-12-13.html) → Leipzig match report, Mount’s goal and the Palace fixture’s past.
+- Post-match follow-up: Check who stayed in midfield when United sent a runner beyond their striker against Palace, using the match footage and the line-ups.
+- Post-match follow-up: Compare Palace’s back-post deliveries and both teams’ recoveries after set-piece clearances with their previous match.
+
 ## Eamonn Holmes
 
 - [Eamonn Holmes, 1959–2026: the fan who served United for 19 years](https://thecollarupclub.co.uk/articles/eamonn-holmes.html) → Best's funeral at Stormont, the Manchester United Foundation and Ferguson's statue.

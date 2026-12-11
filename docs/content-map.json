@@ -2,6 +2,30 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "palace-preview-2026-12-13",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "11 Dec 2026",
+   "read": "3 min read",
+   "title": "Palace away: What happens after the first goal?",
+   "url": "https://thecollarupclub.co.uk/articles/palace-preview-2026-12-13.html",
+   "researched": "11 Dec 2026",
+   "links": [
+    "2026-12-09-mason-mount-run-from-deep",
+    "2026-12-08-united-1-1-leipzig",
+    "crystal-palace-history",
+    "2016-fa-cup-final-lingard-palace"
+   ],
+   "people": [
+    "Mason Mount",
+    "Jean-Philippe Mateta",
+    "Mauricio Pochettino",
+    "Marcus Rashford",
+    "Youri Tielemans",
+    "Thomas Frank"
+   ]
+  },
+  {
    "id": "eamonn-holmes",
    "section": "Latest",
    "cat": "News",
@@ -2358,6 +2382,32 @@
   }
  ],
  "ideas": [
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "palace-preview-2026-12-13"
+   ],
+   "idea": "Check who stayed in midfield when United sent a runner beyond their striker against Palace, using the match footage and the line-ups.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "palace-preview-2026-12-13"
+   ],
+   "idea": "Compare Palace’s back-post deliveries and both teams’ recoveries after set-piece clearances with their previous match.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
   {
    "kind": "source",
    "section": null,
@@ -11473,6 +11523,36 @@
   }
  ],
  "edges": [
+  {
+   "from": "palace-preview-2026-12-13",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "palace-preview-2026-12-13",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "palace-preview-2026-12-13",
+   "to": "2026-12-09-mason-mount-run-from-deep",
+   "kind": "links-to"
+  },
+  {
+   "from": "palace-preview-2026-12-13",
+   "to": "2026-12-08-united-1-1-leipzig",
+   "kind": "links-to"
+  },
+  {
+   "from": "palace-preview-2026-12-13",
+   "to": "crystal-palace-history",
+   "kind": "links-to"
+  },
+  {
+   "from": "palace-preview-2026-12-13",
+   "to": "2016-fa-cup-final-lingard-palace",
+   "kind": "links-to"
+  },
   {
    "from": "2026-12-02-newcastle-2-1-united",
    "to": "cat:Matchday",
@@ -26018,15 +26098,15 @@
   ]
  },
  "counts": {
-  "published_articles": 81,
+  "published_articles": 82,
   "by_section": {
-   "Latest": 74,
+   "Latest": 75,
    "Features": 7
   },
   "by_cat": {
    "News": 13,
    "Analysis": 49,
-   "Matchday": 10,
+   "Matchday": 11,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -26035,9 +26115,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 420,
+  "breadcrumbs_total": 422,
   "breadcrumbs_by_section": {
-   "null": 147,
+   "null": 149,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -26052,7 +26132,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2706
+  "edges": 2712
  },
  "meta": {
   "generated": "2026-12-03",
