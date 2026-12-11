@@ -226,7 +226,7 @@
    "date": "7 Dec 2026",
    "read": "2 min read",
    "title": "United draw Chelsea away in the FA Cup third round",
-   "researched": "7 Dec 2026",
+   "researched": "11 Dec 2026",
    "url": "https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html",
    "links": [
     "leipzig-preview-2026-12-08"
@@ -236,7 +236,13 @@
     "Ander Herrera",
     "Paul Pogba",
     "Mauricio Pochettino"
-   ]
+   ],
+   "fixture": {
+    "kickoff": "2027-01-10T16:30:00+00:00",
+    "venue": "Stamford Bridge",
+    "broadcast": "TNT Sports 1 and HBO Max",
+    "source": "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
+   }
   },
   {
    "id": "saudi-consortium-manchester-united-bid-december-2026",
@@ -357,7 +363,7 @@
    "date": "6 Dec 2026",
    "read": "2 min read",
    "title": "The 95 minutes that delayed United against Coventry",
-   "researched": "6 Dec 2026",
+   "researched": "11 Dec 2026",
    "url": "https://thecollarupclub.co.uk/articles/coventry-carrington-delay.html",
    "links": [
     "coventry-avram-glazer-response",
@@ -368,7 +374,8 @@
    "people": [
     "Mauricio Pochettino",
     "Frank Lampard"
-   ]
+   ],
+   "update": "Lampard says Coventry are compiling their account for the Premier League."
   },
   {
    "id": "2026-12-05-united-3-1-coventry",

@@ -82,7 +82,7 @@ By category: Matchday 8, News 7, Analysis 47, Opinion 2, History 1, Icons 2, Aca
 
 ## FA Cup third-round draw · 7 December 2026
 
-- [United draw Chelsea away in the FA Cup third round](https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html) → Stamford Bridge, 9–10 January weekend, exact kick-off pending.
+- [United draw Chelsea away in the FA Cup third round](https://thecollarupclub.co.uk/articles/chelsea-away-fa-cup-third-round-2027.html) → Stamford Bridge, Sunday 10 January 2027 at 4.30pm GMT, TNT Sports 1 and HBO Max.
 - Follow-ups: revisit the winning headers at the Bridge in 2019; compare October’s league defeat with January’s cup approach once the teams are known.
 
 ## Leipzig preview · Carrington update, 8 December
@@ -105,6 +105,7 @@ By category: Matchday 8, News 7, Analysis 47, Opinion 2, History 1, Icons 2, Aca
 ## Coventry coverage · 6 December 2026
 
 - News: [The 95 minutes that delayed United against Coventry](https://thecollarupclub.co.uk/articles/coventry-carrington-delay.html)
+- 11 December update: Lampard says Coventry are compiling their account of the delay for the Premier League. Follow up only if the league responds or confirms action.
 - Matchday: [United 3–1 Coventry: Cunha and Fernandes give Pochettino his first win](https://thecollarupclub.co.uk/articles/2026-12-05-united-3-1-coventry.html)
 - News: [What Avram Glazer said after Carrington, and what he did not](https://thecollarupclub.co.uk/articles/coventry-avram-glazer-response.html)
 - Matchday: [One result, three accounts: Pochettino, Cunha and Lampard after Coventry](https://thecollarupclub.co.uk/articles/coventry-post-match-reaction.html)
