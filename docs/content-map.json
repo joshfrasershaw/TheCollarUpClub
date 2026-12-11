@@ -134,7 +134,7 @@
    "date": "9 Dec 2026",
    "read": "2 min read",
    "title": "Helafu’s double helps send United into the Youth League knockouts",
-   "researched": "9 Dec 2026",
+   "researched": "11 Dec 2026",
    "url": "https://thecollarupclub.co.uk/articles/2026-12-09-united-u19-leipzig-helafu.html",
    "links": [
     "2026-12-08-united-1-1-leipzig"
@@ -145,7 +145,13 @@
     "Bendito Mantato",
     "Amir Ibragimov",
     "Adam Lawrence"
-   ]
+   ],
+   "draw": {
+    "opponent": "FC Porto",
+    "homeAway": "away",
+    "dateWindow": "2 or 3 February 2027",
+    "source": "https://www.uefa.com/uefayouthleague/news/02ab-2229e8a63ce4-0de1bab444a9-1000--uefa-youth-league-round-of-32-draw/"
+   }
   },
   {
    "id": "2026-12-08-united-1-1-leipzig",
@@ -7869,7 +7875,7 @@
    "sources": [
     "2026-12-09-united-u19-leipzig-helafu"
    ],
-   "idea": "Add United’s opponent, venue and confirmed date when UEFA announces the round-of-32 draw and fixture details.",
+   "idea": "Porto away confirmed. Add the exact date, kick-off and venue to the existing report when UEFA confirms the schedule.",
    "tags": [
     "Matchday",
     "Academy"

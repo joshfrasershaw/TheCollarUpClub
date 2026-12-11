@@ -35,8 +35,8 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 ## Youth League: 9 December 2026
 
 - [Helafu’s double helps send United into the Youth League knockouts](https://thecollarupclub.co.uk/articles/2026-12-09-united-u19-leipzig-helafu.html) → connects to the senior Leipzig game.
-- 9 December update: United qualified on eight points; the draw is Friday at 11am GMT.
-- Follow-up: Add United’s opponent, venue and confirmed date when UEFA announces the round-of-32 draw and fixture details.
+- 11 December update: United qualified on eight points and drew Porto away. One leg on 2 or 3 February; full schedule pending.
+- Follow-up: Porto away confirmed. Add the exact date, kick-off and venue to the existing report when UEFA confirms the schedule.
 
 ## Leipzig full time: 8 December 2026
 
