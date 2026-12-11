@@ -6,6 +6,12 @@ connects to many things at once: categories, people, managers, eras, themes,
 other articles, and the breadcrumb pieces it spins off. The structured version
 of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 
+## Eamonn Holmes
+
+- [Eamonn Holmes, 1959–2026: the fan who served United for 19 years](https://thecollarupclub.co.uk/articles/eamonn-holmes.html) → Best's funeral at Stormont, the Manchester United Foundation and Ferguson's statue.
+- Follow-up: Trace George Best's connection with Belfast through first-hand accounts of his funeral and memorials.
+- Follow-up: Revisit the unveiling of Ferguson's statue and the supporters who were there.
+
 ## Palace at Wembley: 2016
 
 - [How ten-man United won the 2016 FA Cup](https://thecollarupclub.co.uk/articles/2016-fa-cup-final-lingard-palace.html) → Valencia’s deliveries, Lingard’s volley and the 1990 replay.

@@ -2,6 +2,22 @@
  "generated_by": "build_content_map.py — re-run it after any publish, draft or research change: python3 build_content_map.py",
  "articles": [
   {
+   "id": "eamonn-holmes",
+   "section": "Latest",
+   "cat": "News",
+   "date": "10 Dec 2026",
+   "title": "Eamonn Holmes, 1959–2026: the fan who served United for 19 years",
+   "researched": "11 Dec 2026",
+   "url": "https://thecollarupclub.co.uk/articles/eamonn-holmes.html",
+   "links": [],
+   "people": [
+    "Eamonn Holmes",
+    "George Best",
+    "Sir Alex Ferguson",
+    "Collette Roche"
+   ]
+  },
+  {
    "id": "2016-fa-cup-final-lingard-palace",
    "section": "Latest",
    "cat": "Analysis",
@@ -2329,6 +2345,34 @@
   }
  ],
  "ideas": [
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "eamonn-holmes"
+   ],
+   "idea": "Trace George Best’s Belfast connection through first-hand accounts of his funeral and memorials.",
+   "tags": [
+    "George Best",
+    "Eamonn Holmes"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "eamonn-holmes"
+   ],
+   "idea": "Revisit the unveiling of Ferguson’s statue and the supporters who were there.",
+   "tags": [
+    "Sir Alex Ferguson",
+    "Eamonn Holmes"
+   ],
+   "status": "to be built",
+   "done": false
+  },
   {
    "kind": "source",
    "section": null,
@@ -25961,13 +26005,13 @@
   ]
  },
  "counts": {
-  "published_articles": 80,
+  "published_articles": 81,
   "by_section": {
-   "Latest": 73,
+   "Latest": 74,
    "Features": 7
   },
   "by_cat": {
-   "News": 12,
+   "News": 13,
    "Analysis": 49,
    "Matchday": 10,
    "Opinion": 2,
@@ -25978,9 +26022,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 418,
+  "breadcrumbs_total": 420,
   "breadcrumbs_by_section": {
-   "null": 145,
+   "null": 147,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
