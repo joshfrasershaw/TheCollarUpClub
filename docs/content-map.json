@@ -26,6 +26,27 @@
    ]
   },
   {
+   "id": "united-women-brighton-preview-2026-12-13",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "12 Dec 2026",
+   "read": "3 min read",
+   "title": "United Women v Brighton: watch the back post",
+   "url": "https://thecollarupclub.co.uk/articles/united-women-brighton-preview-2026-12-13.html",
+   "researched": "12 Dec 2026",
+   "links": [
+    "palace-preview-2026-12-13",
+    "2016-fa-cup-final-lingard-palace"
+   ],
+   "people": [
+    "Eva Olid",
+    "Simi Awujo",
+    "Jess Park",
+    "Elisabeth Terland",
+    "Arturo Ruiz"
+   ]
+  },
+  {
    "id": "newton-heath-west-manchester-1896",
    "section": "Latest",
    "cat": "Analysis",
@@ -2404,6 +2425,45 @@
   }
  ],
  "ideas": [
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "united-women-brighton-preview-2026-12-13"
+   ],
+   "idea": "On Sunday, track who takes United’s corners and whether Awujo is still the back-post target.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "united-women-brighton-preview-2026-12-13"
+   ],
+   "idea": "Before Spurs visit Leigh, review what the last three matches say about Olid’s in-game changes.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "united-women-brighton-preview-2026-12-13"
+   ],
+   "idea": "Explain the importance of Leigh as a home venue when United also play selected games at Old Trafford.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
   {
    "kind": "source",
    "section": null,
@@ -11613,6 +11673,26 @@
   }
  ],
  "edges": [
+  {
+   "from": "united-women-brighton-preview-2026-12-13",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "united-women-brighton-preview-2026-12-13",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "united-women-brighton-preview-2026-12-13",
+   "to": "palace-preview-2026-12-13",
+   "kind": "links-to"
+  },
+  {
+   "from": "united-women-brighton-preview-2026-12-13",
+   "to": "2016-fa-cup-final-lingard-palace",
+   "kind": "links-to"
+  },
   {
    "from": "newton-heath-west-manchester-1896",
    "to": "cat:Analysis",
@@ -26213,15 +26293,15 @@
   ]
  },
  "counts": {
-  "published_articles": 83,
+  "published_articles": 84,
   "by_section": {
-   "Latest": 76,
+   "Latest": 77,
    "Features": 7
   },
   "by_cat": {
    "News": 13,
    "Analysis": 50,
-   "Matchday": 11,
+   "Matchday": 12,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -26230,9 +26310,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 427,
+  "breadcrumbs_total": 430,
   "breadcrumbs_by_section": {
-   "null": 154,
+   "null": 157,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -26247,7 +26327,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2717
+  "edges": 2721
  },
  "meta": {
   "generated": "2026-12-03",

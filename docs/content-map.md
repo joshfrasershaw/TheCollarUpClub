@@ -12,6 +12,13 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Post-match follow-up: Check who stayed in midfield when United sent a runner beyond their striker against Palace, using the match footage and the line-ups.
 - Post-match follow-up: Compare Palace’s back-post deliveries and both teams’ recoveries after set-piece clearances with their previous match.
 
+## United Women v Brighton · 12 December 2026
+
+- [Published preview](https://thecollarupclub.co.uk/articles/united-women-brighton-preview-2026-12-13.html) → Awujo’s far-post threat, the 14-match unbeaten run and Spurs’ visit to Leigh.
+- Follow-up: On Sunday, track who takes United’s corners and whether Awujo is still the back-post target.
+- Follow-up: Before Spurs visit Leigh, review what the last three matches say about Olid’s in-game changes.
+- Follow-up: Explain the importance of Leigh as a home venue when United also play selected games at Old Trafford.
+
 ## Newton Heath at Bank Street · 12 December 2026
 
 - [Published archive](https://thecollarupclub.co.uk/articles/newton-heath-west-manchester-1896.html) → West Manchester, the 1887 Senior Cup final, Christmas Day City derby and the move to Old Trafford.
