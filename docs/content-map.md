@@ -19,6 +19,12 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Follow-up: Before Spurs visit Leigh, review what the last three matches say about Olid’s in-game changes.
 - Follow-up: Explain the importance of Leigh as a home venue when United also play selected games at Old Trafford.
 
+## Under-18s v Sunderland · 12 December 2026
+
+- [Published match report](https://thecollarupclub.co.uk/articles/united-u18-sunderland-4-0-camacho-rooney.html) → Rooney’s opener, Camacho-Sidos’s double, Cassim’s fourth and Helafu’s role.
+- Follow-up: Watch how Camacho-Sidos and Rooney alternate between passing and running in behind against Leicester.
+- Follow-up: Track Helafu’s roles at right-back and further forward across the Under-18s and Youth League rather than assuming the teams use him in the same way.
+
 ## Newton Heath at Bank Street · 12 December 2026
 
 - [Published archive](https://thecollarupclub.co.uk/articles/newton-heath-west-manchester-1896.html) → West Manchester, the 1887 Senior Cup final, Christmas Day City derby and the move to Old Trafford.

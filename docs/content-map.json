@@ -47,6 +47,25 @@
    ]
   },
   {
+   "id": "united-u18-sunderland-4-0-camacho-rooney",
+   "section": "Latest",
+   "cat": "Matchday",
+   "date": "12 Dec 2026",
+   "read": "3 min read",
+   "title": "Camacho-Sidos sets up Rooney, then scores twice in United U18 win",
+   "url": "https://thecollarupclub.co.uk/articles/united-u18-sunderland-4-0-camacho-rooney.html",
+   "researched": "12 Dec 2026",
+   "links": [
+    "2026-12-09-united-u19-leipzig-helafu"
+   ],
+   "people": [
+    "Jaume Camacho-Sidos",
+    "Kai Rooney",
+    "Karim Cassim",
+    "Yuel Helafu"
+   ]
+  },
+  {
    "id": "newton-heath-west-manchester-1896",
    "section": "Latest",
    "cat": "Analysis",
@@ -2425,6 +2444,32 @@
   }
  ],
  "ideas": [
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "united-u18-sunderland-4-0-camacho-rooney"
+   ],
+   "idea": "Watch how Camacho-Sidos and Rooney alternate between passing and running in behind against Leicester.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "united-u18-sunderland-4-0-camacho-rooney"
+   ],
+   "idea": "Track Helafu’s roles at right-back and further forward across the Under-18s and Youth League rather than assuming the teams use him in the same way.",
+   "tags": [
+    "Matchday"
+   ],
+   "status": "to be built",
+   "done": false
+  },
   {
    "kind": "source",
    "section": null,
@@ -11673,6 +11718,21 @@
   }
  ],
  "edges": [
+  {
+   "from": "united-u18-sunderland-4-0-camacho-rooney",
+   "to": "cat:Matchday",
+   "kind": "category"
+  },
+  {
+   "from": "united-u18-sunderland-4-0-camacho-rooney",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "united-u18-sunderland-4-0-camacho-rooney",
+   "to": "2026-12-09-united-u19-leipzig-helafu",
+   "kind": "links-to"
+  },
   {
    "from": "united-women-brighton-preview-2026-12-13",
    "to": "cat:Matchday",
@@ -26293,15 +26353,15 @@
   ]
  },
  "counts": {
-  "published_articles": 84,
+  "published_articles": 85,
   "by_section": {
-   "Latest": 77,
+   "Latest": 78,
    "Features": 7
   },
   "by_cat": {
    "News": 13,
    "Analysis": 50,
-   "Matchday": 12,
+   "Matchday": 13,
    "Opinion": 2,
    "History": 1,
    "Icons": 2,
@@ -26310,9 +26370,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 430,
+  "breadcrumbs_total": 432,
   "breadcrumbs_by_section": {
-   "null": 157,
+   "null": 159,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -26327,7 +26387,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2721
+  "edges": 2724
  },
  "meta": {
   "generated": "2026-12-03",
