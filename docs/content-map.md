@@ -12,6 +12,15 @@ of the same map is `docs/content-map.json`; the interactive page is `map.html`.
 - Post-match follow-up: Check who stayed in midfield when United sent a runner beyond their striker against Palace, using the match footage and the line-ups.
 - Post-match follow-up: Compare Palace’s back-post deliveries and both teams’ recoveries after set-piece clearances with their previous match.
 
+## Newton Heath at Bank Street · 12 December 2026
+
+- [Published archive](https://thecollarupclub.co.uk/articles/newton-heath-west-manchester-1896.html) → West Manchester, the 1887 Senior Cup final, Christmas Day City derby and the move to Old Trafford.
+- Follow-up: Read the original match reports for the two December 1896 games at Bank Street and compare how local papers described each rivalry.
+- Follow-up: Trace why Walsall Town Swifts’ 14–0 defeat at Bank Street in 1895 was struck from the league record.
+- Follow-up: Reconstruct the 1897 test-match table and why second place did not earn Newton Heath promotion.
+- Follow-up: Map North Road and Bank Street against modern Manchester streets using dated plans and cleared archive images.
+- Follow-up: Trace West Manchester’s 1887 cup winners and what became of the club in 1897.
+
 ## Eamonn Holmes
 
 - [Eamonn Holmes, 1959–2026: the fan who served United for 19 years](https://thecollarupclub.co.uk/articles/eamonn-holmes.html) → Best's funeral at Stormont, the Manchester United Foundation and Ferguson's statue.
@@ -1176,7 +1185,7 @@ Untied ideas: 273 of 374 total.
 - Ryan Giggs birthday, born 1973  -  club-record 963 appearances (date: 29 Nov) [to be built]
 - Intercontinental Cup won 1-0 v Palmeiras, 1999  -  world champions for the first time (date: 30 Nov) [to be built]
 - Cantona debut v Man City, 1992  -  ten days after signing (date: 6 Dec) [to be built]
-- Newton Heath 7-0 West Manchester, FA Cup, 1896  -  early-club history only (date: 12 Dec) [to be built]
+- [Newton Heath 7–0 West Manchester](https://thecollarupclub.co.uk/articles/newton-heath-west-manchester-1896.html) (date: 12 Dec) [published]
 - Michael Owen birthday, born 1979  -  the controversial No. 7 (date: 14 Dec) [to be built]
 - Man City 1-2 United, 2024  -  Amad's late derby comeback (date: 15 Dec) [to be built]
 - Gamba Osaka 3-5 United, Club World Cup semi-final, 2008 (date: 18 Dec) [to be built]

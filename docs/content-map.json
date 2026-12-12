@@ -26,6 +26,28 @@
    ]
   },
   {
+   "id": "newton-heath-west-manchester-1896",
+   "section": "Latest",
+   "cat": "Analysis",
+   "date": "12 Dec 2026",
+   "read": "3 min read",
+   "title": "Before they were United: seven at Bank Street",
+   "url": "https://thecollarupclub.co.uk/articles/newton-heath-west-manchester-1896.html",
+   "researched": "12 Dec 2026",
+   "links": [
+    "old-trafford",
+    "crystal-palace-history",
+    "chelsea-away-fa-cup-third-round-2027"
+   ],
+   "people": [
+    "Matthew Gillespie",
+    "Joe Cassidy",
+    "Charles Rothwell",
+    "Willie Bryant"
+   ],
+   "match_date": "1896-12-12"
+  },
+  {
    "id": "eamonn-holmes",
    "section": "Latest",
    "cat": "News",
@@ -2382,6 +2404,71 @@
   }
  ],
  "ideas": [
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "newton-heath-west-manchester-1896"
+   ],
+   "idea": "Read the original match reports for the two December 1896 games at Bank Street and compare how local papers described each rivalry.",
+   "tags": [
+    "History and resilience"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "newton-heath-west-manchester-1896"
+   ],
+   "idea": "Trace why Walsall Town Swifts’ 14–0 defeat at Bank Street in 1895 was struck from the league record.",
+   "tags": [
+    "History and resilience"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "newton-heath-west-manchester-1896"
+   ],
+   "idea": "Reconstruct the 1897 test-match table and why second place did not earn Newton Heath promotion.",
+   "tags": [
+    "History and resilience"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "newton-heath-west-manchester-1896"
+   ],
+   "idea": "Map North Road and Bank Street against modern Manchester streets using dated plans and cleared archive images.",
+   "tags": [
+    "History and resilience"
+   ],
+   "status": "to be built",
+   "done": false
+  },
+  {
+   "kind": "source",
+   "section": null,
+   "sources": [
+    "newton-heath-west-manchester-1896"
+   ],
+   "idea": "Trace West Manchester’s 1887 cup winners and what became of the club in 1897.",
+   "tags": [
+    "History and resilience"
+   ],
+   "status": "to be built",
+   "done": false
+  },
   {
    "kind": "source",
    "section": null,
@@ -6663,8 +6750,11 @@
    "tags": [
     "History and resilience"
    ],
-   "status": "to be built",
-   "done": false
+   "status": "published",
+   "done": true,
+   "sources": [
+    "newton-heath-west-manchester-1896"
+   ]
   },
   {
    "kind": "date",
@@ -11523,6 +11613,31 @@
   }
  ],
  "edges": [
+  {
+   "from": "newton-heath-west-manchester-1896",
+   "to": "cat:Analysis",
+   "kind": "category"
+  },
+  {
+   "from": "newton-heath-west-manchester-1896",
+   "to": "section:Latest",
+   "kind": "section"
+  },
+  {
+   "from": "newton-heath-west-manchester-1896",
+   "to": "old-trafford",
+   "kind": "links-to"
+  },
+  {
+   "from": "newton-heath-west-manchester-1896",
+   "to": "crystal-palace-history",
+   "kind": "links-to"
+  },
+  {
+   "from": "newton-heath-west-manchester-1896",
+   "to": "chelsea-away-fa-cup-third-round-2027",
+   "kind": "links-to"
+  },
   {
    "from": "palace-preview-2026-12-13",
    "to": "cat:Matchday",
@@ -26098,14 +26213,14 @@
   ]
  },
  "counts": {
-  "published_articles": 82,
+  "published_articles": 83,
   "by_section": {
-   "Latest": 75,
+   "Latest": 76,
    "Features": 7
   },
   "by_cat": {
    "News": 13,
-   "Analysis": 49,
+   "Analysis": 50,
    "Matchday": 11,
    "Opinion": 2,
    "History": 1,
@@ -26115,9 +26230,9 @@
    "Heritage": 1,
    "Club": 1
   },
-  "breadcrumbs_total": 422,
+  "breadcrumbs_total": 427,
   "breadcrumbs_by_section": {
-   "null": 149,
+   "null": 154,
    "Club connections — from club-connections.md (2 December 2026)": 28,
    "Events calendar triggers — dated (from events-calendar.md, 2 December 2026)": 193,
    "Manager appointments and sackings — added 2 Dec 2026": 32,
@@ -26132,7 +26247,7 @@
   "shelves": 9,
   "people_referenced": 361,
   "tags_indexed": 162,
-  "edges": 2712
+  "edges": 2717
  },
  "meta": {
   "generated": "2026-12-03",
