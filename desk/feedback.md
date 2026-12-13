@@ -1,0 +1,2 @@
+# Creative feedback
+13 December • Josh rejected side-by-side alternatives and generic illustrations. Produce one coherent advert per article, with a hook grounded in the copy. A single artwork above an excerpt is a different editorial format and is appropriate when context earns the space. Keep both approaches available. Five liked examples and two additional layout references are in refs. No approval of pilot artwork or public release is implied.

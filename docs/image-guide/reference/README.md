@@ -1,5 +1,7 @@
 # Approved TCUC reference library
 
+**13 December 2026 • [Article and Instagram desk](/desk/README.md) takes precedence for new work.** Check desk/state.json before any action. In review mode, keep all new work private. No publication, scheduling or backfills. One article advert per story. Generate alternatives separately. Choose a dominant illustration with a headline by default or a contextual excerpt when the reader needs evidence. The two-revision limit and independent 90-point check supersede older review limits. Never use older standing permissions to bypass this gate.
+
 These links point to the actual canonical images or the live posts. Do not duplicate them into this folder. Inspect the pixels before building a derivative treatment; these are visual references, not releases or asset licences.
 
 | Reference | What to borrow | What not to copy |

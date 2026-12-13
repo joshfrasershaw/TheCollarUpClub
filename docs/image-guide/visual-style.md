@@ -1,12 +1,14 @@
 # TCUC visual style
 
+**13 December 2026 • [Article and Instagram desk](/desk/README.md) takes precedence for new work.** Check desk/state.json before any action. In review mode, keep all new work private. No publication, scheduling or backfills. One article advert per story. Generate alternatives separately. Choose a dominant illustration with a headline by default or a contextual excerpt when the reader needs evidence. The two-revision limit and independent 90-point check supersede older review limits. Never use older standing permissions to bypass this gate.
+
 An independent Manchester United journal: one dominant subject, editorial typography and enough contrast to work in the grid. Do not design a card first and then find something to fill it.
 
 ## Fixed vs. flexible
 
 **Fixed:** one story-specific visual focus; a short headline that comes from original reporting; clear phone-size hierarchy; the house type; no on-image photo credits or source notes; no filler.
 
-**Flexible:** illustration, photography or evidence graphic according to editorial purpose; full bleed, cream-led cover or an intentional split; portrait scale, perspective and palette emphasis. A named series can share a layout. Unrelated stories should not.
+**Flexible:** illustration, photography or evidence graphic according to editorial purpose; full bleed, cream-led cover or a contextual excerpt beneath one image; portrait scale, perspective and palette emphasis. A named series can share a layout. Unrelated stories should not.
 
 ## Set the volume
 
@@ -15,7 +17,7 @@ An independent Manchester United journal: one dominant subject, editorial typogr
 - **Breaking:** reserved for a fresh and consequential verified development. Strong scale and contrast rather than noisy packaging. A formal offer, an agreed deal and completion are three separate headlines. Numbers that sound like prices need their context on the same slide.
 - **Remembrance:** no requirement to fill this category. Centre a respectful, cleared image of the person, or a documented and directly relevant memorial where appropriate. If neither exists, skip the art or the social post. Never stand in an unrelated object, generic stock or an AI likeness for a person. No engagement prompts, branded urgency, or illustrative props masquerading as remembrance.
 
-Newsreader for headline and text, Archivo for metadata. Use paper cream `#FBF6E9`, ink `#17130E`, maroon `#5E0B15`, muted old gold `#C9A227`; vary which leads. Green and gold suit supporter stories where warranted. Use a restrained real TCUC mark or wordmark, not a copied badge. Rotate between full-bleed focal art with built-in quiet space, cream-led editorial composition, and a genuine split for a useful contrast. Avoid repeated photo-over-panel layouts, decorative rule lines, thin low-contrast headlines and a logo or fixture label competing with the subject.
+Newsreader for headline and text, Archivo for metadata. Use paper cream `#FBF6E9`, ink `#17130E`, maroon `#5E0B15`, muted old gold `#C9A227`; vary which leads. Green and gold suit supporter stories where warranted. Use a restrained real TCUC mark or wordmark, not a copied badge. Rotate between full-bleed focal art with built-in quiet space, cream-led editorial composition, and a full-width illustration above a short article excerpt. Avoid repeated photo-over-panel layouts, decorative rule lines, thin low-contrast headlines and a logo or fixture label competing with the subject.
 
 ## Illustration-first Instagram covers
 
@@ -26,15 +28,11 @@ For fixture announcements, draws, match previews, routine results and ordinary c
 ### Composition and production
 
 - Start with the actual subject and a deliberate viewpoint: a tight architectural crop, strong portrait silhouette, significant object or documented gesture. Establish one clear focal point and an editorial visual idea, rather than decorating a generic card. Use a real reference of the subject for recognisable details; don't invent signage, architecture or kits.
-- Use large simplified shapes, clean linework, flat layered colour and controlled contrast. Print grain or restrained halftone is optional and subtle; avoid photorealistic AI renders, plastic gradients, glow, excessive grunge and busy backgrounds. Cream, ink and maroon are the anchor colours; one subject-specific accent is allowed. Prefer deep maroon to generic broadcast red.
+- Use expressive pen-and-ink linework, intricate cross-hatching, tactile surfaces, depth and controlled contrast. Print grain or restrained halftone is optional and subtle; avoid photorealistic AI renders, plastic gradients, glow, excessive grunge and busy backgrounds. Cream, ink and maroon are the anchor colours; one subject-specific accent is allowed. Prefer deep maroon to generic broadcast red.
 - Design headline space as part of the composition, not as a stock footer. Typeset the headline separately in substantial Newsreader serif, with Archivo reserved for genuinely useful metadata. Use a short factual headline in sentence case or uppercase where the design warrants it. Aim for two or three balanced lines, readable immediately on mobile. Avoid repeating the headline in an eyebrow, a second panel or a fixture badge. Use no icon row or competing sponsor/club crest stack. If a real mark is essential use the canonical asset; never ask the generator to redraw it.
 - Produce art without baked-in text, wordmarks or invented badges, then composite the actual TCUC wordmark and headline with the house fonts. A small brand mark is sufficient. Add only useful sourced information such as the round or date if necessary; leave kick-off caveats and supporting facts to the caption unless essential to avoid misunderstanding.
 - Default to one 1080 × 1350 portrait cover for a single-story Instagram request. Build at that aspect ratio from the outset, protect key type and subject in grid crops, and inspect the exported image. Do not stretch or simply crop a square design if it compromises the composition. Generate a separate 1600 × 900 treatment for a website hero when requested, without duplicate social text.
 
 ## Original illustration brief
 
-Prompt for an original illustration:
-
-> The story is [verified sentence]. The cover image focuses on [specific portrait, gesture, incident or object]. Use [actual TCUC reference] for [one concrete visual trait] but not its composition. Frame [subject and scale], keep [where] quiet for separately typeset headline, use [chosen palette emphasis], flat layered ink shapes, crisp purposeful linework and subtle print texture. Make the subject immediately recognisable, with bold composition, clear silhouette and high contrast. Reserve intentional negative space for typography. No text, logos, fake badges, gradients, generic sports graphics or invented documentary details. Export one original image at [portrait or landscape size]. Label as illustration in the handoff.
-
-Use the actual [approved references](reference/README.md) and [brand assets](assets/README.md). Label an illustration in the handoff; never present it as a news or archive photograph.
+Use the [master prompt and layout selection](../../desk/README.md). Attach the actual selected reference. Generate one independent scene per call and typeset the finished advert separately.

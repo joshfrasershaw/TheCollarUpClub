@@ -1,5 +1,7 @@
 # Artwork QA: pass or fail
 
+**13 December 2026 • [Article and Instagram desk](/desk/README.md) takes precedence for new work.** Check desk/state.json before any action. In review mode, keep all new work private. No publication, scheduling or backfills. One article advert per story. Generate alternatives separately. Choose a dominant illustration with a headline by default or a contextual excerpt when the reader needs evidence. The two-revision limit and independent 90-point check supersede older review limits. Never use older standing permissions to bypass this gate.
+
 Check the finished export, not the brief or the draft. For Instagram use 1080 × 1350 sRGB and inspect it at phone size and in a profile-grid crop. For a website hero check the 1600 × 900 landscape crop separately; no duplicate social headline. Put it beside one strong TCUC reference.
 
 | Test | Pass | Fail |
@@ -19,5 +21,5 @@ The cover gets the story; the caption and article get the context. Give a second
 ## If it fails
 
 1. First fail: identify the failed test and revise the image or headline once. Do not simply change fonts or colours to try again.
-2. Second fail: **website** may publish without art if the story is verified and website publication is authorised. **Instagram** holds; no public post or queue entry. Tell the editor which test failed. Do not send the failing image as an approval-ready deliverable. For a scheduled private proof, switch to a suitable verified subject if necessary.
+2. Second fail: revise once more. Third fail: **website** may publish without art if the story is verified and website publication is authorised. **Instagram** holds; no public post or queue entry. Tell the editor which test failed. Do not send the failing image as an approval-ready deliverable. For a scheduled private proof, switch to a suitable verified subject if necessary.
 3. Pass: hand off the complete, correctly ordered final files and caption privately. A QA pass is not publishing permission. Use the release scope in the [handover](../handover.md). Where a release is outside that scope, get the editor’s approval of the exact version before sending.

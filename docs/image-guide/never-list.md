@@ -1,5 +1,7 @@
 # Never list
 
+**13 December 2026 • [Article and Instagram desk](/desk/README.md) takes precedence for new work.** Check desk/state.json before any action. In review mode, keep all new work private. No publication, scheduling or backfills. One article advert per story. Generate alternatives separately. Choose a dominant illustration with a headline by default or a contextual excerpt when the reader needs evidence. The two-revision limit and independent 90-point check supersede older review limits. Never use older standing permissions to bypass this gate.
+
 A rejection log, not a list of formats to fill. For new rejections add the concrete failure and a better choice. Generalise the lesson rather than banning a useful style.
 
 | Rejected approach | Better choice |

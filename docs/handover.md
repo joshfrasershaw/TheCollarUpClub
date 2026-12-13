@@ -1,8 +1,10 @@
 # The Collar Up Club - project handover
 
+**13 December 2026 • [Article and Instagram desk](/desk/README.md) takes precedence for new work.** Check desk/state.json before any action. In review mode, keep all new work private. No publication, scheduling or backfills. One article advert per story. Generate alternatives separately. Choose a dominant illustration with a headline by default or a contextual excerpt when the reader needs evidence. The two-revision limit and independent 90-point check supersede older review limits. Never use older standing permissions to bypass this gate.
+
 **For:** whoever picks this project up next, including ChatGPT checking in on Josh's instruction.
 **Last updated:** 9 December 2026 for the recurring editorial workflow. Other operational snapshots retain their original dates.
-**Status:** live site, live Instagram, daily operation running.
+**Status:** see desk/state.json for current release mode.
 
 If you are ChatGPT checking in: start by reading this file in full, then `docs/content-map.md` (the human-readable map) and `docs/content-map.json` (the same map as structured data), then the research folder and the drafts folder. Do not invent facts. If a fact is not in these files or in a source you can verify by search, mark it unverified and ask Josh.
 
