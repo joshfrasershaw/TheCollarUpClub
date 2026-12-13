@@ -4,6 +4,20 @@
 
 Check the finished export, not the brief or the draft. For Instagram use 1080 × 1350 sRGB and inspect it at phone size and in a profile-grid crop. For a website hero check the 1600 × 900 landscape crop separately; no duplicate social headline. Put it beside one strong TCUC reference.
 
+## Hard gates, before any craft scoring
+
+Run these five first, on the finished export at phone size. Any failure means regenerate with the failure reason fed into the prompt. Do not score craft on a design that fails a hard gate, and never present or post a failed design as approval-ready, whatever its finish.
+
+| Gate | Pass | Fail |
+|---|---|---|
+| Reads cold | A stranger can name the story's person, place or scene before reading the headline. A press conference story looks like a press conference. | The image literalises a metaphor from the article, or only makes sense after reading it. |
+| Swap | The subject belongs to this story, not merely to United. | The same image could lead another story. |
+| Era match | Contemporary stories look contemporary, modern kit, boots, balls and dugouts. Heritage treatment only for heritage stories. | Tonight's news dressed as history, or a heritage story dressed as today. |
+| Venue honesty | A ground named in the headline shows recognisable features of that ground, or the headline does not name it. | An invented stadium presented as a real one. |
+| Named-person features | A named subject carries recognisable features in stylised form, hair and build included, or is deliberately from behind or in silhouette. | A generic figure that misreads as someone else. |
+
+## Craft tests, for designs that pass every hard gate
+
 | Test | Pass | Fail |
 |---|---|---|
 | Swap | The subject belongs to this story, not merely to United. | The same image could lead unrelated coverage. |
@@ -20,6 +34,6 @@ The cover gets the story; the caption and article get the context. Give a second
 
 ## If it fails
 
-1. First fail: identify the failed test and revise the image or headline once. Do not simply change fonts or colours to try again.
-2. Second fail: revise once more. Third fail: **website** may publish without art if the story is verified and website publication is authorised. **Instagram** holds; no public post or queue entry. Tell the editor which test failed. Do not send the failing image as an approval-ready deliverable. For a scheduled private proof, switch to a suitable verified subject if necessary.
+1. Any fail: identify the failed gate or test and regenerate with the failure reason fed into the prompt. Do not simply change fonts or colours to try again.
+2. Up to three correction rounds. If covers still fail, the **website** article publishes without art where publication is authorised, the **Instagram** post holds with no public post or queue entry, and Josh gets a flag naming the failed gate. Never post a failed cover to keep a schedule. Do not send the failing image as an approval-ready deliverable.
 3. Pass: hand off the complete, correctly ordered final files and caption privately. A QA pass is not publishing permission. Use the release scope in the [handover](../handover.md). Where a release is outside that scope, get the editor’s approval of the exact version before sending.
